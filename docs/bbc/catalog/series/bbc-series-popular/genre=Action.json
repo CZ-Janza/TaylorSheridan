@@ -17,21 +17,6 @@
       ]
     },
     {
-      "id": "tt4179452",
-      "type": "series",
-      "name": "The Last Kingdom",
-      "poster": "https://image.tmdb.org/t/p/w342/8eJf0hxgIhE6QSxbtuNCekTddy1.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/QbtctI8EzlhsyFDMUMyG3fli8B.jpg",
-      "description": "A show of heroic deeds and epic battles with a thematic depth that embraces politics, religion, warfare, courage, love, loyalty and our universal search for identity. Combining real historical figures and events with fictional characters, it is the story of how a people combined their strength under one of the most iconic kings of history in order to reclaim their land for themselves and build a place they call home.",
-      "releaseInfo": "2015",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Drama",
-        "War"
-      ]
-    },
-    {
       "id": "tt0056751",
       "type": "series",
       "name": "Doctor Who",
@@ -45,6 +30,21 @@
         "Adventure",
         "Sci-Fi",
         "Fantasy"
+      ]
+    },
+    {
+      "id": "tt4179452",
+      "type": "series",
+      "name": "The Last Kingdom",
+      "poster": "https://image.tmdb.org/t/p/w342/8eJf0hxgIhE6QSxbtuNCekTddy1.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/QbtctI8EzlhsyFDMUMyG3fli8B.jpg",
+      "description": "A show of heroic deeds and epic battles with a thematic depth that embraces politics, religion, warfare, courage, love, loyalty and our universal search for identity. Combining real historical figures and events with fictional characters, it is the story of how a people combined their strength under one of the most iconic kings of history in order to reclaim their land for themselves and build a place they call home.",
+      "releaseInfo": "2015",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "War"
       ]
     },
     {
@@ -141,6 +141,22 @@
       ]
     },
     {
+      "id": "tt0943690",
+      "type": "series",
+      "name": "M.I. High",
+      "poster": "https://image.tmdb.org/t/p/w342/yOqLG4MMaIIh7e4hH5ani1jgKlG.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/k1B7v41OLtHCAfb2jKRlLkmEBAM.jpg",
+      "description": "A team of undercover teenage spies working for the fictional British secret intelligence agency MI9 who have to balance their school life with their jobs as secret agents.",
+      "releaseInfo": "2007",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Crime",
+        "Comedy",
+        "Family"
+      ]
+    },
+    {
       "id": "tt0787985",
       "type": "series",
       "name": "Robin Hood",
@@ -172,22 +188,6 @@
       ]
     },
     {
-      "id": "tt0943690",
-      "type": "series",
-      "name": "M.I. High",
-      "poster": "https://image.tmdb.org/t/p/w342/yOqLG4MMaIIh7e4hH5ani1jgKlG.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/k1B7v41OLtHCAfb2jKRlLkmEBAM.jpg",
-      "description": "A team of undercover teenage spies working for the fictional British secret intelligence agency MI9 who have to balance their school life with their jobs as secret agents.",
-      "releaseInfo": "2007",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Crime",
-        "Comedy",
-        "Family"
-      ]
-    },
-    {
       "id": "tt1349938",
       "type": "series",
       "name": "Being Human",
@@ -200,6 +200,20 @@
         "Fantasy",
         "Drama",
         "Mystery",
+        "Action",
+        "Adventure"
+      ]
+    },
+    {
+      "id": "tt2733252",
+      "type": "series",
+      "name": "The Musketeers",
+      "poster": "https://image.tmdb.org/t/p/w342/6kOMlk4hlavwO5L82eLdklN0fm5.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/nkPWqWZQ84WtbUY5RktSPPrNdWO.jpg",
+      "description": "Set in 17th century Paris, musketeers Athos, Porthos, Aramis and D'Artagnan are members of an elite band of soldiers who fight for what is just. They are heroes in the truest and most abiding sense – men that can be trusted and believed in to do the right thing, regardless of personal risk.",
+      "releaseInfo": "2014",
+      "genres": [
+        "Drama",
         "Action",
         "Adventure"
       ]
@@ -220,49 +234,6 @@
       ]
     },
     {
-      "id": "tt2733252",
-      "type": "series",
-      "name": "The Musketeers",
-      "poster": "https://image.tmdb.org/t/p/w342/6kOMlk4hlavwO5L82eLdklN0fm5.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/nkPWqWZQ84WtbUY5RktSPPrNdWO.jpg",
-      "description": "Set in 17th century Paris, musketeers Athos, Porthos, Aramis and D'Artagnan are members of an elite band of soldiers who fight for what is just. They are heroes in the truest and most abiding sense – men that can be trusted and believed in to do the right thing, regardless of personal risk.",
-      "releaseInfo": "2014",
-      "genres": [
-        "Drama",
-        "Action",
-        "Adventure"
-      ]
-    },
-    {
-      "id": "tt27557666",
-      "type": "series",
-      "name": "Lord of the Flies",
-      "poster": "https://image.tmdb.org/t/p/w342/zD50ejpus5rNidj6CBr4Ml59KOL.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/yRqFvu6rIytqZlzY0pBVvZG3W0S.jpg",
-      "description": "After a plane crash, a group of schoolboys find themselves stranded on a tropical island without adults. Ralph is elected leader and, with the help of the intelligent Piggy, strives to maintain order and civilization. Jack, responsible for the signal fire, becomes increasingly focused on hunting and power struggles. This leads to tensions within the group, gradually pushing the boys from hope and structure into chaos and tragedy.",
-      "releaseInfo": "2026",
-      "genres": [
-        "Drama",
-        "Action",
-        "Adventure"
-      ]
-    },
-    {
-      "id": "tt5103758",
-      "type": "series",
-      "name": "Troy: Fall of a City",
-      "poster": "https://image.tmdb.org/t/p/w342/wPLiUBrVav1ssvRwcr0M3Xq92Vi.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/3zzAYFF57wqNbwDqtByMHi85HkH.jpg",
-      "description": "Told from the perspective of the Trojan Family, the rich history of the Trojan War is explored, as well as the love, intrigue and betrayal of those who lived through it. On a trip to Sparta as a guest of Menelaus, Paris, son of Troy, falls in love with Menelaus' wife, Helen. After they depart Sparta together for Troy, Helen and Paris risk not only their lives, but those of their families and people as they trigger a chain of events that ultimately lead them all into an unending war.",
-      "releaseInfo": "2018",
-      "genres": [
-        "Action",
-        "Adventure",
-        "War",
-        "Drama"
-      ]
-    },
-    {
       "id": "tt1008108",
       "type": "series",
       "name": "Ashes to Ashes",
@@ -277,6 +248,20 @@
         "Action",
         "Adventure",
         "Drama"
+      ]
+    },
+    {
+      "id": "tt27557666",
+      "type": "series",
+      "name": "Lord of the Flies",
+      "poster": "https://image.tmdb.org/t/p/w342/zD50ejpus5rNidj6CBr4Ml59KOL.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/yRqFvu6rIytqZlzY0pBVvZG3W0S.jpg",
+      "description": "After a plane crash, a group of schoolboys find themselves stranded on a tropical island without adults. Ralph is elected leader and, with the help of the intelligent Piggy, strives to maintain order and civilization. Jack, responsible for the signal fire, becomes increasingly focused on hunting and power struggles. This leads to tensions within the group, gradually pushing the boys from hope and structure into chaos and tragedy.",
+      "releaseInfo": "2026",
+      "genres": [
+        "Drama",
+        "Action",
+        "Adventure"
       ]
     },
     {
@@ -311,6 +296,21 @@
       ]
     },
     {
+      "id": "tt5103758",
+      "type": "series",
+      "name": "Troy: Fall of a City",
+      "poster": "https://image.tmdb.org/t/p/w342/wPLiUBrVav1ssvRwcr0M3Xq92Vi.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/3zzAYFF57wqNbwDqtByMHi85HkH.jpg",
+      "description": "Told from the perspective of the Trojan Family, the rich history of the Trojan War is explored, as well as the love, intrigue and betrayal of those who lived through it. On a trip to Sparta as a guest of Menelaus, Paris, son of Troy, falls in love with Menelaus' wife, Helen. After they depart Sparta together for Troy, Helen and Paris risk not only their lives, but those of their families and people as they trigger a chain of events that ultimately lead them all into an unending war.",
+      "releaseInfo": "2018",
+      "genres": [
+        "Action",
+        "Adventure",
+        "War",
+        "Drama"
+      ]
+    },
+    {
       "id": "tt9139220",
       "type": "series",
       "name": "Dracula",
@@ -342,20 +342,6 @@
       ]
     },
     {
-      "id": "tt2006374",
-      "type": "series",
-      "name": "Copper",
-      "poster": "https://image.tmdb.org/t/p/w342/z2oQu8SipXvlnlrJrt6gZ47D408.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/q4GFazIt2wqhkah7T5C7QTiXuZO.jpg",
-      "description": "Kevin Corcoran is a rugged young Irish immigrant policeman trying to keep the peace in the historical Five Points neighborhood in 1860s New York City while searching for information on the disappearance of his wife and death of his daughter.",
-      "releaseInfo": "2012",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Drama"
-      ]
-    },
-    {
       "id": "tt30221531",
       "type": "series",
       "name": "King & Conqueror",
@@ -371,34 +357,17 @@
       ]
     },
     {
-      "id": "tt8080292",
+      "id": "tt2006374",
       "type": "series",
-      "name": "The Watch",
-      "poster": "https://image.tmdb.org/t/p/w342/8ZNamnEnExlzyEcbpg0tBviNEDc.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/5o5S6WOVKkGX1OSLuK2C56jGNQB.jpg",
-      "description": "A group of misfit cops rise up from decades of helplessness to save their corrupt city from catastrophe. Inspired by the characters created by Sir Terry Pratchett’s famous “Discworld” novels.",
-      "releaseInfo": "2021",
+      "name": "Copper",
+      "poster": "https://image.tmdb.org/t/p/w342/z2oQu8SipXvlnlrJrt6gZ47D408.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/q4GFazIt2wqhkah7T5C7QTiXuZO.jpg",
+      "description": "Kevin Corcoran is a rugged young Irish immigrant policeman trying to keep the peace in the historical Five Points neighborhood in 1860s New York City while searching for information on the disappearance of his wife and death of his daughter.",
+      "releaseInfo": "2012",
       "genres": [
-        "Sci-Fi",
-        "Fantasy",
-        "Action",
-        "Adventure"
-      ]
-    },
-    {
-      "id": "tt3574152",
-      "type": "series",
-      "name": "Partners in Crime",
-      "poster": "https://image.tmdb.org/t/p/w342/2Zwurp836fMcLpOwMDciWiiak0X.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/tAdmbGEywXlWZvbcnYgfpYwuc9H.jpg",
-      "description": "Set in a 1950s Britain rising from the ashes of the Blitz into the grip of a new Cold War, our beekeeping duo stumble into a world of murder, undercover agents and cold war conspiracy. Tuppence is a woman who sees adventure round every corner, throwing herself head first into every mystery with passion and fervour, determined to get to the truth no matter what it takes, much to the dismay of her more cautious husband Tommy.",
-      "releaseInfo": "2015",
-      "genres": [
-        "Mystery",
         "Action",
         "Adventure",
-        "Drama",
-        "Crime"
+        "Drama"
       ]
     },
     {
@@ -448,6 +417,37 @@
       ]
     },
     {
+      "id": "tt3574152",
+      "type": "series",
+      "name": "Partners in Crime",
+      "poster": "https://image.tmdb.org/t/p/w342/2Zwurp836fMcLpOwMDciWiiak0X.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/tAdmbGEywXlWZvbcnYgfpYwuc9H.jpg",
+      "description": "Set in a 1950s Britain rising from the ashes of the Blitz into the grip of a new Cold War, our beekeeping duo stumble into a world of murder, undercover agents and cold war conspiracy. Tuppence is a woman who sees adventure round every corner, throwing herself head first into every mystery with passion and fervour, determined to get to the truth no matter what it takes, much to the dismay of her more cautious husband Tommy.",
+      "releaseInfo": "2015",
+      "genres": [
+        "Mystery",
+        "Action",
+        "Adventure",
+        "Drama",
+        "Crime"
+      ]
+    },
+    {
+      "id": "tt8080292",
+      "type": "series",
+      "name": "The Watch",
+      "poster": "https://image.tmdb.org/t/p/w342/8ZNamnEnExlzyEcbpg0tBviNEDc.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/5o5S6WOVKkGX1OSLuK2C56jGNQB.jpg",
+      "description": "A group of misfit cops rise up from decades of helplessness to save their corrupt city from catastrophe. Inspired by the characters created by Sir Terry Pratchett’s famous “Discworld” novels.",
+      "releaseInfo": "2021",
+      "genres": [
+        "Sci-Fi",
+        "Fantasy",
+        "Action",
+        "Adventure"
+      ]
+    },
+    {
       "id": "tt4939950",
       "type": "series",
       "name": "SS-GB",
@@ -461,23 +461,6 @@
         "Drama",
         "Sci-Fi",
         "Fantasy"
-      ]
-    },
-    {
-      "id": "tt2303367",
-      "type": "series",
-      "name": "Dirk Gently",
-      "poster": "https://image.tmdb.org/t/p/w342/nbliUzKVtuLpRIDapKOycoySqpX.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/qphUmcQ2GPBN7jQCantjj87hA1v.jpg",
-      "description": "Detective Dirk Gently operates based on the fundamental interconnectedness of all things.",
-      "releaseInfo": "2012",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Comedy",
-        "Sci-Fi",
-        "Fantasy",
-        "Drama"
       ]
     },
     {

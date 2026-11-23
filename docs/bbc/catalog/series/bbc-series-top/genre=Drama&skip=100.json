@@ -1,45 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt0090521",
-      "type": "series",
-      "name": "The Singing Detective",
-      "poster": "https://image.tmdb.org/t/p/w342/1xUAh6d239ABRU8KiTqXOijNPuJ.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/2slV9gF3070EIRA45SODHnIYsEe.jpg",
-      "description": "Tormented and bedridden by a debilitating disease, a mystery writer relives his detective stories through his imagination and hallucinations.",
-      "releaseInfo": "1986",
-      "genres": [
-        "Drama",
-        "Mystery"
-      ]
-    },
-    {
-      "id": "tt0066652",
-      "type": "series",
-      "name": "Elizabeth R",
-      "poster": "https://image.tmdb.org/t/p/w342/xTyItdnWjurKvzu8ytbUF1Z8O1G.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/cvyOBYfele8cMAzgW2XXnDPJpzE.jpg",
-      "description": "This historical mini-series documents the reign of Elizabeth I with each episode focusing on one dramatic period in the lengthy reign of the Virgin Queen, including her ascension to the throne, her various marital intrigues, her problems with her cousin Mary, Queen of Scots, and the threatened invasion of the Spanish Armada.",
-      "releaseInfo": "1971",
-      "genres": [
-        "Drama"
-      ]
-    },
-    {
-      "id": "tt0088833",
-      "type": "series",
-      "name": "Miss Marple: The Body in the Library",
-      "poster": "https://image.tmdb.org/t/p/w342/4Dno08EMEqEOV2BxLp3oBKjp1fp.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/80MO31EkV2TZecRiVlBht1Qp9Sm.jpg",
-      "description": "Amateur detective Miss Jane Marple investigates the murder of a young woman whose body is found in the library at Gossington Hall, home of Colonel and Mrs. Arthur Bantry.",
-      "releaseInfo": "1984",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Mystery"
-      ]
-    },
-    {
       "id": "tt0087756",
       "type": "series",
       "name": "Miss Marple: A Murder Is Announced",
@@ -66,20 +27,6 @@
       ]
     },
     {
-      "id": "tt1778108",
-      "type": "series",
-      "name": "The Hour",
-      "poster": "https://image.tmdb.org/t/p/w342/72JWVRK6VvqNx1gYumVxhtoXc03.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/jINW7XYCw3tHDdvtHj2nmhfOzPc.jpg",
-      "description": "A behind-the-scenes drama and espionage thriller in Cold War-era England that centers on a journalist, a producer, and an anchorman for an investigative news programme.",
-      "releaseInfo": "2011",
-      "genres": [
-        "Drama",
-        "War",
-        "Crime"
-      ]
-    },
-    {
       "id": "tt0808096",
       "type": "series",
       "name": "Primeval",
@@ -96,16 +43,16 @@
       ]
     },
     {
-      "id": "tt0118401",
+      "id": "tt28118211",
       "type": "series",
-      "name": "Midsomer Murders",
-      "poster": "https://image.tmdb.org/t/p/w342/pz7tsWxe0TTdfJnWPjZAEnrSl5M.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/qVmgq1KXBp6BF2EqYPPaUG9iUGy.jpg",
-      "description": "The peacefulness of the Midsomer community is shattered by violent crimes, suspects are placed under suspicion, and it is up to a veteran DCI and his young sergeant to calmly and diligently eliminate the innocent and ruthlessly pursue the guilty. ",
-      "releaseInfo": "1997",
+      "name": "A Good Girl's Guide to Murder",
+      "poster": "https://image.tmdb.org/t/p/w342/pVV62HbgLP7JsZv096XmjPZtjdP.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/8zLyVhEsH6SM9diX7CUUWcaRlk0.jpg",
+      "description": "Five years after the death of schoolgirl Andie Bell, Pippa Fitz-Amobi sets out to uncover what really happened to her. Sal Singh, Andie's boyfriend, admitted to the murder before taking his own life, but Pip doesn't believe he's responsible and teams up with Sal's brother Ravi to uncover the truth. If Sal Singh isn't a murderer and the real killer is still out there, how far will they go to keep Pip from finding out the truth?",
+      "releaseInfo": "2024",
       "genres": [
-        "Crime",
         "Drama",
+        "Crime",
         "Mystery"
       ]
     },
@@ -123,6 +70,20 @@
       ]
     },
     {
+      "id": "tt1778108",
+      "type": "series",
+      "name": "The Hour",
+      "poster": "https://image.tmdb.org/t/p/w342/72JWVRK6VvqNx1gYumVxhtoXc03.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/jINW7XYCw3tHDdvtHj2nmhfOzPc.jpg",
+      "description": "A behind-the-scenes drama and espionage thriller in Cold War-era England that centers on a journalist, a producer, and an anchorman for an investigative news programme.",
+      "releaseInfo": "2011",
+      "genres": [
+        "Drama",
+        "War",
+        "Crime"
+      ]
+    },
+    {
       "id": "tt0362192",
       "type": "series",
       "name": "State of Play",
@@ -137,29 +98,42 @@
       ]
     },
     {
-      "id": "tt22889176",
+      "id": "tt0908454",
       "type": "series",
-      "name": "Boiling Point",
-      "poster": "https://image.tmdb.org/t/p/w342/5W6z0r3CsN4P5Ra7AWCLQtCU7D8.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/p4UvCb4HT43QHbuvBdZ69OiAFgX.jpg",
-      "description": "Eight months after her mentor Andy Jones suffered a heart attack, Head Chef Carly is battling to forge a name for new London restaurant Point North alongside her old kitchen crew. With the pressure to draw in new, hungry customers and the financial squeeze to keep the business profitable, the team must find a way to manage their complicated personal lives whilst creating quality food day in, day out.",
-      "releaseInfo": "2023",
+      "name": "Gavin & Stacey",
+      "poster": "https://image.tmdb.org/t/p/w342/jNpySE7Rwq1DlhHadMZnGquralv.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/u0TtCgIEHdZAX0Ta5V3YbyvDK5D.jpg",
+      "description": "Essex and Wales collide when Gavin and Stacey fall in love - bringing their friends, family and baggage with them.",
+      "releaseInfo": "2007",
       "genres": [
+        "Comedy",
         "Drama"
       ]
     },
     {
-      "id": "tt11646832",
+      "id": "tt1588221",
       "type": "series",
-      "name": "The Outlaws",
-      "poster": "https://image.tmdb.org/t/p/w342/s8vp0S0iz2nPb7TpOpV0rHbm1er.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/qQcI42QcZk9Eo4IqexsUwaRhusx.jpg",
-      "description": "Seven strangers from different walks of life - people who would never normally interact - are forced to work together to renovate a derelict community centre. They resent the menial physical labour and they resent each other. But when one of their number gets dragged into a dangerous world of organised crime, they unite in ways none of them thought possible.",
-      "releaseInfo": "2021",
+      "name": "Rev.",
+      "poster": "https://image.tmdb.org/t/p/w342/rapm6NKOuFPhP7O5CgsCA9rt7MB.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/n5kYZqz56E6NCjAGdmDazniSeOk.jpg",
+      "description": "Sitcom about a former rural parish vicar trying to cope with the varied demands of running an inner-city church.",
+      "releaseInfo": "2010",
       "genres": [
         "Comedy",
-        "Crime",
         "Drama"
+      ]
+    },
+    {
+      "id": "tt0497298",
+      "type": "series",
+      "name": "Jekyll",
+      "poster": "https://image.tmdb.org/t/p/w342/7ZFjQbziDY9zyt03mIcE0Ydz8xq.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/qk3ppV3UCxLKfKkkKPoLFqbch9c.jpg",
+      "description": "Tom Jackman is learning to cope with his alter ego, the dark and mysterious Hyde, who threatens his life and family. They also have to live in the same body while on the run from a mysterious organization that is hunting them.",
+      "releaseInfo": "2007",
+      "genres": [
+        "Drama",
+        "Crime"
       ]
     },
     {
@@ -177,6 +151,35 @@
       ]
     },
     {
+      "id": "tt1888075",
+      "type": "series",
+      "name": "Death in Paradise",
+      "poster": "https://image.tmdb.org/t/p/w342/u7t6vCyqAdD5hE4eEfTrZmVljDi.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/nCwAmyCcA6w1ZFjKrmwCRPiy4gt.jpg",
+      "description": "A brilliant but idiosyncratic British detective and his resourceful local team solve baffling murder mysteries on the fictional Caribbean island of Saint Marie.",
+      "releaseInfo": "2011",
+      "genres": [
+        "Comedy",
+        "Crime",
+        "Drama",
+        "Mystery"
+      ]
+    },
+    {
+      "id": "tt11646832",
+      "type": "series",
+      "name": "The Outlaws",
+      "poster": "https://image.tmdb.org/t/p/w342/s8vp0S0iz2nPb7TpOpV0rHbm1er.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/qQcI42QcZk9Eo4IqexsUwaRhusx.jpg",
+      "description": "Seven strangers from different walks of life - people who would never normally interact - are forced to work together to renovate a derelict community centre. They resent the menial physical labour and they resent each other. But when one of their number gets dragged into a dangerous world of organised crime, they unite in ways none of them thought possible.",
+      "releaseInfo": "2021",
+      "genres": [
+        "Comedy",
+        "Crime",
+        "Drama"
+      ]
+    },
+    {
       "id": "tt7985576",
       "type": "series",
       "name": "The Serpent",
@@ -184,19 +187,6 @@
       "background": "https://image.tmdb.org/t/p/w780/gawTr5Nfn7DZpFAYqznbFYJ7aj9.jpg",
       "description": "The remarkable story of how murderer Charles Sobhraj was captured. As the chief suspect in unsolved murders of young Western travellers across India, Thailand and Nepal’s ‘Hippie Trail’ in 1975 and 1976, Sobhraj had repeatedly slipped from the grasp of authorities worldwide to become Interpol's most wanted man, with arrest warrants on three different continents.",
       "releaseInfo": "2021",
-      "genres": [
-        "Drama",
-        "Crime"
-      ]
-    },
-    {
-      "id": "tt31438328",
-      "type": "series",
-      "name": "This City Is Ours",
-      "poster": "https://image.tmdb.org/t/p/w342/75BwofwAZbf6GlhP2m6NPpP3bW2.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/yBSVBcQfJDBWpRJtcKob9XsvMIe.jpg",
-      "description": "After trying to leave a world of crime, Michael is dragged back into the fold to answer questions. Back in Liverpool tensions continue to bubble amongst the remaining members of the gang, and a gangster who's just been let out of prison wants answers.",
-      "releaseInfo": "2025",
       "genres": [
         "Drama",
         "Crime"
@@ -214,6 +204,18 @@
         "Drama",
         "Mystery",
         "Crime"
+      ]
+    },
+    {
+      "id": "tt22889176",
+      "type": "series",
+      "name": "Boiling Point",
+      "poster": "https://image.tmdb.org/t/p/w342/5W6z0r3CsN4P5Ra7AWCLQtCU7D8.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/p4UvCb4HT43QHbuvBdZ69OiAFgX.jpg",
+      "description": "Eight months after her mentor Andy Jones suffered a heart attack, Head Chef Carly is battling to forge a name for new London restaurant Point North alongside her old kitchen crew. With the pressure to draw in new, hungry customers and the financial squeeze to keep the business profitable, the team must find a way to manage their complicated personal lives whilst creating quality food day in, day out.",
+      "releaseInfo": "2023",
+      "genres": [
+        "Drama"
       ]
     },
     {
@@ -242,21 +244,6 @@
       ]
     },
     {
-      "id": "tt1888075",
-      "type": "series",
-      "name": "Death in Paradise",
-      "poster": "https://image.tmdb.org/t/p/w342/u7t6vCyqAdD5hE4eEfTrZmVljDi.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/nCwAmyCcA6w1ZFjKrmwCRPiy4gt.jpg",
-      "description": "A brilliant but idiosyncratic British detective and his resourceful local team solve baffling murder mysteries on the fictional Caribbean island of Saint Marie.",
-      "releaseInfo": "2011",
-      "genres": [
-        "Comedy",
-        "Crime",
-        "Drama",
-        "Mystery"
-      ]
-    },
-    {
       "id": "tt1782352",
       "type": "series",
       "name": "Upstairs Downstairs",
@@ -281,20 +268,6 @@
       ]
     },
     {
-      "id": "tt1178618",
-      "type": "series",
-      "name": "Wallander",
-      "poster": "https://image.tmdb.org/t/p/w342/xK5jgSqoOfKwNG0WwrFObmIq0YJ.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/iw1nqLAcPbsrcYYEgrkNKezWQDj.jpg",
-      "description": "This drama follows Inspector Kurt Wallander – a middle-aged everyman – as he struggles against a rising tide of violence in the apparently sleepy backwaters in and around Ystad in Skane, southern Sweden. Based on the international best-selling books by Henning Mankell.",
-      "releaseInfo": "2008",
-      "genres": [
-        "Drama",
-        "Crime",
-        "Mystery"
-      ]
-    },
-    {
       "id": "tt0770652",
       "type": "series",
       "name": "The State Within",
@@ -305,19 +278,6 @@
       "genres": [
         "Drama",
         "War"
-      ]
-    },
-    {
-      "id": "tt0988820",
-      "type": "series",
-      "name": "The Inspector Lynley Mysteries",
-      "poster": "https://image.tmdb.org/t/p/w342/d68bISjO6e6cOtgeygJO471FUIh.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/bWTk5MoSYmtr34EQWXsEAFBeNiS.jpg",
-      "description": "DS Barbara Havers is assigned to work with the upper-crust DI Thomas Lynley to solve murders.",
-      "releaseInfo": "2002",
-      "genres": [
-        "Crime",
-        "Drama"
       ]
     },
     {
@@ -332,6 +292,20 @@
         "Mystery",
         "Drama",
         "Crime"
+      ]
+    },
+    {
+      "id": "tt0118401",
+      "type": "series",
+      "name": "Midsomer Murders",
+      "poster": "https://image.tmdb.org/t/p/w342/pz7tsWxe0TTdfJnWPjZAEnrSl5M.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/qVmgq1KXBp6BF2EqYPPaUG9iUGy.jpg",
+      "description": "The peacefulness of the Midsomer community is shattered by violent crimes, suspects are placed under suspicion, and it is up to a veteran DCI and his young sergeant to calmly and diligently eliminate the innocent and ruthlessly pursue the guilty. ",
+      "releaseInfo": "1997",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
       ]
     },
     {
@@ -363,19 +337,6 @@
       ]
     },
     {
-      "id": "tt7660970",
-      "type": "series",
-      "name": "The North Water",
-      "poster": "https://image.tmdb.org/t/p/w342/9CM0ca8pX1os3SJ24hsIc0nN8ph.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/8IC1q0lHFwi5m8VtChLzIfmpaZH.jpg",
-      "description": "Patrick Sumner, a disgraced ex-army surgeon, signs up as ship's doctor on a whaling expedition to the Arctic; on board he meets Henry Drax, the harpooner, a brutish killer whose amorality has been shaped to fit the harshness of his world. Hoping to escape the horrors of his past, Sumner finds himself on an ill-fated journey with a murderous psychopath. In search of redemption, his story becomes a harsh struggle for survival in the Arctic wasteland.",
-      "releaseInfo": "2021",
-      "genres": [
-        "Drama",
-        "Mystery"
-      ]
-    },
-    {
       "id": "tt8001106",
       "type": "series",
       "name": "Giri/Haji",
@@ -386,6 +347,19 @@
       "genres": [
         "Crime",
         "Drama"
+      ]
+    },
+    {
+      "id": "tt7660970",
+      "type": "series",
+      "name": "The North Water",
+      "poster": "https://image.tmdb.org/t/p/w342/9CM0ca8pX1os3SJ24hsIc0nN8ph.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/8IC1q0lHFwi5m8VtChLzIfmpaZH.jpg",
+      "description": "Patrick Sumner, a disgraced ex-army surgeon, signs up as ship's doctor on a whaling expedition to the Arctic; on board he meets Henry Drax, the harpooner, a brutish killer whose amorality has been shaped to fit the harshness of his world. Hoping to escape the horrors of his past, Sumner finds himself on an ill-fated journey with a murderous psychopath. In search of redemption, his story becomes a harsh struggle for survival in the Arctic wasteland.",
+      "releaseInfo": "2021",
+      "genres": [
+        "Drama",
+        "Mystery"
       ]
     },
     {
@@ -403,15 +377,29 @@
       ]
     },
     {
-      "id": "tt38128417",
+      "id": "tt0988820",
       "type": "series",
-      "name": "A Tale of Two Cities",
-      "poster": "https://image.tmdb.org/t/p/w342/ht3OVVRBTrTeVtUVQiKSekjIFVH.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/1erQOjm3PZP6PNVRIuxdNmesCBu.jpg",
-      "description": "A pair of lookalikes, one a former French aristocrat and the other an alcoholic English lawyer, fall in love with the same woman amidst the turmoil of the French Revolution.",
-      "releaseInfo": "2026",
+      "name": "The Inspector Lynley Mysteries",
+      "poster": "https://image.tmdb.org/t/p/w342/d68bISjO6e6cOtgeygJO471FUIh.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/bWTk5MoSYmtr34EQWXsEAFBeNiS.jpg",
+      "description": "DS Barbara Havers is assigned to work with the upper-crust DI Thomas Lynley to solve murders.",
+      "releaseInfo": "2002",
+      "genres": [
+        "Crime",
+        "Drama"
+      ]
+    },
+    {
+      "id": "tt1178618",
+      "type": "series",
+      "name": "Wallander",
+      "poster": "https://image.tmdb.org/t/p/w342/xK5jgSqoOfKwNG0WwrFObmIq0YJ.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/iw1nqLAcPbsrcYYEgrkNKezWQDj.jpg",
+      "description": "This drama follows Inspector Kurt Wallander – a middle-aged everyman – as he struggles against a rising tide of violence in the apparently sleepy backwaters in and around Ystad in Skane, southern Sweden. Based on the international best-selling books by Henning Mankell.",
+      "releaseInfo": "2008",
       "genres": [
         "Drama",
+        "Crime",
         "Mystery"
       ]
     },
@@ -441,6 +429,18 @@
       ]
     },
     {
+      "id": "tt5900600",
+      "type": "series",
+      "name": "Les Misérables",
+      "poster": "https://image.tmdb.org/t/p/w342/vD5gUfFYEuYXwfOVJQjLIQTGs0s.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/uyN1hL0T7bda47EpAtvCsCZfYX2.jpg",
+      "description": "France, 1815. Jean Valjean, a common thief, is released from prison after having lived a hell in life for 19 years, but a small mistake puts the law again on his trail. Ruthless Inspector Javert pursues him thorough years, driven by a twisted sense of justice, while Valjean reforms himself, thrives and dedicates his life to good deeds. In 1832, while the revolution ravages the streets of Paris, Valjean and Javert cross their paths for the last time.",
+      "releaseInfo": "2018",
+      "genres": [
+        "Drama"
+      ]
+    },
+    {
       "id": "tt3021686",
       "type": "series",
       "name": "The Honourable Woman",
@@ -455,16 +455,43 @@
       ]
     },
     {
-      "id": "tt14063678",
+      "id": "tt13592494",
       "type": "series",
-      "name": "The Gold",
-      "poster": "https://image.tmdb.org/t/p/w342/9JY9Gza4HQhXjIPXg9uSy8FeiSM.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/rp0f5vHNiAbe5EEIaw7XhJHQ7og.jpg",
-      "description": "On 26 November 1983, six armed men break into the Brink's-Mat security depot, stumbling across gold bullion worth £26m.",
-      "releaseInfo": "2023",
+      "name": "The Bombing of Pan Am 103",
+      "poster": "https://image.tmdb.org/t/p/w342/jWMG8htFNfc4eeu9UcPszql3Xa6.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/5ZgPQjEsJqCwRtx6vsBBISxn389.jpg",
+      "description": "On December 21, 1988, Pan Am Flight 103 exploded over the small Scottish town of Lockerbie, killing 270 people. What followed was the largest murder investigation in the history of Scottish policing, into the deadliest act of terrorism on British soil.",
+      "releaseInfo": "2025",
       "genres": [
-        "Crime",
-        "Drama"
+        "Drama",
+        "Crime"
+      ]
+    },
+    {
+      "id": "tt1127205",
+      "type": "series",
+      "name": "The Diary of Anne Frank",
+      "poster": "https://image.tmdb.org/t/p/w342/mCMtsNo7dbsi7BZ3vgehZUpC2f5.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/fiKo4nW0aXVJGTwWJXYqTjd103F.jpg",
+      "description": "Five-part adaptation of Anne Frank's famous wartime diaries in which a young teenager and her family go into hiding from the Nazis in wartime Amsterdam.",
+      "releaseInfo": "2009",
+      "genres": [
+        "Drama",
+        "War"
+      ]
+    },
+    {
+      "id": "tt0076987",
+      "type": "series",
+      "name": "Blake's 7",
+      "poster": "https://image.tmdb.org/t/p/w342/7Q0hgpABuPQrH0RjvQfneEcMz6S.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/unpZZJuzV7j6h8vOjfIvrzI3QE7.jpg",
+      "description": "A group of convicts and outcasts fight a guerrilla war against the totalitarian Terran Federation from a highly advanced alien spaceship.",
+      "releaseInfo": "1978",
+      "genres": [
+        "Drama",
+        "Sci-Fi",
+        "Fantasy"
       ]
     },
     {
@@ -481,30 +508,19 @@
       ]
     },
     {
-      "id": "tt9179616",
+      "id": "tt0485301",
       "type": "series",
-      "name": "Vienna Blood",
-      "poster": "https://image.tmdb.org/t/p/w342/wHIkllx1obFjEeI7z558QLoRhiU.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/2zg0XXoZFqF4XmxwNJHR3lbvctY.jpg",
-      "description": "Max Liebermann, a student of Sigmund Freud, helps Detective Rheinhardt in the investigation of a series of disturbing murders around the grand cafes and opera houses of 1900s Vienna.",
-      "releaseInfo": "2019",
+      "name": "Torchwood",
+      "poster": "https://image.tmdb.org/t/p/w342/bv7C5r7QyXGsaMxvU40FVY7SvrD.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/uecq8SMvFsfchO9m23ANs8XFUix.jpg",
+      "description": "The exploits of a team of people whose job is to investigate the unusual, the strange and the extraterrestrial.",
+      "releaseInfo": "2006",
       "genres": [
-        "Crime",
-        "Drama",
-        "Mystery"
-      ]
-    },
-    {
-      "id": "tt11771270",
-      "type": "series",
-      "name": "The English",
-      "poster": "https://image.tmdb.org/t/p/w342/aAFAwxj0VzBRyX5biAHUJM73qYG.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/eenxjEAPwPbkjN6W5ZzTbfLA4GM.jpg",
-      "description": "An aristocratic Englishwoman, Lady Cornelia Locke, arrives into the new and wild landscape of the American West to wreak revenge on the man she sees as responsible for the death of her son.",
-      "releaseInfo": "2022",
-      "genres": [
-        "Drama",
-        "Western"
+        "Sci-Fi",
+        "Fantasy",
+        "Action",
+        "Adventure",
+        "Drama"
       ]
     },
     {
@@ -531,18 +547,6 @@
       "genres": [
         "Sci-Fi",
         "Fantasy",
-        "Drama"
-      ]
-    },
-    {
-      "id": "tt5900600",
-      "type": "series",
-      "name": "Les Misérables",
-      "poster": "https://image.tmdb.org/t/p/w342/vD5gUfFYEuYXwfOVJQjLIQTGs0s.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/uyN1hL0T7bda47EpAtvCsCZfYX2.jpg",
-      "description": "France, 1815. Jean Valjean, a common thief, is released from prison after having lived a hell in life for 19 years, but a small mistake puts the law again on his trail. Ruthless Inspector Javert pursues him thorough years, driven by a twisted sense of justice, while Valjean reforms himself, thrives and dedicates his life to good deeds. In 1832, while the revolution ravages the streets of Paris, Valjean and Javert cross their paths for the last time.",
-      "releaseInfo": "2018",
-      "genres": [
         "Drama"
       ]
     },
@@ -639,35 +643,6 @@
       ]
     },
     {
-      "id": "tt1127205",
-      "type": "series",
-      "name": "The Diary of Anne Frank",
-      "poster": "https://image.tmdb.org/t/p/w342/mCMtsNo7dbsi7BZ3vgehZUpC2f5.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/fiKo4nW0aXVJGTwWJXYqTjd103F.jpg",
-      "description": "Five-part adaptation of Anne Frank's famous wartime diaries in which a young teenager and her family go into hiding from the Nazis in wartime Amsterdam.",
-      "releaseInfo": "2009",
-      "genres": [
-        "Drama",
-        "War"
-      ]
-    },
-    {
-      "id": "tt0485301",
-      "type": "series",
-      "name": "Torchwood",
-      "poster": "https://image.tmdb.org/t/p/w342/bv7C5r7QyXGsaMxvU40FVY7SvrD.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/uecq8SMvFsfchO9m23ANs8XFUix.jpg",
-      "description": "The exploits of a team of people whose job is to investigate the unusual, the strange and the extraterrestrial.",
-      "releaseInfo": "2006",
-      "genres": [
-        "Sci-Fi",
-        "Fantasy",
-        "Action",
-        "Adventure",
-        "Drama"
-      ]
-    },
-    {
       "id": "tt0475047",
       "type": "series",
       "name": "Hotel Babylon",
@@ -719,18 +694,6 @@
       ]
     },
     {
-      "id": "tt0115390",
-      "type": "series",
-      "name": "This Life",
-      "poster": "https://image.tmdb.org/t/p/w342/wC8V4g0AsyWO6ZFCRqg7bkNsmVC.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/wkQRvJEExw8vdwNU0Hbo4rZ62Vp.jpg",
-      "description": "Five aspiring lawyers are aiming for the top - but behind the scenes they're a mess of love, drugs and excess.",
-      "releaseInfo": "1996",
-      "genres": [
-        "Drama"
-      ]
-    },
-    {
       "id": "tt0127376",
       "type": "series",
       "name": "Hetty Wainthropp Investigates",
@@ -741,35 +704,6 @@
       "genres": [
         "Drama",
         "Crime"
-      ]
-    },
-    {
-      "id": "tt0106014",
-      "type": "series",
-      "name": "Goodnight Sweetheart",
-      "poster": "https://image.tmdb.org/t/p/w342/wjAlo4Xac1sMq6mAMJTvkPxbOON.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/pCoOFcXcwf1BsI2nJ82gx16b2MW.jpg",
-      "description": "Gary Sparrow is an ordinary bloke in 1990s Britain, married to the ambitious Yvonne and working as a TV repairman. Then his whole world changes when he stumbles upon a portal to WWII-era London and begins a dual life as an accidental time traveler.",
-      "releaseInfo": "1993",
-      "genres": [
-        "Sci-Fi",
-        "Fantasy",
-        "Comedy",
-        "Drama"
-      ]
-    },
-    {
-      "id": "tt0076987",
-      "type": "series",
-      "name": "Blake's 7",
-      "poster": "https://image.tmdb.org/t/p/w342/7Q0hgpABuPQrH0RjvQfneEcMz6S.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/unpZZJuzV7j6h8vOjfIvrzI3QE7.jpg",
-      "description": "A group of convicts and outcasts fight a guerrilla war against the totalitarian Terran Federation from a highly advanced alien spaceship.",
-      "releaseInfo": "1978",
-      "genres": [
-        "Drama",
-        "Sci-Fi",
-        "Fantasy"
       ]
     },
     {
@@ -787,16 +721,17 @@
       ]
     },
     {
-      "id": "tt13592494",
+      "id": "tt9179616",
       "type": "series",
-      "name": "The Bombing of Pan Am 103",
-      "poster": "https://image.tmdb.org/t/p/w342/jWMG8htFNfc4eeu9UcPszql3Xa6.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/5ZgPQjEsJqCwRtx6vsBBISxn389.jpg",
-      "description": "On December 21, 1988, Pan Am Flight 103 exploded over the small Scottish town of Lockerbie, killing 270 people. What followed was the largest murder investigation in the history of Scottish policing, into the deadliest act of terrorism on British soil.",
-      "releaseInfo": "2025",
+      "name": "Vienna Blood",
+      "poster": "https://image.tmdb.org/t/p/w342/wHIkllx1obFjEeI7z558QLoRhiU.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/2zg0XXoZFqF4XmxwNJHR3lbvctY.jpg",
+      "description": "Max Liebermann, a student of Sigmund Freud, helps Detective Rheinhardt in the investigation of a series of disturbing murders around the grand cafes and opera houses of 1900s Vienna.",
+      "releaseInfo": "2019",
       "genres": [
+        "Crime",
         "Drama",
-        "Crime"
+        "Mystery"
       ]
     },
     {
@@ -813,6 +748,32 @@
       ]
     },
     {
+      "id": "tt38128417",
+      "type": "series",
+      "name": "A Tale of Two Cities",
+      "poster": "https://image.tmdb.org/t/p/w342/ht3OVVRBTrTeVtUVQiKSekjIFVH.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/1erQOjm3PZP6PNVRIuxdNmesCBu.jpg",
+      "description": "A pair of lookalikes, one a former French aristocrat and the other an alcoholic English lawyer, fall in love with the same woman amidst the turmoil of the French Revolution.",
+      "releaseInfo": "2026",
+      "genres": [
+        "Drama",
+        "Mystery"
+      ]
+    },
+    {
+      "id": "tt11771270",
+      "type": "series",
+      "name": "The English",
+      "poster": "https://image.tmdb.org/t/p/w342/aAFAwxj0VzBRyX5biAHUJM73qYG.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/eenxjEAPwPbkjN6W5ZzTbfLA4GM.jpg",
+      "description": "An aristocratic Englishwoman, Lady Cornelia Locke, arrives into the new and wild landscape of the American West to wreak revenge on the man she sees as responsible for the death of her son.",
+      "releaseInfo": "2022",
+      "genres": [
+        "Drama",
+        "Western"
+      ]
+    },
+    {
       "id": "tt15792042",
       "type": "series",
       "name": "Am I Being Unreasonable?",
@@ -822,6 +783,19 @@
       "releaseInfo": "2022",
       "genres": [
         "Comedy",
+        "Drama"
+      ]
+    },
+    {
+      "id": "tt14063678",
+      "type": "series",
+      "name": "The Gold",
+      "poster": "https://image.tmdb.org/t/p/w342/9JY9Gza4HQhXjIPXg9uSy8FeiSM.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/rp0f5vHNiAbe5EEIaw7XhJHQ7og.jpg",
+      "description": "On 26 November 1983, six armed men break into the Brink's-Mat security depot, stumbling across gold bullion worth £26m.",
+      "releaseInfo": "2023",
+      "genres": [
+        "Crime",
         "Drama"
       ]
     },
@@ -839,6 +813,20 @@
       ]
     },
     {
+      "id": "tt0259733",
+      "type": "series",
+      "name": "Waking the Dead",
+      "poster": "https://image.tmdb.org/t/p/w342/pthoQb9tOrM0gi43ZER4cOKgm8D.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/q5pHoCGndSOcedKDY5nSDIrtBBH.jpg",
+      "description": "A detective team apply new techniques to old crimes as they solve cold cases.",
+      "releaseInfo": "2001",
+      "genres": [
+        "Crime",
+        "Mystery",
+        "Drama"
+      ]
+    },
+    {
       "id": "tt4276618",
       "type": "series",
       "name": "Strike",
@@ -850,6 +838,21 @@
         "Crime",
         "Drama",
         "Mystery"
+      ]
+    },
+    {
+      "id": "tt0106014",
+      "type": "series",
+      "name": "Goodnight Sweetheart",
+      "poster": "https://image.tmdb.org/t/p/w342/wjAlo4Xac1sMq6mAMJTvkPxbOON.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/pCoOFcXcwf1BsI2nJ82gx16b2MW.jpg",
+      "description": "Gary Sparrow is an ordinary bloke in 1990s Britain, married to the ambitious Yvonne and working as a TV repairman. Then his whole world changes when he stumbles upon a portal to WWII-era London and begins a dual life as an accidental time traveler.",
+      "releaseInfo": "1993",
+      "genres": [
+        "Sci-Fi",
+        "Fantasy",
+        "Comedy",
+        "Drama"
       ]
     },
     {
@@ -881,6 +884,19 @@
       ]
     },
     {
+      "id": "tt11846996",
+      "type": "series",
+      "name": "Vigil",
+      "poster": "https://image.tmdb.org/t/p/w342/mmNjcRq47U1UVPnOuD2EYxx6Dno.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/bfL7ZRhYJn5rYq9DYZL4Wf5qboL.jpg",
+      "description": "The mysterious disappearance of a Scottish fishing trawler and a death on-board the submarine HMS Vigil bring the police into conflict with the Navy and British security services. DCI Amy Silva and DS Kirsten Longacre lead an investigation on land and at sea into a conspiracy that goes to the very heart of Britain’s national security.",
+      "releaseInfo": "2021",
+      "genres": [
+        "Drama",
+        "Crime"
+      ]
+    },
+    {
       "id": "tt7631146",
       "type": "series",
       "name": "The Split",
@@ -888,6 +904,30 @@
       "background": "https://image.tmdb.org/t/p/w780/kZA1PConTaVJQH2lAgvGB6VEO2b.jpg",
       "description": "The Defoes, a family of female divorce lawyers, are forced to face their past following the return of their estranged father after a 30 year absence.",
       "releaseInfo": "2018",
+      "genres": [
+        "Drama"
+      ]
+    },
+    {
+      "id": "tt0115390",
+      "type": "series",
+      "name": "This Life",
+      "poster": "https://image.tmdb.org/t/p/w342/wC8V4g0AsyWO6ZFCRqg7bkNsmVC.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/wkQRvJEExw8vdwNU0Hbo4rZ62Vp.jpg",
+      "description": "Five aspiring lawyers are aiming for the top - but behind the scenes they're a mess of love, drugs and excess.",
+      "releaseInfo": "1996",
+      "genres": [
+        "Drama"
+      ]
+    },
+    {
+      "id": "tt6853528",
+      "type": "series",
+      "name": "Little Women",
+      "poster": "https://image.tmdb.org/t/p/w342/6qzMhtTyNwpaAthrAbojojfHWrs.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/hQAFYlWxwZntIo5LLJAMOxjN21y.jpg",
+      "description": "Set against the backdrop of the American Civil War, the story follows sisters Jo, Meg, Beth and Amy March on their journey from childhood to adulthood. With the help of their mother, Marmee, and while their father is away at war, the girls navigate what it means to be a young woman: from sibling rivalry and first love, to loss and marriage.",
+      "releaseInfo": "2017",
       "genres": [
         "Drama"
       ]
@@ -905,31 +945,6 @@
         "Action",
         "Adventure",
         "War"
-      ]
-    },
-    {
-      "id": "tt6853528",
-      "type": "series",
-      "name": "Little Women",
-      "poster": "https://image.tmdb.org/t/p/w342/6qzMhtTyNwpaAthrAbojojfHWrs.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/hQAFYlWxwZntIo5LLJAMOxjN21y.jpg",
-      "description": "Set against the backdrop of the American Civil War, the story follows sisters Jo, Meg, Beth and Amy March on their journey from childhood to adulthood. With the help of their mother, Marmee, and while their father is away at war, the girls navigate what it means to be a young woman: from sibling rivalry and first love, to loss and marriage.",
-      "releaseInfo": "2017",
-      "genres": [
-        "Drama"
-      ]
-    },
-    {
-      "id": "tt11846996",
-      "type": "series",
-      "name": "Vigil",
-      "poster": "https://image.tmdb.org/t/p/w342/mmNjcRq47U1UVPnOuD2EYxx6Dno.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/bfL7ZRhYJn5rYq9DYZL4Wf5qboL.jpg",
-      "description": "The mysterious disappearance of a Scottish fishing trawler and a death on-board the submarine HMS Vigil bring the police into conflict with the Navy and British security services. DCI Amy Silva and DS Kirsten Longacre lead an investigation on land and at sea into a conspiracy that goes to the very heart of Britain’s national security.",
-      "releaseInfo": "2021",
-      "genres": [
-        "Drama",
-        "Crime"
       ]
     },
     {
@@ -956,18 +971,6 @@
         "Crime",
         "Drama",
         "Mystery"
-      ]
-    },
-    {
-      "id": "tt2480514",
-      "type": "series",
-      "name": "In the Flesh",
-      "poster": "https://image.tmdb.org/t/p/w342/e4tZDFurNMf1nWzBamhz1hOEsFZ.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/A7Yo5HeN61VyofMAzfR06URyUE0.jpg",
-      "description": "Thousands of dead people have risen from their graves and nearly destroyed Britain. A cure has been found - but can the treated zombies be rehabilitated back into living society?",
-      "releaseInfo": "2013",
-      "genres": [
-        "Drama"
       ]
     },
     {
@@ -1025,20 +1028,6 @@
       ]
     },
     {
-      "id": "tt0259733",
-      "type": "series",
-      "name": "Waking the Dead",
-      "poster": "https://image.tmdb.org/t/p/w342/pthoQb9tOrM0gi43ZER4cOKgm8D.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/q5pHoCGndSOcedKDY5nSDIrtBBH.jpg",
-      "description": "A detective team apply new techniques to old crimes as they solve cold cases.",
-      "releaseInfo": "2001",
-      "genres": [
-        "Crime",
-        "Mystery",
-        "Drama"
-      ]
-    },
-    {
       "id": "tt0080242",
       "type": "series",
       "name": "The Martian Chronicles",
@@ -1081,13 +1070,13 @@
       ]
     },
     {
-      "id": "tt11204260",
+      "id": "tt2480514",
       "type": "series",
-      "name": "I May Destroy You",
-      "poster": "https://image.tmdb.org/t/p/w342/9awmdcJsukBEY5Er8t4Vi1Ji7YX.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/sk7QfJtxgonCupN7Hx0jgOfNbE3.jpg",
-      "description": "Set in London, where gratification is only an app away, the story centers on Arabella,  a carefree, self-assured Londoner with a group of great friends, a boyfriend in Italy, and a burgeoning writing career. But when her drink is spiked, she must question and rebuild every element of her life.",
-      "releaseInfo": "2020",
+      "name": "In the Flesh",
+      "poster": "https://image.tmdb.org/t/p/w342/e4tZDFurNMf1nWzBamhz1hOEsFZ.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/A7Yo5HeN61VyofMAzfR06URyUE0.jpg",
+      "description": "Thousands of dead people have risen from their graves and nearly destroyed Britain. A cure has been found - but can the treated zombies be rehabilitated back into living society?",
+      "releaseInfo": "2013",
       "genres": [
         "Drama"
       ]
@@ -1107,15 +1096,14 @@
       ]
     },
     {
-      "id": "tt6889090",
+      "id": "tt0167872",
       "type": "series",
-      "name": "The Miniaturist",
-      "poster": "https://image.tmdb.org/t/p/w342/bO57OA7pR4dXBQLTshuDEpkPyHF.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/c7isbJyti22LYVhVwIT2fFJoZgm.jpg",
-      "description": "Nella Oortman's life changes drastically when she marries a wealthy merchant and moves to Amsterdam. As she struggles to win her husband's affection, she discovers dark secrets along the way.",
-      "releaseInfo": "2017",
+      "name": "David Copperfield",
+      "poster": "https://image.tmdb.org/t/p/w342/73lKcw5bFmSD8lL0XuMbfYO29rO.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/5Gl5dDr32fwl4qhH1UQM9dgRJra.jpg",
+      "description": "A young man journeys from a difficult childhood to maturity, exploring social injustice, personal development, and the complexities of human relationships.",
+      "releaseInfo": "1999",
       "genres": [
-        "Mystery",
         "Drama"
       ]
     },
@@ -1133,20 +1121,28 @@
       ]
     },
     {
-      "id": "tt1349938",
+      "id": "tt11204260",
       "type": "series",
-      "name": "Being Human",
-      "poster": "https://image.tmdb.org/t/p/w342/rlDefnxVHcXwwm2bxPHknNRl4l.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/yEooPSWqMM72xHh7HGwSAM8GpUc.jpg",
-      "description": "Deciding to turn over a new leaf, a group of friends who also happen to be vampires and werewolves move into a house together, only to find that it is haunted by ghosts of people who have been killed under mysterious circumstances. As they deal with the challenges of being supernatural creatures, their desire to be human bonds them.",
-      "releaseInfo": "2009",
+      "name": "I May Destroy You",
+      "poster": "https://image.tmdb.org/t/p/w342/9awmdcJsukBEY5Er8t4Vi1Ji7YX.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/sk7QfJtxgonCupN7Hx0jgOfNbE3.jpg",
+      "description": "Set in London, where gratification is only an app away, the story centers on Arabella,  a carefree, self-assured Londoner with a group of great friends, a boyfriend in Italy, and a burgeoning writing career. But when her drink is spiked, she must question and rebuild every element of her life.",
+      "releaseInfo": "2020",
       "genres": [
-        "Sci-Fi",
-        "Fantasy",
-        "Drama",
+        "Drama"
+      ]
+    },
+    {
+      "id": "tt6889090",
+      "type": "series",
+      "name": "The Miniaturist",
+      "poster": "https://image.tmdb.org/t/p/w342/bO57OA7pR4dXBQLTshuDEpkPyHF.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/c7isbJyti22LYVhVwIT2fFJoZgm.jpg",
+      "description": "Nella Oortman's life changes drastically when she marries a wealthy merchant and moves to Amsterdam. As she struggles to win her husband's affection, she discovers dark secrets along the way.",
+      "releaseInfo": "2017",
+      "genres": [
         "Mystery",
-        "Action",
-        "Adventure"
+        "Drama"
       ]
     },
     {
@@ -1231,6 +1227,23 @@
       ]
     },
     {
+      "id": "tt1349938",
+      "type": "series",
+      "name": "Being Human",
+      "poster": "https://image.tmdb.org/t/p/w342/rlDefnxVHcXwwm2bxPHknNRl4l.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/yEooPSWqMM72xHh7HGwSAM8GpUc.jpg",
+      "description": "Deciding to turn over a new leaf, a group of friends who also happen to be vampires and werewolves move into a house together, only to find that it is haunted by ghosts of people who have been killed under mysterious circumstances. As they deal with the challenges of being supernatural creatures, their desire to be human bonds them.",
+      "releaseInfo": "2009",
+      "genres": [
+        "Sci-Fi",
+        "Fantasy",
+        "Drama",
+        "Mystery",
+        "Action",
+        "Adventure"
+      ]
+    },
+    {
       "id": "tt0487189",
       "type": "series",
       "name": "Waterloo Road",
@@ -1238,18 +1251,6 @@
       "background": "https://image.tmdb.org/t/p/w780/nrPF2UwtuP7mv5pgRADJ2tXHiPG.jpg",
       "description": "Waterloo Road is a British television drama series set in a comprehensive school of the same name, first broadcast on BBC One on 9 March 2006, and concluding its original run on 9 March 2015. It was recommissioned in 2021, and resumed starting 9 January 2023.\n\nAt the failing comprehensive school, and later academy of the same name, the professional and personal lives of the students and staff are examined. Affairs, scandals, blackmail and many, many headteachers. Who said education was easy?",
       "releaseInfo": "2006",
-      "genres": [
-        "Drama"
-      ]
-    },
-    {
-      "id": "tt0167872",
-      "type": "series",
-      "name": "David Copperfield",
-      "poster": "https://image.tmdb.org/t/p/w342/73lKcw5bFmSD8lL0XuMbfYO29rO.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/5Gl5dDr32fwl4qhH1UQM9dgRJra.jpg",
-      "description": "A young man journeys from a difficult childhood to maturity, exploring social injustice, personal development, and the complexities of human relationships.",
-      "releaseInfo": "1999",
       "genres": [
         "Drama"
       ]
@@ -1263,35 +1264,6 @@
       "description": "After a bleak childhood, Jane Eyre goes out into the world to become a governess. As she lives happily in her new position at Thornfield Hall, she meets the dark, cold, and abrupt master of the house, Edward Rochester. Jane and her employer grow close in friendship and she soon finds herself falling in love with him. Happiness seems to have found Jane at last, but could Rochester's terrible secret be about to destroy it forever?",
       "releaseInfo": "1983",
       "genres": [
-        "Drama"
-      ]
-    },
-    {
-      "id": "tt0051305",
-      "type": "series",
-      "name": "Quatermass and the Pit",
-      "poster": "https://image.tmdb.org/t/p/w342/mtcmZEcsFiczV4mcmOQ2yYWMm06.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/19tGKK1OgB6suNBbAO3RSBPmwl3.jpg",
-      "description": "A team of scientists search for the origin and purpose of a mysterious capsule found on a building site.",
-      "releaseInfo": "1958",
-      "genres": [
-        "Drama",
-        "Sci-Fi",
-        "Fantasy",
-        "Mystery"
-      ]
-    },
-    {
-      "id": "tt1258189",
-      "type": "series",
-      "name": "Survivors",
-      "poster": "https://image.tmdb.org/t/p/w342/qw1veNeQzzN0FD2DJyemxO7hPPE.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/rulrZar942TxA7vn6OPjOEd7clR.jpg",
-      "description": "When a deadly virus wipes out most of the world's population, a handful of survivors struggle to stay alive.",
-      "releaseInfo": "2008",
-      "genres": [
-        "Sci-Fi",
-        "Fantasy",
         "Drama"
       ]
     },
@@ -1325,6 +1297,21 @@
       ]
     },
     {
+      "id": "tt0051305",
+      "type": "series",
+      "name": "Quatermass and the Pit",
+      "poster": "https://image.tmdb.org/t/p/w342/mtcmZEcsFiczV4mcmOQ2yYWMm06.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/19tGKK1OgB6suNBbAO3RSBPmwl3.jpg",
+      "description": "A team of scientists search for the origin and purpose of a mysterious capsule found on a building site.",
+      "releaseInfo": "1958",
+      "genres": [
+        "Drama",
+        "Sci-Fi",
+        "Fantasy",
+        "Mystery"
+      ]
+    },
+    {
       "id": "tt6938856",
       "type": "series",
       "name": "A Very English Scandal",
@@ -1333,6 +1320,20 @@
       "description": "It's the late 1960s, homosexuality has only just been legalised and Jeremy Thorpe, the leader of the Liberal party, has a secret he's desperate to hide.",
       "releaseInfo": "2018",
       "genres": [
+        "Drama"
+      ]
+    },
+    {
+      "id": "tt1258189",
+      "type": "series",
+      "name": "Survivors",
+      "poster": "https://image.tmdb.org/t/p/w342/qw1veNeQzzN0FD2DJyemxO7hPPE.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/rulrZar942TxA7vn6OPjOEd7clR.jpg",
+      "description": "When a deadly virus wipes out most of the world's population, a handful of survivors struggle to stay alive.",
+      "releaseInfo": "2008",
+      "genres": [
+        "Sci-Fi",
+        "Fantasy",
         "Drama"
       ]
     }
