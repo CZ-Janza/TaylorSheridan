@@ -196,6 +196,21 @@
       ]
     },
     {
+      "id": "tt4047038",
+      "type": "series",
+      "name": "Dirk Gently's Holistic Detective Agency",
+      "poster": "https://image.tmdb.org/t/p/w342/q8oMpXPEAUJJ0KztsRs5K51T2lo.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/ey9RcQXlp8hm0o7fFQfFza3JB5F.jpg",
+      "description": "A comedic thriller that follows the bizarre adventures of eccentric “holistic” detective Dirk Gently and his reluctant assistant Todd. An adaptation of Douglas Adams’ wildly successful comic novels.",
+      "releaseInfo": "2016",
+      "genres": [
+        "Comedy",
+        "Sci-Fi",
+        "Fantasy",
+        "Crime"
+      ]
+    },
+    {
       "id": "tt0478942",
       "type": "series",
       "name": "Life on Mars",
@@ -212,18 +227,20 @@
       ]
     },
     {
-      "id": "tt4047038",
+      "id": "tt14432384",
       "type": "series",
-      "name": "Dirk Gently's Holistic Detective Agency",
-      "poster": "https://image.tmdb.org/t/p/w342/q8oMpXPEAUJJ0KztsRs5K51T2lo.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/ey9RcQXlp8hm0o7fFQfFza3JB5F.jpg",
-      "description": "A comedic thriller that follows the bizarre adventures of eccentric “holistic” detective Dirk Gently and his reluctant assistant Todd. An adaptation of Douglas Adams’ wildly successful comic novels.",
-      "releaseInfo": "2016",
+      "name": "Theodosia",
+      "poster": "https://image.tmdb.org/t/p/w342/2tH2zDZIaKSRsSef55DGueNh4mI.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/fdszYy6HO5Euk96sQuA2ouNCd0i.jpg",
+      "description": "In 1906 London, 14-year-old Theodosia “Theo” Throckmorton gathers an eclectic team that includes her younger brother Henry, along with friends Will and Egyptian Princess, Safiya, to fight a powerful secret society bent on destroying the world with ancient Egyptian dark magic.",
+      "releaseInfo": "2022",
       "genres": [
-        "Comedy",
+        "Action",
+        "Adventure",
         "Sci-Fi",
         "Fantasy",
-        "Crime"
+        "Mystery",
+        "Family"
       ]
     },
     {
@@ -285,23 +302,6 @@
         "Sci-Fi",
         "Fantasy",
         "Drama"
-      ]
-    },
-    {
-      "id": "tt14432384",
-      "type": "series",
-      "name": "Theodosia",
-      "poster": "https://image.tmdb.org/t/p/w342/2tH2zDZIaKSRsSef55DGueNh4mI.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/fdszYy6HO5Euk96sQuA2ouNCd0i.jpg",
-      "description": "In 1906 London, 14-year-old Theodosia “Theo” Throckmorton gathers an eclectic team that includes her younger brother Henry, along with friends Will and Egyptian Princess, Safiya, to fight a powerful secret society bent on destroying the world with ancient Egyptian dark magic.",
-      "releaseInfo": "2022",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Sci-Fi",
-        "Fantasy",
-        "Mystery",
-        "Family"
       ]
     },
     {
@@ -764,20 +764,6 @@
       ]
     },
     {
-      "id": "tt5079788",
-      "type": "series",
-      "name": "Class",
-      "poster": "https://image.tmdb.org/t/p/w342/qC6c8Bx5LiWuZ5t9v3Iyn0818FL.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/4XcOdRYPTdNyu5C1iDnFHDqI9QN.jpg",
-      "description": "Coal Hill School has been a feature of Doctor Who since the first episode, but now we get to see the day-to-day adventures of the students coping with intrusions from space and time.",
-      "releaseInfo": "2016",
-      "genres": [
-        "Drama",
-        "Sci-Fi",
-        "Fantasy"
-      ]
-    },
-    {
       "id": "tt31433814",
       "type": "series",
       "name": "Doctor Who",
@@ -788,6 +774,20 @@
       "genres": [
         "Action",
         "Adventure",
+        "Drama",
+        "Sci-Fi",
+        "Fantasy"
+      ]
+    },
+    {
+      "id": "tt5079788",
+      "type": "series",
+      "name": "Class",
+      "poster": "https://image.tmdb.org/t/p/w342/qC6c8Bx5LiWuZ5t9v3Iyn0818FL.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/4XcOdRYPTdNyu5C1iDnFHDqI9QN.jpg",
+      "description": "Coal Hill School has been a feature of Doctor Who since the first episode, but now we get to see the day-to-day adventures of the students coping with intrusions from space and time.",
+      "releaseInfo": "2016",
+      "genres": [
         "Drama",
         "Sci-Fi",
         "Fantasy"

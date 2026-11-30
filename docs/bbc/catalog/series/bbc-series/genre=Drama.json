@@ -312,7 +312,7 @@
       "name": "Rebus",
       "poster": "https://image.tmdb.org/t/p/w342/5zOMfiVSgJieF5hA2Tqh2i0Kzil.jpg",
       "background": "https://image.tmdb.org/t/p/w780/kxXlSEdo8lYrjpMYEf5O1jANs7w.jpg",
-      "description": "Iconic character John Rebus is reimagined as a younger Detective Sergeant, drawn into a violent criminal conflict that turns personal when his brother Michael, a former soldier, crosses the line into criminality.",
+      "description": "DS John Rebus investigates a violent street attack alongside DC Siobhan Clarke while facing personal turmoil, a clash with crime boss Ger Cafferty, and escalating danger after his ex-soldier brother Michael turns to crime to support his family.",
       "releaseInfo": "2024",
       "genres": [
         "Crime",
@@ -385,19 +385,6 @@
         "Drama",
         "Sci-Fi",
         "Fantasy"
-      ]
-    },
-    {
-      "id": "tt18974452",
-      "type": "series",
-      "name": "Such Brave Girls",
-      "poster": "https://image.tmdb.org/t/p/w342/7g60yren32dIyR0ZsMFPXWn3vGt.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/crXtVaUWKDd2CihDmKGD6dUyMAV.jpg",
-      "description": "Sisters Josie and Billie and their single mother Deb navigate life armed with nothing but poor judgement and self-esteem exclusively tied to people who couldn't care less about them. They're vain, selfish, heavily in debt, pathologically desperate for affection and bursting with misplaced, terrifying love.",
-      "releaseInfo": "2023",
-      "genres": [
-        "Comedy",
-        "Drama"
       ]
     },
     {
@@ -746,9 +733,9 @@
       "description": "The old DGM might have left Bannerman School, but their spirit remains, and there is still a need to get even, wrongs must be righted and injustice has to be fought.",
       "releaseInfo": "2022",
       "genres": [
-        "Family",
+        "Mystery",
         "Drama",
-        "Mystery"
+        "Family"
       ]
     },
     {
@@ -1303,13 +1290,27 @@
       "id": "tt8001092",
       "type": "series",
       "name": "World on Fire",
-      "poster": "https://image.tmdb.org/t/p/w342/ecOAfSr6sWhX0rOLzNbb3lcMMhb.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/7EljsQNh2DiOCmu9HnQIHEXpO9E.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/wv6iddD9phsEEdRnHnCkKwBVFf7.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/7SixuULSvkr1TrzX7d9lNYJw2Tq.jpg",
       "description": "The story of World War II told through the intertwining fates of ordinary people from all sides of this global conflict as they grapple with the effect of the war on their everyday lives.",
       "releaseInfo": "2019",
       "genres": [
         "Drama",
         "War"
+      ]
+    },
+    {
+      "id": "tt8201186",
+      "type": "series",
+      "name": "The Capture",
+      "poster": "https://image.tmdb.org/t/p/w342/6keUrgntgKt299a39UJCDYldb8b.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/5bQ4eGwQy0jTeMzk7XE1ES0xSb6.jpg",
+      "description": "When soldier Shaun Emery's conviction for a murder in Afghanistan is overturned due to flawed video evidence, he returns to life as a free man with his young daughter. But when damning CCTV footage from a night out in London comes to light, Shaun's life takes a shocking turn and he must soon fight for his freedom once again.",
+      "releaseInfo": "2019",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
       ]
     }
   ]
