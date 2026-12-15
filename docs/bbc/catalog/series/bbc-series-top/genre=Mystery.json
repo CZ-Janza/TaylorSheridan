@@ -120,7 +120,7 @@
       "type": "series",
       "name": "Taboo",
       "poster": "https://image.tmdb.org/t/p/w342/om1wVOuEtwH3krHutIWO9sJzkS5.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/gder6NtVlBIpenWWMOwpbQK05Uc.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/uFwMLQdiHMNa0qmnNVZzoDC7BPw.jpg",
       "description": "Adventurer James Keziah Delaney returns to London from Africa in 1814 along with fourteen stolen diamonds to seek vengeance after the death of his father.",
       "releaseInfo": "2017",
       "genres": [
@@ -173,18 +173,32 @@
       ]
     },
     {
-      "id": "tt0379632",
+      "id": "tt0083480",
       "type": "series",
-      "name": "Hustle",
-      "poster": "https://image.tmdb.org/t/p/w342/xty7kinvhVH3RzMdjNQSpJj2pEm.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/q7iwBG89RLMdkXoYGdVxC9rRg8Y.jpg",
-      "description": "A motley group of London con artists pull of a series of daring and intricate stings.",
-      "releaseInfo": "2004",
+      "name": "Smiley's People",
+      "poster": "https://image.tmdb.org/t/p/w342/aGNRfWcIjIlVJfHsIgSfH7ZcMSq.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/zkOKjygpb41yZHJUoVRPUm6yj5B.jpg",
+      "description": "Called out of retirement to settle the affairs of a friend, Smiley finds his old organization, the Circus, so overwhelmed by political considerations that it doesn't want to know what happened. He begins to follow up the clues of his friends past days, discovering that the clues lead to a high person in the Russian Secret service, and a secret important enough to kill for.",
+      "releaseInfo": "1982",
       "genres": [
-        "Comedy",
-        "Crime",
         "Drama",
         "Mystery"
+      ]
+    },
+    {
+      "id": "tt0478942",
+      "type": "series",
+      "name": "Life on Mars",
+      "poster": "https://image.tmdb.org/t/p/w342/eoZzXx2DW8XeaIS8iYs0ePxH3DG.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/tlN8MGKlGZmJqYpwoqCB5YwLqBx.jpg",
+      "description": "A detective chief inspector from 2006 is investigating a serial killer when he is knocked over by a speeding car. Waking up, he finds himself mysteriously transported back in time to 1973. Initially struggling to come to terms with his situation, he has to come to terms with the old-fashioned technology and attitude of the day, while figuring out how he came to be trapped in the past.",
+      "releaseInfo": "2006",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery",
+        "Sci-Fi",
+        "Fantasy"
       ]
     },
     {
@@ -202,46 +216,18 @@
       ]
     },
     {
-      "id": "tt0083480",
+      "id": "tt0379632",
       "type": "series",
-      "name": "Smiley's People",
-      "poster": "https://image.tmdb.org/t/p/w342/aGNRfWcIjIlVJfHsIgSfH7ZcMSq.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/zkOKjygpb41yZHJUoVRPUm6yj5B.jpg",
-      "description": "Called out of retirement to settle the affairs of a friend, Smiley finds his old organization, the Circus, so overwhelmed by political considerations that it doesn't want to know what happened. He begins to follow up the clues of his friends past days, discovering that the clues lead to a high person in the Russian Secret service, and a secret important enough to kill for.",
-      "releaseInfo": "1982",
+      "name": "Hustle",
+      "poster": "https://image.tmdb.org/t/p/w342/xty7kinvhVH3RzMdjNQSpJj2pEm.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/kKqXTRXNuzC9LbqoQzWF5MOQvoC.jpg",
+      "description": "A motley group of London con artists pull of a series of daring and intricate stings.",
+      "releaseInfo": "2004",
       "genres": [
+        "Comedy",
+        "Crime",
         "Drama",
         "Mystery"
-      ]
-    },
-    {
-      "id": "tt9095260",
-      "type": "series",
-      "name": "Criminal Justice",
-      "poster": "https://image.tmdb.org/t/p/w342/eac9ylXW2mazqOI5L50uY9Rvmxr.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/hfkTZuQAYtrCkwEhV8c4K0xmU2c.jpg",
-      "description": "Sex, drugs and a gruesome murder. An edgy one night stand turns into a nightmare for Aditya, when he wakes up with blood on his hands. The evidence is stacked against him, but he doesn't remember the grisly crime. Is he guilty or not ?",
-      "releaseInfo": "2019",
-      "genres": [
-        "Crime",
-        "Mystery",
-        "Drama"
-      ]
-    },
-    {
-      "id": "tt0478942",
-      "type": "series",
-      "name": "Life on Mars",
-      "poster": "https://image.tmdb.org/t/p/w342/eoZzXx2DW8XeaIS8iYs0ePxH3DG.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/tlN8MGKlGZmJqYpwoqCB5YwLqBx.jpg",
-      "description": "A detective chief inspector from 2006 is investigating a serial killer when he is knocked over by a speeding car. Waking up, he finds himself mysteriously transported back in time to 1973. Initially struggling to come to terms with his situation, he has to come to terms with the old-fashioned technology and attitude of the day, while figuring out how he came to be trapped in the past.",
-      "releaseInfo": "2006",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Mystery",
-        "Sci-Fi",
-        "Fantasy"
       ]
     },
     {
@@ -273,6 +259,20 @@
         "Drama",
         "Crime",
         "Mystery"
+      ]
+    },
+    {
+      "id": "tt9095260",
+      "type": "series",
+      "name": "Criminal Justice",
+      "poster": "https://image.tmdb.org/t/p/w342/eac9ylXW2mazqOI5L50uY9Rvmxr.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/hfkTZuQAYtrCkwEhV8c4K0xmU2c.jpg",
+      "description": "Sex, drugs and a gruesome murder. An edgy one night stand turns into a nightmare for Aditya, when he wakes up with blood on his hands. The evidence is stacked against him, but he doesn't remember the grisly crime. Is he guilty or not ?",
+      "releaseInfo": "2019",
+      "genres": [
+        "Crime",
+        "Mystery",
+        "Drama"
       ]
     },
     {
@@ -372,6 +372,20 @@
       ]
     },
     {
+      "id": "tt2396135",
+      "type": "series",
+      "name": "Shetland",
+      "poster": "https://image.tmdb.org/t/p/w342/rKnxmir8m5I3RdSTdZr3jaQaCZi.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/AdlDrgoNCDu3naYjZMwmiklBHnV.jpg",
+      "description": "Created from the novels by award winning crime writer Ann Cleeves, Shetland follows DI Jimmy Perez and his team as they investigate crime within the close knit island community. In this isolated and sometimes inhospitable environment, the team have to rely on a uniquely resourceful style of policing.",
+      "releaseInfo": "2013",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ]
+    },
+    {
       "id": "tt13690576",
       "type": "series",
       "name": "Criminal Justice: Behind Closed Doors",
@@ -386,17 +400,17 @@
       ]
     },
     {
-      "id": "tt2396135",
+      "id": "tt0362192",
       "type": "series",
-      "name": "Shetland",
-      "poster": "https://image.tmdb.org/t/p/w342/rKnxmir8m5I3RdSTdZr3jaQaCZi.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/AdlDrgoNCDu3naYjZMwmiklBHnV.jpg",
-      "description": "Created from the novels by award winning crime writer Ann Cleeves, Shetland follows DI Jimmy Perez and his team as they investigate crime within the close knit island community. In this isolated and sometimes inhospitable environment, the team have to rely on a uniquely resourceful style of policing.",
-      "releaseInfo": "2013",
+      "name": "State of Play",
+      "poster": "https://image.tmdb.org/t/p/w342/qjgtpbPdj0sfhiCa79M5pS1pydT.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/iRHtu9gEyYhyJW6VoIBvK0oqxu5.jpg",
+      "description": "The murder of Sonia Baker, a young political researcher, leads journalist Cal McCaffrey to uncover complex links between government and big business.",
+      "releaseInfo": "2003",
       "genres": [
-        "Crime",
+        "Mystery",
         "Drama",
-        "Mystery"
+        "Crime"
       ]
     },
     {
@@ -413,20 +427,6 @@
       ]
     },
     {
-      "id": "tt0087756",
-      "type": "series",
-      "name": "Miss Marple: A Murder Is Announced",
-      "poster": "https://image.tmdb.org/t/p/w342/3MzWUqYabOX6hj9Z9tXElhnF6Gc.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/yOSInIsiFzuie6p3Jyn2Nsdq5hs.jpg",
-      "description": "An advertisement announcing the time and place of a forthcoming murder appears among the ads of the paper in the small village of Chipping Cleghorn.",
-      "releaseInfo": "1985",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Mystery"
-      ]
-    },
-    {
       "id": "tt0088833",
       "type": "series",
       "name": "Miss Marple: The Body in the Library",
@@ -434,6 +434,20 @@
       "background": "https://image.tmdb.org/t/p/w780/80MO31EkV2TZecRiVlBht1Qp9Sm.jpg",
       "description": "Amateur detective Miss Jane Marple investigates the murder of a young woman whose body is found in the library at Gossington Hall, home of Colonel and Mrs. Arthur Bantry.",
       "releaseInfo": "1984",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ]
+    },
+    {
+      "id": "tt0087756",
+      "type": "series",
+      "name": "Miss Marple: A Murder Is Announced",
+      "poster": "https://image.tmdb.org/t/p/w342/3MzWUqYabOX6hj9Z9tXElhnF6Gc.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/yOSInIsiFzuie6p3Jyn2Nsdq5hs.jpg",
+      "description": "An advertisement announcing the time and place of a forthcoming murder appears among the ads of the paper in the small village of Chipping Cleghorn.",
+      "releaseInfo": "1985",
       "genres": [
         "Crime",
         "Drama",
@@ -455,13 +469,13 @@
       ]
     },
     {
-      "id": "tt0362192",
+      "id": "tt0249301",
       "type": "series",
-      "name": "State of Play",
-      "poster": "https://image.tmdb.org/t/p/w342/qjgtpbPdj0sfhiCa79M5pS1pydT.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/iRHtu9gEyYhyJW6VoIBvK0oqxu5.jpg",
-      "description": "The murder of Sonia Baker, a young political researcher, leads journalist Cal McCaffrey to uncover complex links between government and big business.",
-      "releaseInfo": "2003",
+      "name": "Messiah",
+      "poster": "https://image.tmdb.org/t/p/w342/iPUUeDTrCj2RF0z5prSPjKkBLi6.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/ctoGOA3Nd0fNpDMqr61kAtebw7U.jpg",
+      "description": "Crime drama series following the investigations of DCI Red Metcalfe.",
+      "releaseInfo": "2001",
       "genres": [
         "Mystery",
         "Drama",
@@ -566,20 +580,6 @@
       ]
     },
     {
-      "id": "tt0249301",
-      "type": "series",
-      "name": "Messiah",
-      "poster": "https://image.tmdb.org/t/p/w342/iPUUeDTrCj2RF0z5prSPjKkBLi6.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/ctoGOA3Nd0fNpDMqr61kAtebw7U.jpg",
-      "description": "Crime drama series following the investigations of DCI Red Metcalfe.",
-      "releaseInfo": "2001",
-      "genres": [
-        "Mystery",
-        "Drama",
-        "Crime"
-      ]
-    },
-    {
       "id": "tt0091618",
       "type": "series",
       "name": "Miss Marple: Nemesis",
@@ -648,17 +648,17 @@
       ]
     },
     {
-      "id": "tt0423651",
+      "id": "tt4276618",
       "type": "series",
-      "name": "Fingersmith",
-      "poster": "https://image.tmdb.org/t/p/w342/jrPoKY5xDOeUyZ9NrswP37PWAAM.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/jT8IYK7rvMRgk1bMJZvJMo0g88I.jpg",
-      "description": "A young woman is hired as a maid to an heiress who lives a secluded life on a large countryside estate with her domineering uncle. But, the maid has a secret: she is a pickpocket recruited by a swindler posing as a gentleman to help him seduce the heiress to elope with him, rob her of her fortune, and lock her up in a madhouse. The plan seems to proceed according to plan until the women discover some unexpected emotions.",
-      "releaseInfo": "2005",
+      "name": "Strike",
+      "poster": "https://image.tmdb.org/t/p/w342/9IF5DMeUcEaPXclFAfyMGP8CRg5.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/ddkxC9D1dQdyInPGiVMTDXTSr7V.jpg",
+      "description": "A war veteran turned private detective operates out of a tiny office in London’s Denmark Street. Although wounded both physically and psychologically, his unique insight and background as a military police investigator prove crucial in solving complex crimes that have baffled the police. Based on the bestselling novels written by J.K. Rowling under the pseudonym Robert Galbraith.",
+      "releaseInfo": "2017",
       "genres": [
+        "Crime",
         "Drama",
-        "Mystery",
-        "Crime"
+        "Mystery"
       ]
     },
     {
@@ -689,16 +689,17 @@
       ]
     },
     {
-      "id": "tt38128417",
+      "id": "tt0423651",
       "type": "series",
-      "name": "A Tale of Two Cities",
-      "poster": "https://image.tmdb.org/t/p/w342/ht3OVVRBTrTeVtUVQiKSekjIFVH.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/1erQOjm3PZP6PNVRIuxdNmesCBu.jpg",
-      "description": "A pair of lookalikes, one a former French aristocrat and the other an alcoholic English lawyer, fall in love with the same woman amidst the turmoil of the French Revolution.",
-      "releaseInfo": "2026",
+      "name": "Fingersmith",
+      "poster": "https://image.tmdb.org/t/p/w342/jrPoKY5xDOeUyZ9NrswP37PWAAM.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/jT8IYK7rvMRgk1bMJZvJMo0g88I.jpg",
+      "description": "A young woman is hired as a maid to an heiress who lives a secluded life on a large countryside estate with her domineering uncle. But, the maid has a secret: she is a pickpocket recruited by a swindler posing as a gentleman to help him seduce the heiress to elope with him, rob her of her fortune, and lock her up in a madhouse. The plan seems to proceed according to plan until the women discover some unexpected emotions.",
+      "releaseInfo": "2005",
       "genres": [
         "Drama",
-        "Mystery"
+        "Mystery",
+        "Crime"
       ]
     },
     {
@@ -712,34 +713,6 @@
       "genres": [
         "Sci-Fi",
         "Fantasy",
-        "Mystery"
-      ]
-    },
-    {
-      "id": "tt0259733",
-      "type": "series",
-      "name": "Waking the Dead",
-      "poster": "https://image.tmdb.org/t/p/w342/pthoQb9tOrM0gi43ZER4cOKgm8D.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/q5pHoCGndSOcedKDY5nSDIrtBBH.jpg",
-      "description": "A detective team apply new techniques to old crimes as they solve cold cases.",
-      "releaseInfo": "2001",
-      "genres": [
-        "Crime",
-        "Mystery",
-        "Drama"
-      ]
-    },
-    {
-      "id": "tt3877200",
-      "type": "series",
-      "name": "The Missing",
-      "poster": "https://image.tmdb.org/t/p/w342/yZnR6EccMv4Evcady5M8MSzAmuq.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/6LNiGx7KfdTPrIkkl6MjAXaDHmJ.jpg",
-      "description": "A gripping anthological relationship thriller series exploring the emotional fallout of a child's abduction not only on the family but on the wider community, told over two time frames.",
-      "releaseInfo": "2014",
-      "genres": [
-        "Crime",
-        "Drama",
         "Mystery"
       ]
     },
@@ -787,13 +760,13 @@
       ]
     },
     {
-      "id": "tt4276618",
+      "id": "tt3877200",
       "type": "series",
-      "name": "Strike",
-      "poster": "https://image.tmdb.org/t/p/w342/9IF5DMeUcEaPXclFAfyMGP8CRg5.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/x9yqsGeZjqmlCh5qVfhmFPp2kcH.jpg",
-      "description": "A war veteran turned private detective operates out of a tiny office in London’s Denmark Street. Although wounded both physically and psychologically, his unique insight and background as a military police investigator prove crucial in solving complex crimes that have baffled the police. Based on the bestselling novels written by J.K. Rowling under the pseudonym Robert Galbraith.",
-      "releaseInfo": "2017",
+      "name": "The Missing",
+      "poster": "https://image.tmdb.org/t/p/w342/yZnR6EccMv4Evcady5M8MSzAmuq.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/6LNiGx7KfdTPrIkkl6MjAXaDHmJ.jpg",
+      "description": "A gripping anthological relationship thriller series exploring the emotional fallout of a child's abduction not only on the family but on the wider community, told over two time frames.",
+      "releaseInfo": "2014",
       "genres": [
         "Crime",
         "Drama",
@@ -857,6 +830,19 @@
       ]
     },
     {
+      "id": "tt38128417",
+      "type": "series",
+      "name": "A Tale of Two Cities",
+      "poster": "https://image.tmdb.org/t/p/w342/ht3OVVRBTrTeVtUVQiKSekjIFVH.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/1erQOjm3PZP6PNVRIuxdNmesCBu.jpg",
+      "description": "A pair of lookalikes, one a former French aristocrat and the other an alcoholic English lawyer, fall in love with the same woman amidst the turmoil of the French Revolution.",
+      "releaseInfo": "2026",
+      "genres": [
+        "Drama",
+        "Mystery"
+      ]
+    },
+    {
       "id": "tt6889090",
       "type": "series",
       "name": "The Miniaturist",
@@ -865,6 +851,34 @@
       "description": "Nella Oortman's life changes drastically when she marries a wealthy merchant and moves to Amsterdam. As she struggles to win her husband's affection, she discovers dark secrets along the way.",
       "releaseInfo": "2017",
       "genres": [
+        "Mystery",
+        "Drama"
+      ]
+    },
+    {
+      "id": "tt1618371",
+      "type": "series",
+      "name": "Zen",
+      "poster": "https://image.tmdb.org/t/p/w342/7F6RieTb4Z6MrArT0pZiokYyCw.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/k4rM2guvCZCk29rKRscf64Mg1xW.jpg",
+      "description": "Zen is a British television mini series produced by Left Bank Pictures for the BBC, co-produced with WGBH Boston for its Masterpiece anthology series, Mediaset and ZDF. It stars Rufus Sewell and Caterina Murino and is based on the Aurelio Zen detective novels by Michael Dibdin. The series was filmed on location in Italy, but the dialogue is in English. The series, which comprises three 90-minute films, was broadcast in the United Kingdom on Sunday evenings from 2 January 2011 on BBC One. The three films were based on the books Vendetta, Cabal and Ratking.",
+      "releaseInfo": "2011",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ]
+    },
+    {
+      "id": "tt0259733",
+      "type": "series",
+      "name": "Waking the Dead",
+      "poster": "https://image.tmdb.org/t/p/w342/pthoQb9tOrM0gi43ZER4cOKgm8D.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/q5pHoCGndSOcedKDY5nSDIrtBBH.jpg",
+      "description": "A detective team apply new techniques to old crimes as they solve cold cases.",
+      "releaseInfo": "2001",
+      "genres": [
+        "Crime",
         "Mystery",
         "Drama"
       ]
@@ -900,20 +914,6 @@
         "Adventure",
         "Drama",
         "Crime"
-      ]
-    },
-    {
-      "id": "tt1618371",
-      "type": "series",
-      "name": "Zen",
-      "poster": "https://image.tmdb.org/t/p/w342/7F6RieTb4Z6MrArT0pZiokYyCw.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/k4rM2guvCZCk29rKRscf64Mg1xW.jpg",
-      "description": "Zen is a British television mini series produced by Left Bank Pictures for the BBC, co-produced with WGBH Boston for its Masterpiece anthology series, Mediaset and ZDF. It stars Rufus Sewell and Caterina Murino and is based on the Aurelio Zen detective novels by Michael Dibdin. The series was filmed on location in Italy, but the dialogue is in English. The series, which comprises three 90-minute films, was broadcast in the United Kingdom on Sunday evenings from 2 January 2011 on BBC One. The three films were based on the books Vendetta, Cabal and Ratking.",
-      "releaseInfo": "2011",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Mystery"
       ]
     },
     {
@@ -988,20 +988,6 @@
       ]
     },
     {
-      "id": "tt7526498",
-      "type": "series",
-      "name": "Shakespeare & Hathaway - Private Investigators",
-      "poster": "https://image.tmdb.org/t/p/w342/s3NOaMERvhLD88SLKYRUs7HmM1i.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/anx7BeEtPjH38EoNKTXyx0B67WX.jpg",
-      "description": "Frank Hathaway, a hardboiled private investigator, and his rookie sidekick Lu Shakespeare form the unlikeliest of partnerships as they investigate the secrets of rural Warwickshire's residents.",
-      "releaseInfo": "2018",
-      "genres": [
-        "Comedy",
-        "Drama",
-        "Mystery"
-      ]
-    },
-    {
       "id": "tt10948716",
       "type": "series",
       "name": "Inside Man",
@@ -1029,17 +1015,17 @@
       ]
     },
     {
-      "id": "tt3484180",
+      "id": "tt6118426",
       "type": "series",
-      "name": "Remember Me",
-      "poster": "https://image.tmdb.org/t/p/w342/2YH1gywyt5mGOcM6ar7cgOqKRH2.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/k3v8dyyvnA7aikOdM0jr5rb2toD.jpg",
-      "description": "Tom Parfitt fakes an injury in order to escape from his monotonous lifestyle and head to a care center. However, upon his arrival, the staff experiences several strange instances, including a murder.",
-      "releaseInfo": "2014",
+      "name": "Ordeal by Innocence",
+      "poster": "https://image.tmdb.org/t/p/w342/fCNgaOIViqrFyo9duHUd76h50BZ.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/pbiH13zw34FPkZm396zFliiqiBU.jpg",
+      "description": "The black sheep of the Argyll family, Jack Argyll, was accused of murdering their matriarch a year ago, but now a man shows up on their doorstep claiming Jack’s innocence. The family must come to terms with this news and the fact that the real killer might still be among them.",
+      "releaseInfo": "2018",
       "genres": [
+        "Crime",
         "Drama",
-        "Mystery",
-        "Crime"
+        "Mystery"
       ]
     },
     {
@@ -1073,34 +1059,6 @@
       ]
     },
     {
-      "id": "tt0163492",
-      "type": "series",
-      "name": "Sherlock Holmes",
-      "poster": "https://image.tmdb.org/t/p/w342/jR55Mp5TG9vOBBbTQonPphJQSk2.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/ugCPYic47kfffoEdXESqGTbgGtu.jpg",
-      "description": "Sherlock Holmes (also known as 'Sir Arthur Conan Doyle's Sherlock Holmes') is a series of Sherlock Holmes adaptations produced by British television company BBC between 1964 and 1968. This was the second screen adaption of Sherlock Holmes for BBC Television.",
-      "releaseInfo": "1964",
-      "genres": [
-        "Mystery",
-        "Crime",
-        "Drama"
-      ]
-    },
-    {
-      "id": "tt6118426",
-      "type": "series",
-      "name": "Ordeal by Innocence",
-      "poster": "https://image.tmdb.org/t/p/w342/fCNgaOIViqrFyo9duHUd76h50BZ.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/pbiH13zw34FPkZm396zFliiqiBU.jpg",
-      "description": "The black sheep of the Argyll family, Jack Argyll, was accused of murdering their matriarch a year ago, but now a man shows up on their doorstep claiming Jack’s innocence. The family must come to terms with this news and the fact that the real killer might still be among them.",
-      "releaseInfo": "2018",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Mystery"
-      ]
-    },
-    {
       "id": "tt13994572",
       "type": "series",
       "name": "Sherwood",
@@ -1110,6 +1068,20 @@
       "releaseInfo": "2022",
       "genres": [
         "Crime",
+        "Mystery"
+      ]
+    },
+    {
+      "id": "tt7526498",
+      "type": "series",
+      "name": "Shakespeare & Hathaway - Private Investigators",
+      "poster": "https://image.tmdb.org/t/p/w342/s3NOaMERvhLD88SLKYRUs7HmM1i.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/anx7BeEtPjH38EoNKTXyx0B67WX.jpg",
+      "description": "Frank Hathaway, a hardboiled private investigator, and his rookie sidekick Lu Shakespeare form the unlikeliest of partnerships as they investigate the secrets of rural Warwickshire's residents.",
+      "releaseInfo": "2018",
+      "genres": [
+        "Comedy",
+        "Drama",
         "Mystery"
       ]
     },
@@ -1125,6 +1097,34 @@
         "Drama",
         "Crime",
         "Mystery"
+      ]
+    },
+    {
+      "id": "tt0163492",
+      "type": "series",
+      "name": "Sherlock Holmes",
+      "poster": "https://image.tmdb.org/t/p/w342/jR55Mp5TG9vOBBbTQonPphJQSk2.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/ugCPYic47kfffoEdXESqGTbgGtu.jpg",
+      "description": "Sherlock Holmes (also known as 'Sir Arthur Conan Doyle's Sherlock Holmes') is a series of Sherlock Holmes adaptations produced by British television company BBC between 1964 and 1968. This was the second screen adaption of Sherlock Holmes for BBC Television.",
+      "releaseInfo": "1964",
+      "genres": [
+        "Mystery",
+        "Crime",
+        "Drama"
+      ]
+    },
+    {
+      "id": "tt3484180",
+      "type": "series",
+      "name": "Remember Me",
+      "poster": "https://image.tmdb.org/t/p/w342/2YH1gywyt5mGOcM6ar7cgOqKRH2.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/k3v8dyyvnA7aikOdM0jr5rb2toD.jpg",
+      "description": "Tom Parfitt fakes an injury in order to escape from his monotonous lifestyle and head to a care center. However, upon his arrival, the staff experiences several strange instances, including a murder.",
+      "releaseInfo": "2014",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Crime"
       ]
     },
     {
@@ -1348,20 +1348,6 @@
       ]
     },
     {
-      "id": "tt6729080",
-      "type": "series",
-      "name": "Collateral",
-      "poster": "https://image.tmdb.org/t/p/w342/3ekqFDb0IbY7pJbL772TEs2GifX.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/sUxYUt32gaizp9kCI5hzy3x1ehJ.jpg",
-      "description": "When a pizza delivery driver is shot dead in south London, a tenacious detective goes after the people traffickers behind his murder and unravels a conspiracy that goes to the top.",
-      "releaseInfo": "2018",
-      "genres": [
-        "Drama",
-        "Crime",
-        "Mystery"
-      ]
-    },
-    {
       "id": "tt7660730",
       "type": "series",
       "name": "Black Earth Rising",
@@ -1390,16 +1376,30 @@
       ]
     },
     {
-      "id": "tt5336698",
+      "id": "tt6729080",
       "type": "series",
-      "name": "Apple Tree Yard",
-      "poster": "https://image.tmdb.org/t/p/w342/4KgTAANgyxOLlDMPQD4vwe0AOQR.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/dSQvrQdkPB3e7348zjeoeTlNZwh.jpg",
-      "description": "What starts out as a simple, reckless mid-life affair between a genetic scientist named Yvonne and a Westminster paper pusher takes an intriguing turn when she realizes he’s a spook – then suddenly gets very dark indeed. A provocative study of obsession, longing and just how far down a criminal path desire can take you.",
-      "releaseInfo": "2017",
+      "name": "Collateral",
+      "poster": "https://image.tmdb.org/t/p/w342/3ekqFDb0IbY7pJbL772TEs2GifX.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/sUxYUt32gaizp9kCI5hzy3x1ehJ.jpg",
+      "description": "When a pizza delivery driver is shot dead in south London, a tenacious detective goes after the people traffickers behind his murder and unravels a conspiracy that goes to the top.",
+      "releaseInfo": "2018",
       "genres": [
         "Drama",
+        "Crime",
         "Mystery"
+      ]
+    },
+    {
+      "id": "tt19788500",
+      "type": "series",
+      "name": "Red Rose",
+      "poster": "https://image.tmdb.org/t/p/w342/pLJhY7K0FQwO3oa6UyPCSw4D9bl.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/8u6btHEx6knRmtaHQtcytiM6XHd.jpg",
+      "description": "When one of a group of friends downloads the mysterious Red Rose app, plans change. What starts innocently as a game of admiration rapidly descends into something much darker.",
+      "releaseInfo": "2022",
+      "genres": [
+        "Mystery",
+        "Drama"
       ]
     }
   ]

@@ -1,32 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt2442560",
-      "type": "series",
-      "name": "Peaky Blinders",
-      "poster": "https://image.tmdb.org/t/p/w342/vUUqzWa2LnHIVqkaKVlVGkVcZIW.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/dzq83RHwQcnP6WGJ6YkenIqeaa5.jpg",
-      "description": "A gangster family epic set in 1919 Birmingham, England and centered on a gang who sew razor blades in the peaks of their caps, and their fierce boss Tommy Shelby, who means to move up in the world.",
-      "releaseInfo": "2013",
-      "genres": [
-        "Drama",
-        "Crime"
-      ]
-    },
-    {
-      "id": "tt7016936",
-      "type": "series",
-      "name": "Killing Eve",
-      "poster": "https://image.tmdb.org/t/p/w342/4wKhTVw8aGq5AZMa0Q1spERdi7n.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/2eR0H27Us1tvbjd95oW7WhiKioC.jpg",
-      "description": "A security consultant hunts for a ruthless assassin. Equally obsessed with each other, they go head to head in an epic game of cat-and-mouse.",
-      "releaseInfo": "2018",
-      "genres": [
-        "Crime",
-        "Drama"
-      ]
-    },
-    {
       "id": "tt0088512",
       "type": "series",
       "name": "EastEnders",
@@ -48,20 +22,6 @@
       "background": "https://image.tmdb.org/t/p/w780/qVmgq1KXBp6BF2EqYPPaUG9iUGy.jpg",
       "description": "The peacefulness of the Midsomer community is shattered by violent crimes, suspects are placed under suspicion, and it is up to a veteran DCI and his young sergeant to calmly and diligently eliminate the innocent and ruthlessly pursue the guilty. ",
       "releaseInfo": "1997",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Mystery"
-      ]
-    },
-    {
-      "id": "tt1475582",
-      "type": "series",
-      "name": "Sherlock",
-      "poster": "https://image.tmdb.org/t/p/w342/7WTsnHkbA0FaG6R9twfFde0I9hl.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/8rvLEmdI4gLrMO1rLqbNdnNcPFE.jpg",
-      "description": "A modern update finds the famous sleuth and his doctor partner solving crime in 21st century London.",
-      "releaseInfo": "2010",
       "genres": [
         "Crime",
         "Drama",
@@ -97,17 +57,16 @@
       ]
     },
     {
-      "id": "tt2396135",
+      "id": "tt2442560",
       "type": "series",
-      "name": "Shetland",
-      "poster": "https://image.tmdb.org/t/p/w342/rKnxmir8m5I3RdSTdZr3jaQaCZi.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/AdlDrgoNCDu3naYjZMwmiklBHnV.jpg",
-      "description": "Created from the novels by award winning crime writer Ann Cleeves, Shetland follows DI Jimmy Perez and his team as they investigate crime within the close knit island community. In this isolated and sometimes inhospitable environment, the team have to rely on a uniquely resourceful style of policing.",
+      "name": "Peaky Blinders",
+      "poster": "https://image.tmdb.org/t/p/w342/vUUqzWa2LnHIVqkaKVlVGkVcZIW.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/dzq83RHwQcnP6WGJ6YkenIqeaa5.jpg",
+      "description": "A gangster family epic set in 1919 Birmingham, England and centered on a gang who sew razor blades in the peaks of their caps, and their fierce boss Tommy Shelby, who means to move up in the world.",
       "releaseInfo": "2013",
       "genres": [
-        "Crime",
         "Drama",
-        "Mystery"
+        "Crime"
       ]
     },
     {
@@ -125,17 +84,45 @@
       ]
     },
     {
-      "id": "tt1474684",
+      "id": "tt2396135",
       "type": "series",
-      "name": "Luther",
-      "poster": "https://image.tmdb.org/t/p/w342/hDxOMX8zzH1FiqKWVBzNaYGBkle.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/A2qdFRq9oJDC5E7fbgSS4POUMDF.jpg",
-      "description": "A dark psychological crime drama starring Idris Elba as Luther, a man struggling with his own terrible demons, who might be as dangerous as the depraved murderers he hunts.",
-      "releaseInfo": "2010",
+      "name": "Shetland",
+      "poster": "https://image.tmdb.org/t/p/w342/rKnxmir8m5I3RdSTdZr3jaQaCZi.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/AdlDrgoNCDu3naYjZMwmiklBHnV.jpg",
+      "description": "Created from the novels by award winning crime writer Ann Cleeves, Shetland follows DI Jimmy Perez and his team as they investigate crime within the close knit island community. In this isolated and sometimes inhospitable environment, the team have to rely on a uniquely resourceful style of policing.",
+      "releaseInfo": "2013",
       "genres": [
         "Crime",
         "Drama",
         "Mystery"
+      ]
+    },
+    {
+      "id": "tt4276618",
+      "type": "series",
+      "name": "Strike",
+      "poster": "https://image.tmdb.org/t/p/w342/9IF5DMeUcEaPXclFAfyMGP8CRg5.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/ddkxC9D1dQdyInPGiVMTDXTSr7V.jpg",
+      "description": "A war veteran turned private detective operates out of a tiny office in London’s Denmark Street. Although wounded both physically and psychologically, his unique insight and background as a military police investigator prove crucial in solving complex crimes that have baffled the police. Based on the bestselling novels written by J.K. Rowling under the pseudonym Robert Galbraith.",
+      "releaseInfo": "2017",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ]
+    },
+    {
+      "id": "tt0259733",
+      "type": "series",
+      "name": "Waking the Dead",
+      "poster": "https://image.tmdb.org/t/p/w342/pthoQb9tOrM0gi43ZER4cOKgm8D.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/q5pHoCGndSOcedKDY5nSDIrtBBH.jpg",
+      "description": "A detective team apply new techniques to old crimes as they solve cold cases.",
+      "releaseInfo": "2001",
+      "genres": [
+        "Crime",
+        "Mystery",
+        "Drama"
       ]
     },
     {
@@ -154,17 +141,31 @@
       ]
     },
     {
-      "id": "tt0259733",
+      "id": "tt1475582",
       "type": "series",
-      "name": "Waking the Dead",
-      "poster": "https://image.tmdb.org/t/p/w342/pthoQb9tOrM0gi43ZER4cOKgm8D.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/q5pHoCGndSOcedKDY5nSDIrtBBH.jpg",
-      "description": "A detective team apply new techniques to old crimes as they solve cold cases.",
-      "releaseInfo": "2001",
+      "name": "Sherlock",
+      "poster": "https://image.tmdb.org/t/p/w342/7WTsnHkbA0FaG6R9twfFde0I9hl.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/8rvLEmdI4gLrMO1rLqbNdnNcPFE.jpg",
+      "description": "A modern update finds the famous sleuth and his doctor partner solving crime in 21st century London.",
+      "releaseInfo": "2010",
       "genres": [
         "Crime",
-        "Mystery",
-        "Drama"
+        "Drama",
+        "Mystery"
+      ]
+    },
+    {
+      "id": "tt0108756",
+      "type": "series",
+      "name": "Due South",
+      "poster": "https://image.tmdb.org/t/p/w342/5j0mNks65Py4fW1GeYpGHe7BN3V.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/cfpEjMTT3BZxa7ohtK4fY7ETL81.jpg",
+      "description": "Constable Benton Fraser, an officer of the Royal Canadian Mounted Police, is attached to the Canadian consulate but works with Chicago Police Department to solve crimes.",
+      "releaseInfo": "1994",
+      "genres": [
+        "Drama",
+        "Crime",
+        "Comedy"
       ]
     },
     {
@@ -189,7 +190,7 @@
       "type": "series",
       "name": "Hustle",
       "poster": "https://image.tmdb.org/t/p/w342/xty7kinvhVH3RzMdjNQSpJj2pEm.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/q7iwBG89RLMdkXoYGdVxC9rRg8Y.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/kKqXTRXNuzC9LbqoQzWF5MOQvoC.jpg",
       "description": "A motley group of London con artists pull of a series of daring and intricate stings.",
       "releaseInfo": "2004",
       "genres": [
@@ -200,40 +201,26 @@
       ]
     },
     {
-      "id": "tt0108756",
+      "id": "tt7016936",
       "type": "series",
-      "name": "Due South",
-      "poster": "https://image.tmdb.org/t/p/w342/5j0mNks65Py4fW1GeYpGHe7BN3V.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/cfpEjMTT3BZxa7ohtK4fY7ETL81.jpg",
-      "description": "Constable Benton Fraser, an officer of the Royal Canadian Mounted Police, is attached to the Canadian consulate but works with Chicago Police Department to solve crimes.",
-      "releaseInfo": "1994",
+      "name": "Killing Eve",
+      "poster": "https://image.tmdb.org/t/p/w342/4wKhTVw8aGq5AZMa0Q1spERdi7n.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/2eR0H27Us1tvbjd95oW7WhiKioC.jpg",
+      "description": "A security consultant hunts for a ruthless assassin. Equally obsessed with each other, they go head to head in an epic game of cat-and-mouse.",
+      "releaseInfo": "2018",
       "genres": [
-        "Drama",
         "Crime",
-        "Comedy"
+        "Drama"
       ]
     },
     {
-      "id": "tt1769411",
+      "id": "tt2303687",
       "type": "series",
-      "name": "Accused",
-      "poster": "https://image.tmdb.org/t/p/w342/cNTmeTD26zh3IGmWbiByHdsk8Ky.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/oY2gPpKUhfUOK2i4Jr7xs0LXLhH.jpg",
-      "description": "How certain people end up being accused of a crime.",
-      "releaseInfo": "2010",
-      "genres": [
-        "Drama",
-        "Crime"
-      ]
-    },
-    {
-      "id": "tt4276618",
-      "type": "series",
-      "name": "Strike",
-      "poster": "https://image.tmdb.org/t/p/w342/9IF5DMeUcEaPXclFAfyMGP8CRg5.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/x9yqsGeZjqmlCh5qVfhmFPp2kcH.jpg",
-      "description": "A war veteran turned private detective operates out of a tiny office in London’s Denmark Street. Although wounded both physically and psychologically, his unique insight and background as a military police investigator prove crucial in solving complex crimes that have baffled the police. Based on the bestselling novels written by J.K. Rowling under the pseudonym Robert Galbraith.",
-      "releaseInfo": "2017",
+      "name": "Line of Duty",
+      "poster": "https://image.tmdb.org/t/p/w342/pBAp7VfKVQKQIiLRJHZSMGtyXAB.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/5ZLEFPayOJr3KhXPoAnLWdVQJem.jpg",
+      "description": "A drama about the investigations of AC-12, a controversial police anticorruption unit.",
+      "releaseInfo": "2012",
       "genres": [
         "Crime",
         "Drama",
@@ -255,13 +242,13 @@
       ]
     },
     {
-      "id": "tt2303687",
+      "id": "tt1474684",
       "type": "series",
-      "name": "Line of Duty",
-      "poster": "https://image.tmdb.org/t/p/w342/pBAp7VfKVQKQIiLRJHZSMGtyXAB.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/5ZLEFPayOJr3KhXPoAnLWdVQJem.jpg",
-      "description": "A drama about the investigations of AC-12, a controversial police anticorruption unit.",
-      "releaseInfo": "2012",
+      "name": "Luther",
+      "poster": "https://image.tmdb.org/t/p/w342/hDxOMX8zzH1FiqKWVBzNaYGBkle.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/A2qdFRq9oJDC5E7fbgSS4POUMDF.jpg",
+      "description": "A dark psychological crime drama starring Idris Elba as Luther, a man struggling with his own terrible demons, who might be as dangerous as the depraved murderers he hunts.",
+      "releaseInfo": "2010",
       "genres": [
         "Crime",
         "Drama",
@@ -283,16 +270,16 @@
       ]
     },
     {
-      "id": "tt21161156",
+      "id": "tt14466018",
       "type": "series",
-      "name": "Beyond Paradise",
-      "poster": "https://image.tmdb.org/t/p/w342/1zyKeMDCLpn2UK6hxU2IrVLgot2.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/zlFXtd5UxmtgWfP5mxDYaaYAO3v.jpg",
-      "description": "After leaving paradise and seeking a quieter life, Humphrey has taken a job as Detective Inspector in his fiancée Martha's hometown. But with the high crime rate, maybe things will be louder than expected.",
+      "name": "Blue Lights",
+      "poster": "https://image.tmdb.org/t/p/w342/e0dGmNA9Wory3p526RX6oTpMVbF.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/rq8QIg9YJxQoEgKAde3PTspHtnQ.jpg",
+      "description": "Follows rookie police officers working in Belfast, a city in which being a frontline response cop comes with unique pressures and dangers.",
       "releaseInfo": "2023",
       "genres": [
-        "Drama",
-        "Crime"
+        "Crime",
+        "Drama"
       ]
     },
     {
@@ -338,19 +325,6 @@
       ]
     },
     {
-      "id": "tt14466018",
-      "type": "series",
-      "name": "Blue Lights",
-      "poster": "https://image.tmdb.org/t/p/w342/e0dGmNA9Wory3p526RX6oTpMVbF.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/rq8QIg9YJxQoEgKAde3PTspHtnQ.jpg",
-      "description": "Follows rookie police officers working in Belfast, a city in which being a frontline response cop comes with unique pressures and dangers.",
-      "releaseInfo": "2023",
-      "genres": [
-        "Crime",
-        "Drama"
-      ]
-    },
-    {
       "id": "tt0943690",
       "type": "series",
       "name": "M.I. High",
@@ -364,19 +338,6 @@
         "Crime",
         "Comedy",
         "Family"
-      ]
-    },
-    {
-      "id": "tt14321914",
-      "type": "series",
-      "name": "The Chelsea Detective",
-      "poster": "https://image.tmdb.org/t/p/w342/qIIgEH9KfDchh44YH7hJH8nXIoj.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/izA8dORQJsva6AwFsOBxoOmawnp.jpg",
-      "description": "Detective Inspector Max Arnold lives on a battered houseboat at the end of Cheyne Walk after separating from his art dealer wife Astrid. The son of a local bookshop owner, Max is a far cry from the affluent elite whose crimes he'll help solve along with D.C. Priya Shamsie.",
-      "releaseInfo": "2022",
-      "genres": [
-        "Crime",
-        "Mystery"
       ]
     },
     {
@@ -395,13 +356,26 @@
       ]
     },
     {
-      "id": "tt2401256",
+      "id": "tt21161156",
       "type": "series",
-      "name": "The Night Of",
-      "poster": "https://image.tmdb.org/t/p/w342/q13XJHdnsmxQL9rXRcnNDrZGHjO.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/pXxaORRHxvdfdpZ5kux619UsBL4.jpg",
-      "description": "After a night of partying with a female stranger, a man wakes up to find her stabbed to death and is charged with her murder.",
-      "releaseInfo": "2016",
+      "name": "Beyond Paradise",
+      "poster": "https://image.tmdb.org/t/p/w342/1zyKeMDCLpn2UK6hxU2IrVLgot2.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/zlFXtd5UxmtgWfP5mxDYaaYAO3v.jpg",
+      "description": "After leaving paradise and seeking a quieter life, Humphrey has taken a job as Detective Inspector in his fiancée Martha's hometown. But with the high crime rate, maybe things will be louder than expected.",
+      "releaseInfo": "2023",
+      "genres": [
+        "Drama",
+        "Crime"
+      ]
+    },
+    {
+      "id": "tt3428912",
+      "type": "series",
+      "name": "Happy Valley",
+      "poster": "https://image.tmdb.org/t/p/w342/xZK5iQSrn2mouZEk2PwyLPCwa4u.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/zG1K7njAaHcLElUKqNRqmVEbXdh.jpg",
+      "description": "Happy Valley is a dark, funny, multi-layered thriller revolving around the personal and professional life of Catherine, a dedicated, experienced, hard-working copper. She is also a bereaved mother who looks after her orphaned grandchild.",
+      "releaseInfo": "2014",
       "genres": [
         "Crime",
         "Drama",
@@ -419,6 +393,114 @@
       "genres": [
         "Crime",
         "Drama"
+      ]
+    },
+    {
+      "id": "tt7985576",
+      "type": "series",
+      "name": "The Serpent",
+      "poster": "https://image.tmdb.org/t/p/w342/mZve7vS8S7nyYMIJ5rJrjzOGwAZ.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/gawTr5Nfn7DZpFAYqznbFYJ7aj9.jpg",
+      "description": "The remarkable story of how murderer Charles Sobhraj was captured. As the chief suspect in unsolved murders of young Western travellers across India, Thailand and Nepal’s ‘Hippie Trail’ in 1975 and 1976, Sobhraj had repeatedly slipped from the grasp of authorities worldwide to become Interpol's most wanted man, with arrest warrants on three different continents.",
+      "releaseInfo": "2021",
+      "genres": [
+        "Drama",
+        "Crime"
+      ]
+    },
+    {
+      "id": "tt14321914",
+      "type": "series",
+      "name": "The Chelsea Detective",
+      "poster": "https://image.tmdb.org/t/p/w342/qIIgEH9KfDchh44YH7hJH8nXIoj.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/izA8dORQJsva6AwFsOBxoOmawnp.jpg",
+      "description": "Detective Inspector Max Arnold lives on a battered houseboat at the end of Cheyne Walk after separating from his art dealer wife Astrid. The son of a local bookshop owner, Max is a far cry from the affluent elite whose crimes he'll help solve along with D.C. Priya Shamsie.",
+      "releaseInfo": "2022",
+      "genres": [
+        "Crime",
+        "Mystery"
+      ]
+    },
+    {
+      "id": "tt2401256",
+      "type": "series",
+      "name": "The Night Of",
+      "poster": "https://image.tmdb.org/t/p/w342/q13XJHdnsmxQL9rXRcnNDrZGHjO.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/pXxaORRHxvdfdpZ5kux619UsBL4.jpg",
+      "description": "After a night of partying with a female stranger, a man wakes up to find her stabbed to death and is charged with her murder.",
+      "releaseInfo": "2016",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ]
+    },
+    {
+      "id": "tt4047038",
+      "type": "series",
+      "name": "Dirk Gently's Holistic Detective Agency",
+      "poster": "https://image.tmdb.org/t/p/w342/q8oMpXPEAUJJ0KztsRs5K51T2lo.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/ey9RcQXlp8hm0o7fFQfFza3JB5F.jpg",
+      "description": "A comedic thriller that follows the bizarre adventures of eccentric “holistic” detective Dirk Gently and his reluctant assistant Todd. An adaptation of Douglas Adams’ wildly successful comic novels.",
+      "releaseInfo": "2016",
+      "genres": [
+        "Comedy",
+        "Sci-Fi",
+        "Fantasy",
+        "Crime"
+      ]
+    },
+    {
+      "id": "tt13138834",
+      "type": "series",
+      "name": "Time",
+      "poster": "https://image.tmdb.org/t/p/w342/ozngyBGF4uuxIrs1ZpE8rbPus8S.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/yPkRxn3HKBJig1IJes7PQMF2iUC.jpg",
+      "description": "Guilt, violence and impossible choices – what does it take to survive?",
+      "releaseInfo": "2021",
+      "genres": [
+        "Drama",
+        "Crime"
+      ]
+    },
+    {
+      "id": "tt11846996",
+      "type": "series",
+      "name": "Vigil",
+      "poster": "https://image.tmdb.org/t/p/w342/mmNjcRq47U1UVPnOuD2EYxx6Dno.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/bfL7ZRhYJn5rYq9DYZL4Wf5qboL.jpg",
+      "description": "The mysterious disappearance of a Scottish fishing trawler and a death on-board the submarine HMS Vigil bring the police into conflict with the Navy and British security services. DCI Amy Silva and DS Kirsten Longacre lead an investigation on land and at sea into a conspiracy that goes to the very heart of Britain’s national security.",
+      "releaseInfo": "2021",
+      "genres": [
+        "Drama",
+        "Crime"
+      ]
+    },
+    {
+      "id": "tt1178618",
+      "type": "series",
+      "name": "Wallander",
+      "poster": "https://image.tmdb.org/t/p/w342/xK5jgSqoOfKwNG0WwrFObmIq0YJ.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/iw1nqLAcPbsrcYYEgrkNKezWQDj.jpg",
+      "description": "This drama follows Inspector Kurt Wallander – a middle-aged everyman – as he struggles against a rising tide of violence in the apparently sleepy backwaters in and around Ystad in Skane, southern Sweden. Based on the international best-selling books by Henning Mankell.",
+      "releaseInfo": "2008",
+      "genres": [
+        "Drama",
+        "Crime",
+        "Mystery"
+      ]
+    },
+    {
+      "id": "tt0127376",
+      "type": "series",
+      "name": "Hetty Wainthropp Investigates",
+      "poster": "https://image.tmdb.org/t/p/w342/tsdtYwBORsbk37ne5AE34ipZYKG.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/c7PjcjhOZTdUGyFmeBcL1ZfAKL0.jpg",
+      "description": "Instead of spending her golden years lying down, the indomitable Hetty Wainthropp found her calling late in life. Combining common sense, her husband, and her pocketbook, this senior sleuth takes on all the cases the police deem too minor.",
+      "releaseInfo": "1996",
+      "genres": [
+        "Drama",
+        "Crime"
       ]
     },
     {
@@ -448,75 +530,6 @@
       ]
     },
     {
-      "id": "tt0127376",
-      "type": "series",
-      "name": "Hetty Wainthropp Investigates",
-      "poster": "https://image.tmdb.org/t/p/w342/tsdtYwBORsbk37ne5AE34ipZYKG.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/c7PjcjhOZTdUGyFmeBcL1ZfAKL0.jpg",
-      "description": "Instead of spending her golden years lying down, the indomitable Hetty Wainthropp found her calling late in life. Combining common sense, her husband, and her pocketbook, this senior sleuth takes on all the cases the police deem too minor.",
-      "releaseInfo": "1996",
-      "genres": [
-        "Drama",
-        "Crime"
-      ]
-    },
-    {
-      "id": "tt4047038",
-      "type": "series",
-      "name": "Dirk Gently's Holistic Detective Agency",
-      "poster": "https://image.tmdb.org/t/p/w342/q8oMpXPEAUJJ0KztsRs5K51T2lo.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/ey9RcQXlp8hm0o7fFQfFza3JB5F.jpg",
-      "description": "A comedic thriller that follows the bizarre adventures of eccentric “holistic” detective Dirk Gently and his reluctant assistant Todd. An adaptation of Douglas Adams’ wildly successful comic novels.",
-      "releaseInfo": "2016",
-      "genres": [
-        "Comedy",
-        "Sci-Fi",
-        "Fantasy",
-        "Crime"
-      ]
-    },
-    {
-      "id": "tt11846996",
-      "type": "series",
-      "name": "Vigil",
-      "poster": "https://image.tmdb.org/t/p/w342/mmNjcRq47U1UVPnOuD2EYxx6Dno.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/bfL7ZRhYJn5rYq9DYZL4Wf5qboL.jpg",
-      "description": "The mysterious disappearance of a Scottish fishing trawler and a death on-board the submarine HMS Vigil bring the police into conflict with the Navy and British security services. DCI Amy Silva and DS Kirsten Longacre lead an investigation on land and at sea into a conspiracy that goes to the very heart of Britain’s national security.",
-      "releaseInfo": "2021",
-      "genres": [
-        "Drama",
-        "Crime"
-      ]
-    },
-    {
-      "id": "tt3428912",
-      "type": "series",
-      "name": "Happy Valley",
-      "poster": "https://image.tmdb.org/t/p/w342/xZK5iQSrn2mouZEk2PwyLPCwa4u.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/zG1K7njAaHcLElUKqNRqmVEbXdh.jpg",
-      "description": "Happy Valley is a dark, funny, multi-layered thriller revolving around the personal and professional life of Catherine, a dedicated, experienced, hard-working copper. She is also a bereaved mother who looks after her orphaned grandchild.",
-      "releaseInfo": "2014",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Mystery"
-      ]
-    },
-    {
-      "id": "tt1178618",
-      "type": "series",
-      "name": "Wallander",
-      "poster": "https://image.tmdb.org/t/p/w342/xK5jgSqoOfKwNG0WwrFObmIq0YJ.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/iw1nqLAcPbsrcYYEgrkNKezWQDj.jpg",
-      "description": "This drama follows Inspector Kurt Wallander – a middle-aged everyman – as he struggles against a rising tide of violence in the apparently sleepy backwaters in and around Ystad in Skane, southern Sweden. Based on the international best-selling books by Henning Mankell.",
-      "releaseInfo": "2008",
-      "genres": [
-        "Drama",
-        "Crime",
-        "Mystery"
-      ]
-    },
-    {
       "id": "tt28118211",
       "type": "series",
       "name": "A Good Girl's Guide to Murder",
@@ -531,13 +544,29 @@
       ]
     },
     {
-      "id": "tt13138834",
+      "id": "tt0478942",
       "type": "series",
-      "name": "Time",
-      "poster": "https://image.tmdb.org/t/p/w342/ozngyBGF4uuxIrs1ZpE8rbPus8S.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/yPkRxn3HKBJig1IJes7PQMF2iUC.jpg",
-      "description": "Guilt, violence and impossible choices – what does it take to survive?",
-      "releaseInfo": "2021",
+      "name": "Life on Mars",
+      "poster": "https://image.tmdb.org/t/p/w342/eoZzXx2DW8XeaIS8iYs0ePxH3DG.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/tlN8MGKlGZmJqYpwoqCB5YwLqBx.jpg",
+      "description": "A detective chief inspector from 2006 is investigating a serial killer when he is knocked over by a speeding car. Waking up, he finds himself mysteriously transported back in time to 1973. Initially struggling to come to terms with his situation, he has to come to terms with the old-fashioned technology and attitude of the day, while figuring out how he came to be trapped in the past.",
+      "releaseInfo": "2006",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery",
+        "Sci-Fi",
+        "Fantasy"
+      ]
+    },
+    {
+      "id": "tt1769411",
+      "type": "series",
+      "name": "Accused",
+      "poster": "https://image.tmdb.org/t/p/w342/cNTmeTD26zh3IGmWbiByHdsk8Ky.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/oY2gPpKUhfUOK2i4Jr7xs0LXLhH.jpg",
+      "description": "How certain people end up being accused of a crime.",
+      "releaseInfo": "2010",
       "genres": [
         "Drama",
         "Crime"
@@ -574,22 +603,6 @@
       ]
     },
     {
-      "id": "tt0478942",
-      "type": "series",
-      "name": "Life on Mars",
-      "poster": "https://image.tmdb.org/t/p/w342/eoZzXx2DW8XeaIS8iYs0ePxH3DG.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/tlN8MGKlGZmJqYpwoqCB5YwLqBx.jpg",
-      "description": "A detective chief inspector from 2006 is investigating a serial killer when he is knocked over by a speeding car. Waking up, he finds himself mysteriously transported back in time to 1973. Initially struggling to come to terms with his situation, he has to come to terms with the old-fashioned technology and attitude of the day, while figuring out how he came to be trapped in the past.",
-      "releaseInfo": "2006",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Mystery",
-        "Sci-Fi",
-        "Fantasy"
-      ]
-    },
-    {
       "id": "tt11899030",
       "type": "series",
       "name": "The Responder",
@@ -600,87 +613,6 @@
       "genres": [
         "Drama",
         "Crime"
-      ]
-    },
-    {
-      "id": "tt11646832",
-      "type": "series",
-      "name": "The Outlaws",
-      "poster": "https://image.tmdb.org/t/p/w342/s8vp0S0iz2nPb7TpOpV0rHbm1er.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/qQcI42QcZk9Eo4IqexsUwaRhusx.jpg",
-      "description": "Seven strangers from different walks of life - people who would never normally interact - are forced to work together to renovate a derelict community centre. They resent the menial physical labour and they resent each other. But when one of their number gets dragged into a dangerous world of organised crime, they unite in ways none of them thought possible.",
-      "releaseInfo": "2021",
-      "genres": [
-        "Comedy",
-        "Crime",
-        "Drama"
-      ]
-    },
-    {
-      "id": "tt7985576",
-      "type": "series",
-      "name": "The Serpent",
-      "poster": "https://image.tmdb.org/t/p/w342/mZve7vS8S7nyYMIJ5rJrjzOGwAZ.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/gawTr5Nfn7DZpFAYqznbFYJ7aj9.jpg",
-      "description": "The remarkable story of how murderer Charles Sobhraj was captured. As the chief suspect in unsolved murders of young Western travellers across India, Thailand and Nepal’s ‘Hippie Trail’ in 1975 and 1976, Sobhraj had repeatedly slipped from the grasp of authorities worldwide to become Interpol's most wanted man, with arrest warrants on three different continents.",
-      "releaseInfo": "2021",
-      "genres": [
-        "Drama",
-        "Crime"
-      ]
-    },
-    {
-      "id": "tt15156212",
-      "type": "series",
-      "name": "Crossfire",
-      "poster": "https://image.tmdb.org/t/p/w342/1opiu4UYkPDwxmXr6IxV0Az24nX.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/mDJpbNm9r8pmZyiQvdaMs4P4yUL.jpg",
-      "description": "A group of holidaymakers are caught up in a gun attack on the hotel where they are staying",
-      "releaseInfo": "2022",
-      "genres": [
-        "Crime",
-        "Drama"
-      ]
-    },
-    {
-      "id": "tt2103085",
-      "type": "series",
-      "name": "Top of the Lake",
-      "poster": "https://image.tmdb.org/t/p/w342/AdJGimYaqSXINsa6pfx1L7yBsvr.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/2byYEDTx5J8BiHpCJMU6Cd1fdkC.jpg",
-      "description": "A woman haunted by her past, Detective Robin Griffin, investigates complex and unsettling cases.",
-      "releaseInfo": "2013",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Mystery"
-      ]
-    },
-    {
-      "id": "tt32059608",
-      "type": "series",
-      "name": "Return to Paradise",
-      "poster": "https://image.tmdb.org/t/p/w342/7Hx7H3MndGK4c4joXKeEW9GIeqs.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/5vcVf5hDtnKQVmHj9RSIaVwwvlx.jpg",
-      "description": "DI Mackenzie Clarke is forced to leave London under a cloud of suspicion and return to the last place she ever wanted to be, her hometown of Dolphin Cove, Australia where her tenacity and work ethic helps her solve murder mysteries.",
-      "releaseInfo": "2024",
-      "genres": [
-        "Crime",
-        "Mystery",
-        "Drama"
-      ]
-    },
-    {
-      "id": "tt8001106",
-      "type": "series",
-      "name": "Giri/Haji",
-      "poster": "https://image.tmdb.org/t/p/w342/mOeqBvuGOcq0eN1ssGCcRtWA7XW.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/h8ngSjGpbtfc1LCyz9hkBMQPvN0.jpg",
-      "description": "Family duty sends a lawman to London to look for his mob-assassin brother as a yakuza war threatens to engulf Tokyo. Trust is even tougher to find.",
-      "releaseInfo": "2019",
-      "genres": [
-        "Crime",
-        "Drama"
       ]
     },
     {
@@ -699,19 +631,6 @@
       ]
     },
     {
-      "id": "tt6271042",
-      "type": "series",
-      "name": "McMafia",
-      "poster": "https://image.tmdb.org/t/p/w342/jdt7RFfVCGWrNnrxeQ0Us9kGhJu.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/8uJPiVNMjjVUHgnCb3de1nSv0L5.jpg",
-      "description": "Alex Godman, the English-raised son of Russian mafia exiles, has spent his life trying to escape the shadow of their past, building his own legitimate business and forging a life with his girlfriend Rebecca. But when a murder forces his family's past to return to threaten them, Alex is drawn into the criminal underworld and must confront his values to protect those he loves.",
-      "releaseInfo": "2018",
-      "genres": [
-        "Crime",
-        "Drama"
-      ]
-    },
-    {
       "id": "tt5194866",
       "type": "series",
       "name": "The Coroner",
@@ -725,17 +644,17 @@
       ]
     },
     {
-      "id": "tt3877200",
+      "id": "tt11646832",
       "type": "series",
-      "name": "The Missing",
-      "poster": "https://image.tmdb.org/t/p/w342/yZnR6EccMv4Evcady5M8MSzAmuq.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/6LNiGx7KfdTPrIkkl6MjAXaDHmJ.jpg",
-      "description": "A gripping anthological relationship thriller series exploring the emotional fallout of a child's abduction not only on the family but on the wider community, told over two time frames.",
-      "releaseInfo": "2014",
+      "name": "The Outlaws",
+      "poster": "https://image.tmdb.org/t/p/w342/s8vp0S0iz2nPb7TpOpV0rHbm1er.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/qQcI42QcZk9Eo4IqexsUwaRhusx.jpg",
+      "description": "Seven strangers from different walks of life - people who would never normally interact - are forced to work together to renovate a derelict community centre. They resent the menial physical labour and they resent each other. But when one of their number gets dragged into a dangerous world of organised crime, they unite in ways none of them thought possible.",
+      "releaseInfo": "2021",
       "genres": [
+        "Comedy",
         "Crime",
-        "Drama",
-        "Mystery"
+        "Drama"
       ]
     },
     {
@@ -779,6 +698,88 @@
       ]
     },
     {
+      "id": "tt11719808",
+      "type": "series",
+      "name": "Smother",
+      "poster": "https://image.tmdb.org/t/p/w342/liE0KylYp5uzqONbDT07bVUUNUa.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/irOWKJO2OXBwAwUtsVDsf6JS3qM.jpg",
+      "description": "On the rugged coast of County Clare, Val Ahern's husband is found dead at the foot of a cliff the morning after a family party. The matriarch starts to dig into the family's secrets to find out who might be responsible.",
+      "releaseInfo": "2021",
+      "genres": [
+        "Crime",
+        "Drama"
+      ]
+    },
+    {
+      "id": "tt2103085",
+      "type": "series",
+      "name": "Top of the Lake",
+      "poster": "https://image.tmdb.org/t/p/w342/AdJGimYaqSXINsa6pfx1L7yBsvr.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/2byYEDTx5J8BiHpCJMU6Cd1fdkC.jpg",
+      "description": "A woman haunted by her past, Detective Robin Griffin, investigates complex and unsettling cases.",
+      "releaseInfo": "2013",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ]
+    },
+    {
+      "id": "tt3877200",
+      "type": "series",
+      "name": "The Missing",
+      "poster": "https://image.tmdb.org/t/p/w342/yZnR6EccMv4Evcady5M8MSzAmuq.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/6LNiGx7KfdTPrIkkl6MjAXaDHmJ.jpg",
+      "description": "A gripping anthological relationship thriller series exploring the emotional fallout of a child's abduction not only on the family but on the wider community, told over two time frames.",
+      "releaseInfo": "2014",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ]
+    },
+    {
+      "id": "tt0163492",
+      "type": "series",
+      "name": "Sherlock Holmes",
+      "poster": "https://image.tmdb.org/t/p/w342/jR55Mp5TG9vOBBbTQonPphJQSk2.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/ugCPYic47kfffoEdXESqGTbgGtu.jpg",
+      "description": "Sherlock Holmes (also known as 'Sir Arthur Conan Doyle's Sherlock Holmes') is a series of Sherlock Holmes adaptations produced by British television company BBC between 1964 and 1968. This was the second screen adaption of Sherlock Holmes for BBC Television.",
+      "releaseInfo": "1964",
+      "genres": [
+        "Mystery",
+        "Crime",
+        "Drama"
+      ]
+    },
+    {
+      "id": "tt8001106",
+      "type": "series",
+      "name": "Giri/Haji",
+      "poster": "https://image.tmdb.org/t/p/w342/mOeqBvuGOcq0eN1ssGCcRtWA7XW.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/h8ngSjGpbtfc1LCyz9hkBMQPvN0.jpg",
+      "description": "Family duty sends a lawman to London to look for his mob-assassin brother as a yakuza war threatens to engulf Tokyo. Trust is even tougher to find.",
+      "releaseInfo": "2019",
+      "genres": [
+        "Crime",
+        "Drama"
+      ]
+    },
+    {
+      "id": "tt6729080",
+      "type": "series",
+      "name": "Collateral",
+      "poster": "https://image.tmdb.org/t/p/w342/3ekqFDb0IbY7pJbL772TEs2GifX.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/sUxYUt32gaizp9kCI5hzy3x1ehJ.jpg",
+      "description": "When a pizza delivery driver is shot dead in south London, a tenacious detective goes after the people traffickers behind his murder and unravels a conspiracy that goes to the top.",
+      "releaseInfo": "2018",
+      "genres": [
+        "Drama",
+        "Crime",
+        "Mystery"
+      ]
+    },
+    {
       "id": "tt9204128",
       "type": "series",
       "name": "The Mallorca Files",
@@ -792,6 +793,34 @@
       ]
     },
     {
+      "id": "tt32059608",
+      "type": "series",
+      "name": "Return to Paradise",
+      "poster": "https://image.tmdb.org/t/p/w342/7Hx7H3MndGK4c4joXKeEW9GIeqs.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/5vcVf5hDtnKQVmHj9RSIaVwwvlx.jpg",
+      "description": "DI Mackenzie Clarke is forced to leave London under a cloud of suspicion and return to the last place she ever wanted to be, her hometown of Dolphin Cove, Australia where her tenacity and work ethic helps her solve murder mysteries.",
+      "releaseInfo": "2024",
+      "genres": [
+        "Crime",
+        "Mystery",
+        "Drama"
+      ]
+    },
+    {
+      "id": "tt2575968",
+      "type": "series",
+      "name": "Hinterland",
+      "poster": "https://image.tmdb.org/t/p/w342/5embjatUwLawjCYNKKhwnJwmO3p.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/aPtygCQY7FOBO0Ns3bKhafR9HrI.jpg",
+      "description": "Tom Mathias comes to Aberystwyth having abandoned his life in London. He's a brilliant but troubled man. Despite his faults he is an excellent detective, who knows that the key to solving the crime lies not in where you look for truth, but how you look.",
+      "releaseInfo": "2013",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ]
+    },
+    {
       "id": "tt0112194",
       "type": "series",
       "name": "The Thin Blue Line",
@@ -801,6 +830,85 @@
       "releaseInfo": "1995",
       "genres": [
         "Comedy",
+        "Crime"
+      ]
+    },
+    {
+      "id": "tt0840094",
+      "type": "series",
+      "name": "Five Days",
+      "poster": "https://image.tmdb.org/t/p/w342/mnRh1Jcn6KAhgVyfVPDLJwgaOSu.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/d3anTCH5bU5rddJfK0S1GpxTDff.jpg",
+      "description": "Thriller series which tracks five 24-hour periods in a police investigation.",
+      "releaseInfo": "2007",
+      "genres": [
+        "Crime",
+        "Drama"
+      ]
+    },
+    {
+      "id": "tt7660730",
+      "type": "series",
+      "name": "Black Earth Rising",
+      "poster": "https://image.tmdb.org/t/p/w342/77MPYFMYiMi0PFXk1Kr5Nv9yaO7.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/wikVrWQckbFT1ukTAQLPjU3PfAH.jpg",
+      "description": "As a child, Kate Ashby was rescued from the horrific aftermath of the Rwandan genocide and brought to the UK. But the tragic shadow of her past proves impossible to escape.",
+      "releaseInfo": "2018",
+      "genres": [
+        "Drama",
+        "Crime",
+        "Mystery"
+      ]
+    },
+    {
+      "id": "tt6271042",
+      "type": "series",
+      "name": "McMafia",
+      "poster": "https://image.tmdb.org/t/p/w342/jdt7RFfVCGWrNnrxeQ0Us9kGhJu.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/8uJPiVNMjjVUHgnCb3de1nSv0L5.jpg",
+      "description": "Alex Godman, the English-raised son of Russian mafia exiles, has spent his life trying to escape the shadow of their past, building his own legitimate business and forging a life with his girlfriend Rebecca. But when a murder forces his family's past to return to threaten them, Alex is drawn into the criminal underworld and must confront his values to protect those he loves.",
+      "releaseInfo": "2018",
+      "genres": [
+        "Crime",
+        "Drama"
+      ]
+    },
+    {
+      "id": "tt1748888",
+      "type": "series",
+      "name": "Case Histories",
+      "poster": "https://image.tmdb.org/t/p/w342/xghENqyHjSZgsO8ZVKFfeG6ioYu.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/29avaBXpQWFASrkibUteOxL4J0L.jpg",
+      "description": "Case Histories is a British drama television series based on the Jackson Brodie detective novels by Kate Atkinson. It stars Jason Isaacs as Jackson Brodie.",
+      "releaseInfo": "2011",
+      "genres": [
+        "Drama",
+        "Crime"
+      ]
+    },
+    {
+      "id": "tt15156212",
+      "type": "series",
+      "name": "Crossfire",
+      "poster": "https://image.tmdb.org/t/p/w342/1opiu4UYkPDwxmXr6IxV0Az24nX.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/mDJpbNm9r8pmZyiQvdaMs4P4yUL.jpg",
+      "description": "A group of holidaymakers are caught up in a gun attack on the hotel where they are staying",
+      "releaseInfo": "2022",
+      "genres": [
+        "Crime",
+        "Drama"
+      ]
+    },
+    {
+      "id": "tt6835252",
+      "type": "series",
+      "name": "Three Girls",
+      "poster": "https://image.tmdb.org/t/p/w342/5qqXN4XGwJXESUlRvqaYiy17rMy.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/aiaJYq4ArCsmBYCdLzTcUgizOXz.jpg",
+      "description": "The story of three of the children who were victims in the 2012 grooming and sex trafficking case in Rochdale, for which nine men were convicted and sentenced. The drama explores how these girls were groomed, how they were ignored by the authorities directly responsible for protecting them, and how they eventually made themselves heard.",
+      "releaseInfo": "2017",
+      "genres": [
+        "Drama",
         "Crime"
       ]
     },
@@ -831,88 +939,6 @@
       ]
     },
     {
-      "id": "tt7660730",
-      "type": "series",
-      "name": "Black Earth Rising",
-      "poster": "https://image.tmdb.org/t/p/w342/77MPYFMYiMi0PFXk1Kr5Nv9yaO7.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/wikVrWQckbFT1ukTAQLPjU3PfAH.jpg",
-      "description": "As a child, Kate Ashby was rescued from the horrific aftermath of the Rwandan genocide and brought to the UK. But the tragic shadow of her past proves impossible to escape.",
-      "releaseInfo": "2018",
-      "genres": [
-        "Drama",
-        "Crime",
-        "Mystery"
-      ]
-    },
-    {
-      "id": "tt0840094",
-      "type": "series",
-      "name": "Five Days",
-      "poster": "https://image.tmdb.org/t/p/w342/mnRh1Jcn6KAhgVyfVPDLJwgaOSu.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/d3anTCH5bU5rddJfK0S1GpxTDff.jpg",
-      "description": "Thriller series which tracks five 24-hour periods in a police investigation.",
-      "releaseInfo": "2007",
-      "genres": [
-        "Crime",
-        "Drama"
-      ]
-    },
-    {
-      "id": "tt1778108",
-      "type": "series",
-      "name": "The Hour",
-      "poster": "https://image.tmdb.org/t/p/w342/72JWVRK6VvqNx1gYumVxhtoXc03.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/jINW7XYCw3tHDdvtHj2nmhfOzPc.jpg",
-      "description": "A behind-the-scenes drama and espionage thriller in Cold War-era England that centers on a journalist, a producer, and an anchorman for an investigative news programme.",
-      "releaseInfo": "2011",
-      "genres": [
-        "Drama",
-        "War",
-        "Crime"
-      ]
-    },
-    {
-      "id": "tt1748888",
-      "type": "series",
-      "name": "Case Histories",
-      "poster": "https://image.tmdb.org/t/p/w342/xghENqyHjSZgsO8ZVKFfeG6ioYu.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/29avaBXpQWFASrkibUteOxL4J0L.jpg",
-      "description": "Case Histories is a British drama television series based on the Jackson Brodie detective novels by Kate Atkinson. It stars Jason Isaacs as Jackson Brodie.",
-      "releaseInfo": "2011",
-      "genres": [
-        "Drama",
-        "Crime"
-      ]
-    },
-    {
-      "id": "tt6729080",
-      "type": "series",
-      "name": "Collateral",
-      "poster": "https://image.tmdb.org/t/p/w342/3ekqFDb0IbY7pJbL772TEs2GifX.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/sUxYUt32gaizp9kCI5hzy3x1ehJ.jpg",
-      "description": "When a pizza delivery driver is shot dead in south London, a tenacious detective goes after the people traffickers behind his murder and unravels a conspiracy that goes to the top.",
-      "releaseInfo": "2018",
-      "genres": [
-        "Drama",
-        "Crime",
-        "Mystery"
-      ]
-    },
-    {
-      "id": "tt2575968",
-      "type": "series",
-      "name": "Hinterland",
-      "poster": "https://image.tmdb.org/t/p/w342/5embjatUwLawjCYNKKhwnJwmO3p.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/aPtygCQY7FOBO0Ns3bKhafR9HrI.jpg",
-      "description": "Tom Mathias comes to Aberystwyth having abandoned his life in London. He's a brilliant but troubled man. Despite his faults he is an excellent detective, who knows that the key to solving the crime lies not in where you look for truth, but how you look.",
-      "releaseInfo": "2013",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Mystery"
-      ]
-    },
-    {
       "id": "tt10948716",
       "type": "series",
       "name": "Inside Man",
@@ -927,63 +953,6 @@
       ]
     },
     {
-      "id": "tt0163492",
-      "type": "series",
-      "name": "Sherlock Holmes",
-      "poster": "https://image.tmdb.org/t/p/w342/jR55Mp5TG9vOBBbTQonPphJQSk2.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/ugCPYic47kfffoEdXESqGTbgGtu.jpg",
-      "description": "Sherlock Holmes (also known as 'Sir Arthur Conan Doyle's Sherlock Holmes') is a series of Sherlock Holmes adaptations produced by British television company BBC between 1964 and 1968. This was the second screen adaption of Sherlock Holmes for BBC Television.",
-      "releaseInfo": "1964",
-      "genres": [
-        "Mystery",
-        "Crime",
-        "Drama"
-      ]
-    },
-    {
-      "id": "tt3159736",
-      "type": "series",
-      "name": "The Game",
-      "poster": "https://image.tmdb.org/t/p/w342/xhdl84crUXv0Jc5LXEQaArsRF7N.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/iIvJ5NYpqcfr6tJ10m3Upt733wd.jpg",
-      "description": "\"The Game\" is a 1970s Cold War spy thriller set in the world of espionage. It tells the story of the invisible war fought by MI5 as it battles to protect the nation from the threats of the Cold War.",
-      "releaseInfo": "2014",
-      "genres": [
-        "War",
-        "Drama",
-        "Crime",
-        "Comedy"
-      ]
-    },
-    {
-      "id": "tt0362192",
-      "type": "series",
-      "name": "State of Play",
-      "poster": "https://image.tmdb.org/t/p/w342/qjgtpbPdj0sfhiCa79M5pS1pydT.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/iRHtu9gEyYhyJW6VoIBvK0oqxu5.jpg",
-      "description": "The murder of Sonia Baker, a young political researcher, leads journalist Cal McCaffrey to uncover complex links between government and big business.",
-      "releaseInfo": "2003",
-      "genres": [
-        "Mystery",
-        "Drama",
-        "Crime"
-      ]
-    },
-    {
-      "id": "tt0249301",
-      "type": "series",
-      "name": "Messiah",
-      "poster": "https://image.tmdb.org/t/p/w342/iPUUeDTrCj2RF0z5prSPjKkBLi6.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/ctoGOA3Nd0fNpDMqr61kAtebw7U.jpg",
-      "description": "Crime drama series following the investigations of DCI Red Metcalfe.",
-      "releaseInfo": "2001",
-      "genres": [
-        "Mystery",
-        "Drama",
-        "Crime"
-      ]
-    },
-    {
       "id": "tt8259142",
       "type": "series",
       "name": "Baptiste",
@@ -991,46 +960,6 @@
       "background": "https://image.tmdb.org/t/p/w780/sc8DoHgjqzDFuR04yVbNKJhjHrr.jpg",
       "description": "Battered by life, detective Julien Baptiste will investigate to the brink of obsession. Whatever the cost. Whatever it takes.",
       "releaseInfo": "2019",
-      "genres": [
-        "Crime",
-        "Drama"
-      ]
-    },
-    {
-      "id": "tt7988304",
-      "type": "series",
-      "name": "The Young Offenders",
-      "poster": "https://image.tmdb.org/t/p/w342/qFHtEVLzy2zeg1flGfvQhGdq0W0.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/6TrrLZ9HOBfLU9p07cmZYv1RuGd.jpg",
-      "description": "Coming-of-age drama about lovable rogues Conor and Jock as they navigate their awkward teenage years, hatching plans and adventures to help distract from their tough home lives and their inability to stay out of trouble at school.",
-      "releaseInfo": "2018",
-      "genres": [
-        "Crime",
-        "Comedy"
-      ]
-    },
-    {
-      "id": "tt1497609",
-      "type": "series",
-      "name": "Vexed",
-      "poster": "https://image.tmdb.org/t/p/w342/59o2pR35cC5zyUeH3xzmj5ZjIRO.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/v6lnzmTlB8fZloMFl5qt0BcGKV2.jpg",
-      "description": "Comedy drama following a mismatched pair of police officers who disagree on everything with their partner, from policing to their personal life.",
-      "releaseInfo": "2010",
-      "genres": [
-        "Comedy",
-        "Drama",
-        "Crime"
-      ]
-    },
-    {
-      "id": "tt0090424",
-      "type": "series",
-      "name": "Edge of Darkness",
-      "poster": "https://image.tmdb.org/t/p/w342/2etMft3bSdXC6xqhEWSXVb0IjLv.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/SbpHq3SZ6HjjmYi6DYZWOsFj3l.jpg",
-      "description": "Environmental activist Emma Craven is murdered in front of her father, local police inspector Ronald Craven. Investigating the death leads him through a haunting revelation of the murkiness of British nuclear policy of the 1980s.",
-      "releaseInfo": "1985",
       "genres": [
         "Crime",
         "Drama"
@@ -1050,42 +979,70 @@
       ]
     },
     {
-      "id": "tt11719808",
+      "id": "tt7988304",
       "type": "series",
-      "name": "Smother",
-      "poster": "https://image.tmdb.org/t/p/w342/liE0KylYp5uzqONbDT07bVUUNUa.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/irOWKJO2OXBwAwUtsVDsf6JS3qM.jpg",
-      "description": "On the rugged coast of County Clare, Val Ahern's husband is found dead at the foot of a cliff the morning after a family party. The matriarch starts to dig into the family's secrets to find out who might be responsible.",
-      "releaseInfo": "2021",
+      "name": "The Young Offenders",
+      "poster": "https://image.tmdb.org/t/p/w342/qFHtEVLzy2zeg1flGfvQhGdq0W0.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/6TrrLZ9HOBfLU9p07cmZYv1RuGd.jpg",
+      "description": "Coming-of-age drama about lovable rogues Conor and Jock as they navigate their awkward teenage years, hatching plans and adventures to help distract from their tough home lives and their inability to stay out of trouble at school.",
+      "releaseInfo": "2018",
       "genres": [
         "Crime",
-        "Drama"
+        "Comedy"
       ]
     },
     {
-      "id": "tt3654614",
+      "id": "tt1778108",
       "type": "series",
-      "name": "The Interceptor",
-      "poster": "https://image.tmdb.org/t/p/w342/yYaGl8oHjSs6EDcAegsezk5j0QP.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/aUys0nbLgn4hw8UD0cgk2kbaadX.jpg",
-      "description": "A gripping eight-part series about a state-of-the-art law enforcement team whose unswerving mission is to hunt down some of Britain’s most dangerous criminals. The Interceptor delves into the adventures of a dedicated surveillance team known as the UNIT. Keeping their quarries under ultra-tight surveillance, they take us into the real world inhabited by the criminals of today. And it’s easy to recognize because it’s the same world the rest of us inhabit.",
-      "releaseInfo": "2015",
-      "genres": [
-        "Crime",
-        "Drama"
-      ]
-    },
-    {
-      "id": "tt6835252",
-      "type": "series",
-      "name": "Three Girls",
-      "poster": "https://image.tmdb.org/t/p/w342/5qqXN4XGwJXESUlRvqaYiy17rMy.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/aiaJYq4ArCsmBYCdLzTcUgizOXz.jpg",
-      "description": "The story of three of the children who were victims in the 2012 grooming and sex trafficking case in Rochdale, for which nine men were convicted and sentenced. The drama explores how these girls were groomed, how they were ignored by the authorities directly responsible for protecting them, and how they eventually made themselves heard.",
-      "releaseInfo": "2017",
+      "name": "The Hour",
+      "poster": "https://image.tmdb.org/t/p/w342/72JWVRK6VvqNx1gYumVxhtoXc03.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/jINW7XYCw3tHDdvtHj2nmhfOzPc.jpg",
+      "description": "A behind-the-scenes drama and espionage thriller in Cold War-era England that centers on a journalist, a producer, and an anchorman for an investigative news programme.",
+      "releaseInfo": "2011",
       "genres": [
         "Drama",
+        "War",
         "Crime"
+      ]
+    },
+    {
+      "id": "tt7428760",
+      "type": "series",
+      "name": "Four Lives",
+      "poster": "https://image.tmdb.org/t/p/w342/yZK3uB5btwimbgJVFzVo4BOLibX.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/8czYJyiEF3VORaZkctFuju1had2.jpg",
+      "description": "The true story of the courageous families of four young gay men who lost their lives to killer Stephen Port. Facing police failings, they fought for justice for their loved ones.",
+      "releaseInfo": "2022",
+      "genres": [
+        "Crime",
+        "Drama"
+      ]
+    },
+    {
+      "id": "tt1497609",
+      "type": "series",
+      "name": "Vexed",
+      "poster": "https://image.tmdb.org/t/p/w342/59o2pR35cC5zyUeH3xzmj5ZjIRO.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/v6lnzmTlB8fZloMFl5qt0BcGKV2.jpg",
+      "description": "Comedy drama following a mismatched pair of police officers who disagree on everything with their partner, from policing to their personal life.",
+      "releaseInfo": "2010",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Crime"
+      ]
+    },
+    {
+      "id": "tt11116780",
+      "type": "series",
+      "name": "Rebus",
+      "poster": "https://image.tmdb.org/t/p/w342/5zOMfiVSgJieF5hA2Tqh2i0Kzil.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/kxXlSEdo8lYrjpMYEf5O1jANs7w.jpg",
+      "description": "DS John Rebus investigates a violent street attack alongside DC Siobhan Clarke while facing personal turmoil, a clash with crime boss Ger Cafferty, and escalating danger after his ex-soldier brother Michael turns to crime to support his family.",
+      "releaseInfo": "2024",
+      "genres": [
+        "Crime",
+        "Drama"
       ]
     },
     {
@@ -1102,13 +1059,81 @@
       ]
     },
     {
-      "id": "tt4568288",
+      "id": "tt0249301",
       "type": "series",
-      "name": "Cuffs",
-      "poster": "https://image.tmdb.org/t/p/w342/zR2NV5jfDmMbSVGuyh531dfAhT0.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/9wFOLgVfTkYxBN0ryOFcHfyyg2R.jpg",
-      "description": "Explores the day-to-day work of police officers, from high-stakes situations like drug busts and kidnappings to mundane incidents like shoplifting and public disturbances, while also delving into their personal lives and internal conflicts.",
-      "releaseInfo": "2015",
+      "name": "Messiah",
+      "poster": "https://image.tmdb.org/t/p/w342/iPUUeDTrCj2RF0z5prSPjKkBLi6.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/ctoGOA3Nd0fNpDMqr61kAtebw7U.jpg",
+      "description": "Crime drama series following the investigations of DCI Red Metcalfe.",
+      "releaseInfo": "2001",
+      "genres": [
+        "Mystery",
+        "Drama",
+        "Crime"
+      ]
+    },
+    {
+      "id": "tt1188927",
+      "type": "series",
+      "name": "Criminal Justice",
+      "poster": "https://image.tmdb.org/t/p/w342/b9eHNNoUGju7P5Q2Ez5Kxu4fzst.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/oeTTGsDwxmvUpE3dia5GBvwdTx1.jpg",
+      "description": "Thriller by Peter Moffat about the challenges and politics of the criminal justice system seen through the eyes of the accused.",
+      "releaseInfo": "2008",
+      "genres": [
+        "Crime",
+        "Drama"
+      ]
+    },
+    {
+      "id": "tt11285548",
+      "type": "series",
+      "name": "Bloodlands",
+      "poster": "https://image.tmdb.org/t/p/w342/6zswKnKs9AMXNaSZHU66UM9tuUQ.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/nTxAL1zAsf1G7SmlQ0GRbOXObQn.jpg",
+      "description": "Northern Irish police officer DCI Tom Brannick connects a suicide note with an infamous cold case with enormous personal significance.",
+      "releaseInfo": "2021",
+      "genres": [
+        "Crime",
+        "Drama"
+      ]
+    },
+    {
+      "id": "tt5159916",
+      "type": "series",
+      "name": "Thirteen",
+      "poster": "https://image.tmdb.org/t/p/w342/kwTHwy53aXITTWYNZvarczlo02S.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/hTqGb7oSI3OCgWw55XtDOy1iWtF.jpg",
+      "description": "A 26-year-old woman learns to live again after 13 years in captivity.",
+      "releaseInfo": "2016",
+      "genres": [
+        "Drama",
+        "Crime"
+      ]
+    },
+    {
+      "id": "tt3159736",
+      "type": "series",
+      "name": "The Game",
+      "poster": "https://image.tmdb.org/t/p/w342/xhdl84crUXv0Jc5LXEQaArsRF7N.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/iIvJ5NYpqcfr6tJ10m3Upt733wd.jpg",
+      "description": "\"The Game\" is a 1970s Cold War spy thriller set in the world of espionage. It tells the story of the invisible war fought by MI5 as it battles to protect the nation from the threats of the Cold War.",
+      "releaseInfo": "2014",
+      "genres": [
+        "War",
+        "Drama",
+        "Crime",
+        "Comedy"
+      ]
+    },
+    {
+      "id": "tt35562988",
+      "type": "series",
+      "name": "The Guest",
+      "poster": "https://image.tmdb.org/t/p/w342/amPFS0P9eZSgu23mmNTZS8cpnHF.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/tdUxBzgtMeEbFa9hgbrq4PIT6mU.jpg",
+      "description": "When a cleaner is hired by a wealthy businesswoman, her life changes forever as their initial friendship threatens to become a manipulative, psychological game of cat and mouse.",
+      "releaseInfo": "2025",
       "genres": [
         "Drama",
         "Crime"
@@ -1128,193 +1153,30 @@
       ]
     },
     {
-      "id": "tt24133138",
+      "id": "tt0362192",
       "type": "series",
-      "name": "Nightsleeper",
-      "poster": "https://image.tmdb.org/t/p/w342/twMzmcKkJpftjhYyrPXETddN08R.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/5mKnTUZQ74nLvj1D8Ms2F42V8q2.jpg",
-      "description": "Set on a sleeper train traveling from Glasgow to London, a government agency desperately tries to intervene in the rapidly-escalating events onboard. Can two people who've never met, one on the train and one not, work together to save the lives of its disparate group of passengers as the Heart of Britain service hurtles towards what might quite literally be its final destination?",
-      "releaseInfo": "2024",
-      "genres": [
-        "Drama",
-        "Crime"
-      ]
-    },
-    {
-      "id": "tt28775005",
-      "type": "series",
-      "name": "The Jetty",
-      "poster": "https://image.tmdb.org/t/p/w342/8NFkGx0L6tobGOeoHohO6ycXt6G.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/e6B2PN4iAtqXwSbguBEFY9lRwNO.jpg",
-      "description": "Beneath the tranquillity of her home town, a detective uncovers dark secrets that threaten everything she thought she knew about consent – and her own life.",
-      "releaseInfo": "2024",
-      "genres": [
-        "Drama",
-        "Crime"
-      ]
-    },
-    {
-      "id": "tt21822590",
-      "type": "series",
-      "name": "The Woman in the Wall",
-      "poster": "https://image.tmdb.org/t/p/w342/tnqCuFq0RNBCdI8Tl3nFD0WLlis.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/mpCCDXBYIxephWbkmJ3DFoGbkUR.jpg",
-      "description": "When Lorna Brady, a survivor of one of Ireland's Magdalene Laundries, wakes to find a corpse in her house, she has no idea who the dead woman is or if she's responsible for the apparent murder, because she has long suffered from extreme bouts of sleepwalking.",
-      "releaseInfo": "2023",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Mystery"
-      ]
-    },
-    {
-      "id": "tt3021686",
-      "type": "series",
-      "name": "The Honourable Woman",
-      "poster": "https://image.tmdb.org/t/p/w342/9EiRdOWqzkO7bHHQxxPnIIJ7s8G.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/ohVbnoIP3pTwMwentJyHsewbARc.jpg",
-      "description": "Nessa Stein, the daughter of a Zionist arms procurer who as a child witnessed his assassination. Now an adult, Nessa inherits her father's company and changes course from supplying arms to laying data cabling networks between Israel and the West Bank. Her efforts to reconcile the Israelis and Palestinians lands her an appointment to the House of Lords and creates an international political maelstrom.",
-      "releaseInfo": "2014",
-      "genres": [
-        "Drama",
-        "War",
-        "Crime"
-      ]
-    },
-    {
-      "id": "tt1188927",
-      "type": "series",
-      "name": "Criminal Justice",
-      "poster": "https://image.tmdb.org/t/p/w342/b9eHNNoUGju7P5Q2Ez5Kxu4fzst.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/oeTTGsDwxmvUpE3dia5GBvwdTx1.jpg",
-      "description": "Thriller by Peter Moffat about the challenges and politics of the criminal justice system seen through the eyes of the accused.",
-      "releaseInfo": "2008",
-      "genres": [
-        "Crime",
-        "Drama"
-      ]
-    },
-    {
-      "id": "tt3574152",
-      "type": "series",
-      "name": "Partners in Crime",
-      "poster": "https://image.tmdb.org/t/p/w342/2Zwurp836fMcLpOwMDciWiiak0X.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/tAdmbGEywXlWZvbcnYgfpYwuc9H.jpg",
-      "description": "Set in a 1950s Britain rising from the ashes of the Blitz into the grip of a new Cold War, our beekeeping duo stumble into a world of murder, undercover agents and cold war conspiracy. Tuppence is a woman who sees adventure round every corner, throwing herself head first into every mystery with passion and fervour, determined to get to the truth no matter what it takes, much to the dismay of her more cautious husband Tommy.",
-      "releaseInfo": "2015",
-      "genres": [
-        "Mystery",
-        "Action",
-        "Adventure",
-        "Drama",
-        "Crime"
-      ]
-    },
-    {
-      "id": "tt11285548",
-      "type": "series",
-      "name": "Bloodlands",
-      "poster": "https://image.tmdb.org/t/p/w342/6zswKnKs9AMXNaSZHU66UM9tuUQ.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/nTxAL1zAsf1G7SmlQ0GRbOXObQn.jpg",
-      "description": "Northern Irish police officer DCI Tom Brannick connects a suicide note with an infamous cold case with enormous personal significance.",
-      "releaseInfo": "2021",
-      "genres": [
-        "Crime",
-        "Drama"
-      ]
-    },
-    {
-      "id": "tt23729238",
-      "type": "series",
-      "name": "Boat Story",
-      "poster": "https://image.tmdb.org/t/p/w342/gaSiJDRPSgVAUHcP8GRz0Tsw0HS.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/pWY74gqzHiqOuGoqIExKPJKHOma.jpg",
-      "description": "Two hard-up strangers stumble across a haul of cocaine on a shipwrecked boat. After agreeing to sell it and split the cash, they become entangled with police, masked hitmen, and a sharp-suited gangster known as 'The Tailor'.",
-      "releaseInfo": "2023",
-      "genres": [
-        "Drama",
-        "Crime"
-      ]
-    },
-    {
-      "id": "tt14466338",
-      "type": "series",
-      "name": "Wolf",
-      "poster": "https://image.tmdb.org/t/p/w342/wQB5bOHhzoWhTIR0KlndLUdxHkp.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/nTCtjKhfkxromkryFAAD9QBFFMI.jpg",
-      "description": "DI Jack Caffery is a young man searching for himself. Obsessed with the neighbour he believes murdered his 10 year-old brother in the 90s, Jack finds himself trying to right the wrongs of others - but at what cost? In an isolated house in Monmouthshire, the wealthy Anchor-Ferrers family find themselves the victims of a psychopath’s cruel games, trapped and terrorised. When the two narratives collide, it’s a thrilling, nail-biting and deeply disturbing race against time.",
-      "releaseInfo": "2023",
-      "genres": [
-        "Crime"
-      ]
-    },
-    {
-      "id": "tt8463714",
-      "type": "series",
-      "name": "The ABC Murders",
-      "poster": "https://image.tmdb.org/t/p/w342/bYfF6mK8DQIhi96kzOC9ULdDjTp.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/nkTuFSvNpOThKzKyWZJviYa6hs9.jpg",
-      "description": "1933. Hercule Poirot, older and greyer, receives letters threatening murder. The sender signs themselves only as “A.B.C.” When he takes the letters to the police looking for help, Hercule finds all his old friends have moved on. But soon there is a murder and the once-great detective must take matters into his own hands.",
-      "releaseInfo": "2018",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Mystery"
-      ]
-    },
-    {
-      "id": "tt5159916",
-      "type": "series",
-      "name": "Thirteen",
-      "poster": "https://image.tmdb.org/t/p/w342/kwTHwy53aXITTWYNZvarczlo02S.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/hTqGb7oSI3OCgWw55XtDOy1iWtF.jpg",
-      "description": "A 26-year-old woman learns to live again after 13 years in captivity.",
-      "releaseInfo": "2016",
-      "genres": [
-        "Drama",
-        "Crime"
-      ]
-    },
-    {
-      "id": "tt4258440",
-      "type": "series",
-      "name": "River",
-      "poster": "https://image.tmdb.org/t/p/w342/fhiVcu9RA3MEVQtMowwQUsHJfJR.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/sryK4G2U27mWAiuKk7v63uSbmto.jpg",
-      "description": "Respected police officer John River, a gifted cop with a troubled mind, struggles to come to terms with the recent loss of a colleague, and chases a suspect across London - with tragic consequences. Now at odds with the authorities, River ends up in a precarious position as he seeks to bring closure to the mother of murdered teenager, who blames him for failing to keep his promise.",
-      "releaseInfo": "2015",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Mystery"
-      ]
-    },
-    {
-      "id": "tt5834256",
-      "type": "series",
-      "name": "The Witness for the Prosecution",
-      "poster": "https://image.tmdb.org/t/p/w342/n6i4LpDcyiwGbZg3to3Z8puyS1F.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/mQFFHTwytuBrd4euSQ6sC8dUGe5.jpg",
-      "description": "The hunt is on to find the murderer of a wealthy glamorous heiress who is found dead in her London townhouse. Based on the short story by Agatha Christie.",
-      "releaseInfo": "2016",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Mystery"
-      ]
-    },
-    {
-      "id": "tt2357908",
-      "type": "series",
-      "name": "Quirke",
-      "poster": "https://image.tmdb.org/t/p/w342/trJ35jkeQHYCnSbD6BLbVeIdacg.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/eGHKDAmpmIi85CdzwjwQ6p6gEk3.jpg",
-      "description": "Quirke is the chief pathologist in the Dublin city morgue – a charismatic loner whose job takes him into fascinating places as he investigates sudden deaths in 1950s Dublin. His pleasures in life are raw and deep, a drink, a smoke, good food, a woman: With one woman in particular – his adoptive brother's wife Sarah and the forbidden love that has shaped and dominated Quirke's life.",
-      "releaseInfo": "2014",
+      "name": "State of Play",
+      "poster": "https://image.tmdb.org/t/p/w342/qjgtpbPdj0sfhiCa79M5pS1pydT.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/iRHtu9gEyYhyJW6VoIBvK0oqxu5.jpg",
+      "description": "The murder of Sonia Baker, a young political researcher, leads journalist Cal McCaffrey to uncover complex links between government and big business.",
+      "releaseInfo": "2003",
       "genres": [
         "Mystery",
         "Drama",
         "Crime"
+      ]
+    },
+    {
+      "id": "tt0090424",
+      "type": "series",
+      "name": "Edge of Darkness",
+      "poster": "https://image.tmdb.org/t/p/w342/2etMft3bSdXC6xqhEWSXVb0IjLv.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/SbpHq3SZ6HjjmYi6DYZWOsFj3l.jpg",
+      "description": "Environmental activist Emma Craven is murdered in front of her father, local police inspector Ronald Craven. Investigating the death leads him through a haunting revelation of the murkiness of British nuclear policy of the 1980s.",
+      "releaseInfo": "1985",
+      "genres": [
+        "Crime",
+        "Drama"
       ]
     },
     {
@@ -1332,16 +1194,59 @@
       ]
     },
     {
-      "id": "tt7428760",
+      "id": "tt3552166",
       "type": "series",
-      "name": "Four Lives",
-      "poster": "https://image.tmdb.org/t/p/w342/yZK3uB5btwimbgJVFzVo4BOLibX.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/8czYJyiEF3VORaZkctFuju1had2.jpg",
-      "description": "The true story of the courageous families of four young gay men who lost their lives to killer Stephen Port. Facing police failings, they fought for justice for their loved ones.",
-      "releaseInfo": "2022",
+      "name": "Intruders",
+      "poster": "https://image.tmdb.org/t/p/w342/3ixwvt8zgkvRFHpR5g5nNpn1M15.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/vB1bUcgAilQcDoayKJimtGExBX4.jpg",
+      "description": "Members of a secret society chase immortality by seeking refuge in the bodies of others.",
+      "releaseInfo": "2014",
+      "genres": [
+        "Mystery",
+        "Sci-Fi",
+        "Fantasy",
+        "Crime"
+      ]
+    },
+    {
+      "id": "tt9095260",
+      "type": "series",
+      "name": "Criminal Justice",
+      "poster": "https://image.tmdb.org/t/p/w342/eac9ylXW2mazqOI5L50uY9Rvmxr.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/hfkTZuQAYtrCkwEhV8c4K0xmU2c.jpg",
+      "description": "Sex, drugs and a gruesome murder. An edgy one night stand turns into a nightmare for Aditya, when he wakes up with blood on his hands. The evidence is stacked against him, but he doesn't remember the grisly crime. Is he guilty or not ?",
+      "releaseInfo": "2019",
+      "genres": [
+        "Crime",
+        "Mystery",
+        "Drama"
+      ]
+    },
+    {
+      "id": "tt3654614",
+      "type": "series",
+      "name": "The Interceptor",
+      "poster": "https://image.tmdb.org/t/p/w342/yYaGl8oHjSs6EDcAegsezk5j0QP.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/aUys0nbLgn4hw8UD0cgk2kbaadX.jpg",
+      "description": "A gripping eight-part series about a state-of-the-art law enforcement team whose unswerving mission is to hunt down some of Britain’s most dangerous criminals. The Interceptor delves into the adventures of a dedicated surveillance team known as the UNIT. Keeping their quarries under ultra-tight surveillance, they take us into the real world inhabited by the criminals of today. And it’s easy to recognize because it’s the same world the rest of us inhabit.",
+      "releaseInfo": "2015",
       "genres": [
         "Crime",
         "Drama"
+      ]
+    },
+    {
+      "id": "tt3021686",
+      "type": "series",
+      "name": "The Honourable Woman",
+      "poster": "https://image.tmdb.org/t/p/w342/9EiRdOWqzkO7bHHQxxPnIIJ7s8G.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/ohVbnoIP3pTwMwentJyHsewbARc.jpg",
+      "description": "Nessa Stein, the daughter of a Zionist arms procurer who as a child witnessed his assassination. Now an adult, Nessa inherits her father's company and changes course from supplying arms to laying data cabling networks between Israel and the West Bank. Her efforts to reconcile the Israelis and Palestinians lands her an appointment to the House of Lords and creates an international political maelstrom.",
+      "releaseInfo": "2014",
+      "genres": [
+        "Drama",
+        "War",
+        "Crime"
       ]
     },
     {
@@ -1366,6 +1271,99 @@
       "background": "https://image.tmdb.org/t/p/w780/k4rM2guvCZCk29rKRscf64Mg1xW.jpg",
       "description": "Zen is a British television mini series produced by Left Bank Pictures for the BBC, co-produced with WGBH Boston for its Masterpiece anthology series, Mediaset and ZDF. It stars Rufus Sewell and Caterina Murino and is based on the Aurelio Zen detective novels by Michael Dibdin. The series was filmed on location in Italy, but the dialogue is in English. The series, which comprises three 90-minute films, was broadcast in the United Kingdom on Sunday evenings from 2 January 2011 on BBC One. The three films were based on the books Vendetta, Cabal and Ratking.",
       "releaseInfo": "2011",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ]
+    },
+    {
+      "id": "tt24133138",
+      "type": "series",
+      "name": "Nightsleeper",
+      "poster": "https://image.tmdb.org/t/p/w342/twMzmcKkJpftjhYyrPXETddN08R.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/5mKnTUZQ74nLvj1D8Ms2F42V8q2.jpg",
+      "description": "Set on a sleeper train traveling from Glasgow to London, a government agency desperately tries to intervene in the rapidly-escalating events onboard. Can two people who've never met, one on the train and one not, work together to save the lives of its disparate group of passengers as the Heart of Britain service hurtles towards what might quite literally be its final destination?",
+      "releaseInfo": "2024",
+      "genres": [
+        "Drama",
+        "Crime"
+      ]
+    },
+    {
+      "id": "tt13107070",
+      "type": "series",
+      "name": "The Pact",
+      "poster": "https://image.tmdb.org/t/p/w342/qezhMn3fKfpSmGFDiB8rPGDjzNR.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/rFJgVRXoktTCI42AS4dTrZEIF2y.jpg",
+      "description": "How far would you go to protect those you love? Divided loyalties test the ties of family and friends—because secrets always have consequences.",
+      "releaseInfo": "2021",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ]
+    },
+    {
+      "id": "tt33022310",
+      "type": "series",
+      "name": "Lynley",
+      "poster": "https://image.tmdb.org/t/p/w342/nBwCKjg3CNonSWMmE7VghNc4qBm.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/bolAZI95VNE12KH3zAUwMv2o6CD.jpg",
+      "description": "Tommy Lynley, an aristocratic detective, and Barbara Havers, a working-class maverick sergeant, share little in common; except a passion for justice. His intellect and her instincts make them an unlikely but formidable team.",
+      "releaseInfo": "2025",
+      "genres": [
+        "Crime",
+        "Mystery"
+      ]
+    },
+    {
+      "id": "tt5729304",
+      "type": "series",
+      "name": "In the Dark",
+      "poster": "https://image.tmdb.org/t/p/w342/ecUKYm6Pf8dEHk2IZiNaLtbprRQ.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/sb68JRR5x9Rd9pjT7qcm4PJIpfH.jpg",
+      "description": "DI Helen Weeks grapples with pregnancy as she undertakes a very personal abduction case.",
+      "releaseInfo": "2017",
+      "genres": [
+        "Crime",
+        "Drama"
+      ]
+    },
+    {
+      "id": "tt4568288",
+      "type": "series",
+      "name": "Cuffs",
+      "poster": "https://image.tmdb.org/t/p/w342/zR2NV5jfDmMbSVGuyh531dfAhT0.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/9wFOLgVfTkYxBN0ryOFcHfyyg2R.jpg",
+      "description": "Explores the day-to-day work of police officers, from high-stakes situations like drug busts and kidnappings to mundane incidents like shoplifting and public disturbances, while also delving into their personal lives and internal conflicts.",
+      "releaseInfo": "2015",
+      "genres": [
+        "Drama",
+        "Crime"
+      ]
+    },
+    {
+      "id": "tt28775005",
+      "type": "series",
+      "name": "The Jetty",
+      "poster": "https://image.tmdb.org/t/p/w342/8NFkGx0L6tobGOeoHohO6ycXt6G.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/e6B2PN4iAtqXwSbguBEFY9lRwNO.jpg",
+      "description": "Beneath the tranquillity of her home town, a detective uncovers dark secrets that threaten everything she thought she knew about consent – and her own life.",
+      "releaseInfo": "2024",
+      "genres": [
+        "Drama",
+        "Crime"
+      ]
+    },
+    {
+      "id": "tt4258440",
+      "type": "series",
+      "name": "River",
+      "poster": "https://image.tmdb.org/t/p/w342/fhiVcu9RA3MEVQtMowwQUsHJfJR.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/sryK4G2U27mWAiuKk7v63uSbmto.jpg",
+      "description": "Respected police officer John River, a gifted cop with a troubled mind, struggles to come to terms with the recent loss of a colleague, and chases a suspect across London - with tragic consequences. Now at odds with the authorities, River ends up in a precarious position as he seeks to bring closure to the mother of murdered teenager, who blames him for failing to keep his promise.",
+      "releaseInfo": "2015",
       "genres": [
         "Crime",
         "Drama",

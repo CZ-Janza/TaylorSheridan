@@ -1,6 +1,18 @@
 {
   "metas": [
     {
+      "id": "tt0066652",
+      "type": "series",
+      "name": "Elizabeth R",
+      "poster": "https://image.tmdb.org/t/p/w342/xTyItdnWjurKvzu8ytbUF1Z8O1G.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/cvyOBYfele8cMAzgW2XXnDPJpzE.jpg",
+      "description": "This historical mini-series documents the reign of Elizabeth I with each episode focusing on one dramatic period in the lengthy reign of the Virgin Queen, including her ascension to the throne, her various marital intrigues, her problems with her cousin Mary, Queen of Scots, and the threatened invasion of the Spanish Armada.",
+      "releaseInfo": "1971",
+      "genres": [
+        "Drama"
+      ]
+    },
+    {
       "id": "tt0088833",
       "type": "series",
       "name": "Miss Marple: The Body in the Library",
@@ -15,15 +27,17 @@
       ]
     },
     {
-      "id": "tt3556920",
+      "id": "tt0087756",
       "type": "series",
-      "name": "Wolf Hall",
-      "poster": "https://image.tmdb.org/t/p/w342/dGuiMtUQBGxM3ZWosphO2MdYw8o.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/7NVEoLneY7Ems0GRh30Aj2R3Ynm.jpg",
-      "description": "England in the 1520s is a heartbeat from disaster. If the King dies without a male heir, the country could be destroyed by civil war. Henry VIII wants to annul his marriage of twenty years and marry Anne Boleyn. The Pope and most of Europe oppose him. Into this impasse steps Thomas Cromwell: a wholly original man, a charmer, and a bully, both idealist and opportunist, astute in reading people, and implacable in his ambition. But Henry is volatile: one day tender, one day murderous. Cromwell helps him break the opposition, but what will be the price of his triumph?",
-      "releaseInfo": "2015",
+      "name": "Miss Marple: A Murder Is Announced",
+      "poster": "https://image.tmdb.org/t/p/w342/3MzWUqYabOX6hj9Z9tXElhnF6Gc.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/yOSInIsiFzuie6p3Jyn2Nsdq5hs.jpg",
+      "description": "An advertisement announcing the time and place of a forthcoming murder appears among the ads of the paper in the small village of Chipping Cleghorn.",
+      "releaseInfo": "1985",
       "genres": [
-        "Drama"
+        "Crime",
+        "Drama",
+        "Mystery"
       ]
     },
     {
@@ -70,16 +84,17 @@
       ]
     },
     {
-      "id": "tt3815412",
+      "id": "tt0249301",
       "type": "series",
-      "name": "Our Girl",
-      "poster": "https://image.tmdb.org/t/p/w342/4RL153WVbce7i9oemTzzBiD6B1Q.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/iE0SftugzCFJ6eV3IznwbiJmGAU.jpg",
-      "description": "Drama following the extraordinary adventures of female medics in the British Army.",
-      "releaseInfo": "2014",
+      "name": "Messiah",
+      "poster": "https://image.tmdb.org/t/p/w342/iPUUeDTrCj2RF0z5prSPjKkBLi6.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/ctoGOA3Nd0fNpDMqr61kAtebw7U.jpg",
+      "description": "Crime drama series following the investigations of DCI Red Metcalfe.",
+      "releaseInfo": "2001",
       "genres": [
+        "Mystery",
         "Drama",
-        "War"
+        "Crime"
       ]
     },
     {
@@ -93,20 +108,6 @@
       "genres": [
         "Drama",
         "War",
-        "Crime"
-      ]
-    },
-    {
-      "id": "tt0362192",
-      "type": "series",
-      "name": "State of Play",
-      "poster": "https://image.tmdb.org/t/p/w342/qjgtpbPdj0sfhiCa79M5pS1pydT.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/iRHtu9gEyYhyJW6VoIBvK0oqxu5.jpg",
-      "description": "The murder of Sonia Baker, a young political researcher, leads journalist Cal McCaffrey to uncover complex links between government and big business.",
-      "releaseInfo": "2003",
-      "genres": [
-        "Mystery",
-        "Drama",
         "Crime"
       ]
     },
@@ -136,16 +137,29 @@
       ]
     },
     {
-      "id": "tt1588221",
+      "id": "tt3815412",
       "type": "series",
-      "name": "Rev.",
-      "poster": "https://image.tmdb.org/t/p/w342/rapm6NKOuFPhP7O5CgsCA9rt7MB.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/n5kYZqz56E6NCjAGdmDazniSeOk.jpg",
-      "description": "Sitcom about a former rural parish vicar trying to cope with the varied demands of running an inner-city church.",
-      "releaseInfo": "2010",
+      "name": "Our Girl",
+      "poster": "https://image.tmdb.org/t/p/w342/4RL153WVbce7i9oemTzzBiD6B1Q.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/iE0SftugzCFJ6eV3IznwbiJmGAU.jpg",
+      "description": "Drama following the extraordinary adventures of female medics in the British Army.",
+      "releaseInfo": "2014",
       "genres": [
-        "Comedy",
-        "Drama"
+        "Drama",
+        "War"
+      ]
+    },
+    {
+      "id": "tt0770652",
+      "type": "series",
+      "name": "The State Within",
+      "poster": "https://image.tmdb.org/t/p/w342/89C4NwOmQKytVIQJ01on0ddDOCY.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/g1sVWgPHErp0vTXWppSebvEomGe.jpg",
+      "description": "The State Within is a six-part British television political thriller serial written and created by Lizzie Mickery and Daniel Percival, broadcast on BBC One from 2 November to 7 December 2006.\n\nAfter a plane explodes over Washington DC, panic begins to envelop the British embassy, and its ambassador to Washington, Mark Brydon, finds himself caught in a potentially damaging diplomatic incident.",
+      "releaseInfo": "2006",
+      "genres": [
+        "Drama",
+        "War"
       ]
     },
     {
@@ -160,6 +174,19 @@
         "Crime",
         "Drama",
         "Mystery"
+      ]
+    },
+    {
+      "id": "tt1588221",
+      "type": "series",
+      "name": "Rev.",
+      "poster": "https://image.tmdb.org/t/p/w342/rapm6NKOuFPhP7O5CgsCA9rt7MB.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/n5kYZqz56E6NCjAGdmDazniSeOk.jpg",
+      "description": "Sitcom about a former rural parish vicar trying to cope with the varied demands of running an inner-city church.",
+      "releaseInfo": "2010",
+      "genres": [
+        "Comedy",
+        "Drama"
       ]
     },
     {
@@ -246,19 +273,6 @@
       ]
     },
     {
-      "id": "tt8001106",
-      "type": "series",
-      "name": "Giri/Haji",
-      "poster": "https://image.tmdb.org/t/p/w342/mOeqBvuGOcq0eN1ssGCcRtWA7XW.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/h8ngSjGpbtfc1LCyz9hkBMQPvN0.jpg",
-      "description": "Family duty sends a lawman to London to look for his mob-assassin brother as a yakuza war threatens to engulf Tokyo. Trust is even tougher to find.",
-      "releaseInfo": "2019",
-      "genres": [
-        "Crime",
-        "Drama"
-      ]
-    },
-    {
       "id": "tt0090477",
       "type": "series",
       "name": "Lovejoy",
@@ -286,6 +300,19 @@
       ]
     },
     {
+      "id": "tt8001106",
+      "type": "series",
+      "name": "Giri/Haji",
+      "poster": "https://image.tmdb.org/t/p/w342/mOeqBvuGOcq0eN1ssGCcRtWA7XW.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/h8ngSjGpbtfc1LCyz9hkBMQPvN0.jpg",
+      "description": "Family duty sends a lawman to London to look for his mob-assassin brother as a yakuza war threatens to engulf Tokyo. Trust is even tougher to find.",
+      "releaseInfo": "2019",
+      "genres": [
+        "Crime",
+        "Drama"
+      ]
+    },
+    {
       "id": "tt4531728",
       "type": "series",
       "name": "Dickensian",
@@ -298,6 +325,19 @@
       ]
     },
     {
+      "id": "tt2262456",
+      "type": "series",
+      "name": "The Hollow Crown",
+      "poster": "https://image.tmdb.org/t/p/w342/1Q8m6nI5m66DjnQ5V661anWqpVu.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/6EqzzM5UW0MqNmYaJVCWc9fAIJR.jpg",
+      "description": "A series of British television films featuring William Shakespeare's History Plays.",
+      "releaseInfo": "2012",
+      "genres": [
+        "Drama",
+        "History"
+      ]
+    },
+    {
       "id": "tt1346018",
       "type": "series",
       "name": "Desperate Romantics",
@@ -307,33 +347,6 @@
       "releaseInfo": "2009",
       "genres": [
         "Drama"
-      ]
-    },
-    {
-      "id": "tt0770652",
-      "type": "series",
-      "name": "The State Within",
-      "poster": "https://image.tmdb.org/t/p/w342/89C4NwOmQKytVIQJ01on0ddDOCY.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/g1sVWgPHErp0vTXWppSebvEomGe.jpg",
-      "description": "The State Within is a six-part British television political thriller serial written and created by Lizzie Mickery and Daniel Percival, broadcast on BBC One from 2 November to 7 December 2006.\n\nAfter a plane explodes over Washington DC, panic begins to envelop the British embassy, and its ambassador to Washington, Mark Brydon, finds himself caught in a potentially damaging diplomatic incident.",
-      "releaseInfo": "2006",
-      "genres": [
-        "Drama",
-        "War"
-      ]
-    },
-    {
-      "id": "tt0249301",
-      "type": "series",
-      "name": "Messiah",
-      "poster": "https://image.tmdb.org/t/p/w342/iPUUeDTrCj2RF0z5prSPjKkBLi6.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/ctoGOA3Nd0fNpDMqr61kAtebw7U.jpg",
-      "description": "Crime drama series following the investigations of DCI Red Metcalfe.",
-      "releaseInfo": "2001",
-      "genres": [
-        "Mystery",
-        "Drama",
-        "Crime"
       ]
     },
     {
@@ -351,16 +364,30 @@
       ]
     },
     {
-      "id": "tt2262456",
+      "id": "tt1178618",
       "type": "series",
-      "name": "The Hollow Crown",
-      "poster": "https://image.tmdb.org/t/p/w342/1Q8m6nI5m66DjnQ5V661anWqpVu.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/6EqzzM5UW0MqNmYaJVCWc9fAIJR.jpg",
-      "description": "A series of British television films featuring William Shakespeare's History Plays.",
-      "releaseInfo": "2012",
+      "name": "Wallander",
+      "poster": "https://image.tmdb.org/t/p/w342/xK5jgSqoOfKwNG0WwrFObmIq0YJ.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/iw1nqLAcPbsrcYYEgrkNKezWQDj.jpg",
+      "description": "This drama follows Inspector Kurt Wallander – a middle-aged everyman – as he struggles against a rising tide of violence in the apparently sleepy backwaters in and around Ystad in Skane, southern Sweden. Based on the international best-selling books by Henning Mankell.",
+      "releaseInfo": "2008",
       "genres": [
         "Drama",
-        "History"
+        "Crime",
+        "Mystery"
+      ]
+    },
+    {
+      "id": "tt6835252",
+      "type": "series",
+      "name": "Three Girls",
+      "poster": "https://image.tmdb.org/t/p/w342/5qqXN4XGwJXESUlRvqaYiy17rMy.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/aiaJYq4ArCsmBYCdLzTcUgizOXz.jpg",
+      "description": "The story of three of the children who were victims in the 2012 grooming and sex trafficking case in Rochdale, for which nine men were convicted and sentenced. The drama explores how these girls were groomed, how they were ignored by the authorities directly responsible for protecting them, and how they eventually made themselves heard.",
+      "releaseInfo": "2017",
+      "genres": [
+        "Drama",
+        "Crime"
       ]
     },
     {
@@ -391,33 +418,6 @@
       ]
     },
     {
-      "id": "tt1178618",
-      "type": "series",
-      "name": "Wallander",
-      "poster": "https://image.tmdb.org/t/p/w342/xK5jgSqoOfKwNG0WwrFObmIq0YJ.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/iw1nqLAcPbsrcYYEgrkNKezWQDj.jpg",
-      "description": "This drama follows Inspector Kurt Wallander – a middle-aged everyman – as he struggles against a rising tide of violence in the apparently sleepy backwaters in and around Ystad in Skane, southern Sweden. Based on the international best-selling books by Henning Mankell.",
-      "releaseInfo": "2008",
-      "genres": [
-        "Drama",
-        "Crime",
-        "Mystery"
-      ]
-    },
-    {
-      "id": "tt4793190",
-      "type": "series",
-      "name": "Upstart Crow",
-      "poster": "https://image.tmdb.org/t/p/w342/aaCefKIYilykJ8e7HA04wyo4RIw.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/mu6TpbM5uNSwLO61djH4XmHuyoz.jpg",
-      "description": "Comedy about the life and times of William Shakespeare as he starts to make a name for himself in London, whilst also trying to balance life as a husband and father for his family in Stratford-upon-Avon.",
-      "releaseInfo": "2016",
-      "genres": [
-        "Comedy",
-        "Drama"
-      ]
-    },
-    {
       "id": "tt13592494",
       "type": "series",
       "name": "The Bombing of Pan Am 103",
@@ -428,18 +428,6 @@
       "genres": [
         "Drama",
         "Crime"
-      ]
-    },
-    {
-      "id": "tt1949720",
-      "type": "series",
-      "name": "Great Expectations",
-      "poster": "https://image.tmdb.org/t/p/w342/lcS3dqdpYj07cysAqkaCpKf6y7Y.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/mJdG1fKMQ7w9wkEvNb5jUpBDODw.jpg",
-      "description": "Orphan Pip discovers through lawyer Mr. Jaggers that a mysterious benefactor wishes to ensure that he becomes a gentleman. Reunited with his childhood patron, Miss Havisham, and his first love, the beautiful but emotionally cold Estella, he discovers that the elderly spinster has gone mad from having been left at the altar as a young woman, and has made her charge into a warped, unfeeling heartbreaker.",
-      "releaseInfo": "2011",
-      "genres": [
-        "Drama"
       ]
     },
     {
@@ -457,6 +445,56 @@
       ]
     },
     {
+      "id": "tt0362357",
+      "type": "series",
+      "name": "New Tricks",
+      "poster": "https://image.tmdb.org/t/p/w342/mCXWTVOF0DVQvxwhtWWtDYyU7ei.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/nsHoeUGwtjFHWE6guvbdcBKu2f.jpg",
+      "description": "New Tricks is a British comedy-drama that follows the work of the fictional Unsolved Crime and Open Case Squad of the Metropolitan Police Service. Originally led by Detective Superintendent Sandra Pullman, it is made up of retired police officers who have been recruited to reinvestigate unsolved crimes.",
+      "releaseInfo": "2004",
+      "genres": [
+        "Drama",
+        "Comedy"
+      ]
+    },
+    {
+      "id": "tt2391224",
+      "type": "series",
+      "name": "The Paradise",
+      "poster": "https://image.tmdb.org/t/p/w342/csvd77VNfTutFjm7jVsijLn2SYB.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/kItI3VSy7oBF1ANuF6J2KPeYoA9.jpg",
+      "description": "An intoxicating love story set in England's first department store in the 1870s. The Paradise revolves around the lives of the people who live and work in the store, each bound in their own way by the power of the world they live in, and the pasts that follow them there. A love story, mystery, and social comedy all in one.\n\n",
+      "releaseInfo": "2012",
+      "genres": [
+        "Drama"
+      ]
+    },
+    {
+      "id": "tt1949720",
+      "type": "series",
+      "name": "Great Expectations",
+      "poster": "https://image.tmdb.org/t/p/w342/lcS3dqdpYj07cysAqkaCpKf6y7Y.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/mJdG1fKMQ7w9wkEvNb5jUpBDODw.jpg",
+      "description": "Orphan Pip discovers through lawyer Mr. Jaggers that a mysterious benefactor wishes to ensure that he becomes a gentleman. Reunited with his childhood patron, Miss Havisham, and his first love, the beautiful but emotionally cold Estella, he discovers that the elderly spinster has gone mad from having been left at the altar as a young woman, and has made her charge into a warped, unfeeling heartbreaker.",
+      "releaseInfo": "2011",
+      "genres": [
+        "Drama"
+      ]
+    },
+    {
+      "id": "tt0475047",
+      "type": "series",
+      "name": "Hotel Babylon",
+      "poster": "https://image.tmdb.org/t/p/w342/yKMpHmpM4yHWROcl8o4pqYwjta3.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/bWDxhxboTnjDjWxI65Fnfn6ohyM.jpg",
+      "description": "Hotel Babylon is a British television drama series based on the book of the same name by Imogen Edwards-Jones. The show followed the lives of workers at a glamorous five-star hotel.",
+      "releaseInfo": "2006",
+      "genres": [
+        "Drama",
+        "Comedy"
+      ]
+    },
+    {
       "id": "tt1127205",
       "type": "series",
       "name": "The Diary of Anne Frank",
@@ -467,20 +505,6 @@
       "genres": [
         "Drama",
         "War"
-      ]
-    },
-    {
-      "id": "tt0076987",
-      "type": "series",
-      "name": "Blake's 7",
-      "poster": "https://image.tmdb.org/t/p/w342/7Q0hgpABuPQrH0RjvQfneEcMz6S.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/unpZZJuzV7j6h8vOjfIvrzI3QE7.jpg",
-      "description": "A group of convicts and outcasts fight a guerrilla war against the totalitarian Terran Federation from a highly advanced alien spaceship.",
-      "releaseInfo": "1978",
-      "genres": [
-        "Drama",
-        "Sci-Fi",
-        "Fantasy"
       ]
     },
     {
@@ -497,6 +521,20 @@
         "Action",
         "Adventure",
         "Drama"
+      ]
+    },
+    {
+      "id": "tt0076987",
+      "type": "series",
+      "name": "Blake's 7",
+      "poster": "https://image.tmdb.org/t/p/w342/7Q0hgpABuPQrH0RjvQfneEcMz6S.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/unpZZJuzV7j6h8vOjfIvrzI3QE7.jpg",
+      "description": "A group of convicts and outcasts fight a guerrilla war against the totalitarian Terran Federation from a highly advanced alien spaceship.",
+      "releaseInfo": "1978",
+      "genres": [
+        "Drama",
+        "Sci-Fi",
+        "Fantasy"
       ]
     },
     {
@@ -527,6 +565,19 @@
       ]
     },
     {
+      "id": "tt15792042",
+      "type": "series",
+      "name": "Am I Being Unreasonable?",
+      "poster": "https://image.tmdb.org/t/p/w342/mr0RwhGEKVRgmUC7RHnhlr0CIFa.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/yF6Y80r6U6AjEAfwXeEjyFPX0WI.jpg",
+      "description": "A twisted comedy thriller about obsessive friendship, maternal paranoia and a dead cat. A brilliantly warped tale about how lives can unravel.",
+      "releaseInfo": "2022",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ]
+    },
+    {
       "id": "tt5900600",
       "type": "series",
       "name": "Les Misérables",
@@ -539,16 +590,30 @@
       ]
     },
     {
-      "id": "tt6835252",
+      "id": "tt4276618",
       "type": "series",
-      "name": "Three Girls",
-      "poster": "https://image.tmdb.org/t/p/w342/5qqXN4XGwJXESUlRvqaYiy17rMy.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/aiaJYq4ArCsmBYCdLzTcUgizOXz.jpg",
-      "description": "The story of three of the children who were victims in the 2012 grooming and sex trafficking case in Rochdale, for which nine men were convicted and sentenced. The drama explores how these girls were groomed, how they were ignored by the authorities directly responsible for protecting them, and how they eventually made themselves heard.",
+      "name": "Strike",
+      "poster": "https://image.tmdb.org/t/p/w342/9IF5DMeUcEaPXclFAfyMGP8CRg5.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/ddkxC9D1dQdyInPGiVMTDXTSr7V.jpg",
+      "description": "A war veteran turned private detective operates out of a tiny office in London’s Denmark Street. Although wounded both physically and psychologically, his unique insight and background as a military police investigator prove crucial in solving complex crimes that have baffled the police. Based on the bestselling novels written by J.K. Rowling under the pseudonym Robert Galbraith.",
       "releaseInfo": "2017",
       "genres": [
+        "Crime",
         "Drama",
-        "Crime"
+        "Mystery"
+      ]
+    },
+    {
+      "id": "tt4793190",
+      "type": "series",
+      "name": "Upstart Crow",
+      "poster": "https://image.tmdb.org/t/p/w342/aaCefKIYilykJ8e7HA04wyo4RIw.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/mu6TpbM5uNSwLO61djH4XmHuyoz.jpg",
+      "description": "Comedy about the life and times of William Shakespeare as he starts to make a name for himself in London, whilst also trying to balance life as a husband and father for his family in Stratford-upon-Avon.",
+      "releaseInfo": "2016",
+      "genres": [
+        "Comedy",
+        "Drama"
       ]
     },
     {
@@ -570,7 +635,7 @@
       "id": "tt2372220",
       "type": "series",
       "name": "The White Queen",
-      "poster": "https://image.tmdb.org/t/p/w342/8dB8lh4OeQZz0A3gDu5aKwm25kU.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/lPuA5WjF4Xwzfp6kynq4tNf2Obp.jpg",
       "background": "https://image.tmdb.org/t/p/w780/yMNYyc5PBy4e70AcLsARvJW8NS3.jpg",
       "description": "Set against the backdrop of the Wars of the Roses, the series is the story of the women caught up in the protracted conflict for the throne of England.",
       "releaseInfo": "2013",
@@ -603,58 +668,6 @@
         "Comedy",
         "Drama",
         "War"
-      ]
-    },
-    {
-      "id": "tt2391224",
-      "type": "series",
-      "name": "The Paradise",
-      "poster": "https://image.tmdb.org/t/p/w342/csvd77VNfTutFjm7jVsijLn2SYB.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/kItI3VSy7oBF1ANuF6J2KPeYoA9.jpg",
-      "description": "An intoxicating love story set in England's first department store in the 1870s. The Paradise revolves around the lives of the people who live and work in the store, each bound in their own way by the power of the world they live in, and the pasts that follow them there. A love story, mystery, and social comedy all in one.\n\n",
-      "releaseInfo": "2012",
-      "genres": [
-        "Drama"
-      ]
-    },
-    {
-      "id": "tt0475047",
-      "type": "series",
-      "name": "Hotel Babylon",
-      "poster": "https://image.tmdb.org/t/p/w342/yKMpHmpM4yHWROcl8o4pqYwjta3.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/bWDxhxboTnjDjWxI65Fnfn6ohyM.jpg",
-      "description": "Hotel Babylon is a British television drama series based on the book of the same name by Imogen Edwards-Jones. The show followed the lives of workers at a glamorous five-star hotel.",
-      "releaseInfo": "2006",
-      "genres": [
-        "Drama",
-        "Comedy"
-      ]
-    },
-    {
-      "id": "tt0423651",
-      "type": "series",
-      "name": "Fingersmith",
-      "poster": "https://image.tmdb.org/t/p/w342/jrPoKY5xDOeUyZ9NrswP37PWAAM.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/jT8IYK7rvMRgk1bMJZvJMo0g88I.jpg",
-      "description": "A young woman is hired as a maid to an heiress who lives a secluded life on a large countryside estate with her domineering uncle. But, the maid has a secret: she is a pickpocket recruited by a swindler posing as a gentleman to help him seduce the heiress to elope with him, rob her of her fortune, and lock her up in a madhouse. The plan seems to proceed according to plan until the women discover some unexpected emotions.",
-      "releaseInfo": "2005",
-      "genres": [
-        "Drama",
-        "Mystery",
-        "Crime"
-      ]
-    },
-    {
-      "id": "tt0362357",
-      "type": "series",
-      "name": "New Tricks",
-      "poster": "https://image.tmdb.org/t/p/w342/mCXWTVOF0DVQvxwhtWWtDYyU7ei.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/nsHoeUGwtjFHWE6guvbdcBKu2f.jpg",
-      "description": "New Tricks is a British comedy-drama that follows the work of the fictional Unsolved Crime and Open Case Squad of the Metropolitan Police Service. Originally led by Detective Superintendent Sandra Pullman, it is made up of retired police officers who have been recruited to reinvestigate unsolved crimes.",
-      "releaseInfo": "2004",
-      "genres": [
-        "Drama",
-        "Comedy"
       ]
     },
     {
@@ -710,19 +723,6 @@
       ]
     },
     {
-      "id": "tt2649588",
-      "type": "series",
-      "name": "What Remains",
-      "poster": "https://image.tmdb.org/t/p/w342/bzrZ4X7KX0IntJko33JkxfdVoKd.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/cUKCD3LlqLBSw2ORPwl0O1b7P9C.jpg",
-      "description": "When the decomposed body of Melissa Young is found by a couple in their new flat, Detective Len Harper is determined to discover what happened to her and why nobody noticed she was missing.",
-      "releaseInfo": "2013",
-      "genres": [
-        "Drama",
-        "Mystery"
-      ]
-    },
-    {
       "id": "tt23729238",
       "type": "series",
       "name": "Boat Story",
@@ -733,6 +733,19 @@
       "genres": [
         "Drama",
         "Crime"
+      ]
+    },
+    {
+      "id": "tt2649588",
+      "type": "series",
+      "name": "What Remains",
+      "poster": "https://image.tmdb.org/t/p/w342/bzrZ4X7KX0IntJko33JkxfdVoKd.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/cUKCD3LlqLBSw2ORPwl0O1b7P9C.jpg",
+      "description": "When the decomposed body of Melissa Young is found by a couple in their new flat, Detective Len Harper is determined to discover what happened to her and why nobody noticed she was missing.",
+      "releaseInfo": "2013",
+      "genres": [
+        "Drama",
+        "Mystery"
       ]
     },
     {
@@ -750,29 +763,30 @@
       ]
     },
     {
-      "id": "tt38128417",
+      "id": "tt14063678",
       "type": "series",
-      "name": "A Tale of Two Cities",
-      "poster": "https://image.tmdb.org/t/p/w342/ht3OVVRBTrTeVtUVQiKSekjIFVH.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/1erQOjm3PZP6PNVRIuxdNmesCBu.jpg",
-      "description": "A pair of lookalikes, one a former French aristocrat and the other an alcoholic English lawyer, fall in love with the same woman amidst the turmoil of the French Revolution.",
-      "releaseInfo": "2026",
+      "name": "The Gold",
+      "poster": "https://image.tmdb.org/t/p/w342/9JY9Gza4HQhXjIPXg9uSy8FeiSM.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/rp0f5vHNiAbe5EEIaw7XhJHQ7og.jpg",
+      "description": "On 26 November 1983, six armed men break into the Brink's-Mat security depot, stumbling across gold bullion worth £26m.",
+      "releaseInfo": "2023",
       "genres": [
-        "Drama",
-        "Mystery"
+        "Crime",
+        "Drama"
       ]
     },
     {
-      "id": "tt15792042",
+      "id": "tt0423651",
       "type": "series",
-      "name": "Am I Being Unreasonable?",
-      "poster": "https://image.tmdb.org/t/p/w342/mr0RwhGEKVRgmUC7RHnhlr0CIFa.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/yF6Y80r6U6AjEAfwXeEjyFPX0WI.jpg",
-      "description": "A twisted comedy thriller about obsessive friendship, maternal paranoia and a dead cat. A brilliantly warped tale about how lives can unravel.",
-      "releaseInfo": "2022",
+      "name": "Fingersmith",
+      "poster": "https://image.tmdb.org/t/p/w342/jrPoKY5xDOeUyZ9NrswP37PWAAM.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/jT8IYK7rvMRgk1bMJZvJMo0g88I.jpg",
+      "description": "A young woman is hired as a maid to an heiress who lives a secluded life on a large countryside estate with her domineering uncle. But, the maid has a secret: she is a pickpocket recruited by a swindler posing as a gentleman to help him seduce the heiress to elope with him, rob her of her fortune, and lock her up in a madhouse. The plan seems to proceed according to plan until the women discover some unexpected emotions.",
+      "releaseInfo": "2005",
       "genres": [
-        "Comedy",
-        "Drama"
+        "Drama",
+        "Mystery",
+        "Crime"
       ]
     },
     {
@@ -786,19 +800,6 @@
       "genres": [
         "Drama",
         "Western"
-      ]
-    },
-    {
-      "id": "tt14063678",
-      "type": "series",
-      "name": "The Gold",
-      "poster": "https://image.tmdb.org/t/p/w342/9JY9Gza4HQhXjIPXg9uSy8FeiSM.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/rp0f5vHNiAbe5EEIaw7XhJHQ7og.jpg",
-      "description": "On 26 November 1983, six armed men break into the Brink's-Mat security depot, stumbling across gold bullion worth £26m.",
-      "releaseInfo": "2023",
-      "genres": [
-        "Crime",
-        "Drama"
       ]
     },
     {
@@ -840,16 +841,14 @@
       ]
     },
     {
-      "id": "tt0259733",
+      "id": "tt6853528",
       "type": "series",
-      "name": "Waking the Dead",
-      "poster": "https://image.tmdb.org/t/p/w342/pthoQb9tOrM0gi43ZER4cOKgm8D.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/q5pHoCGndSOcedKDY5nSDIrtBBH.jpg",
-      "description": "A detective team apply new techniques to old crimes as they solve cold cases.",
-      "releaseInfo": "2001",
+      "name": "Little Women",
+      "poster": "https://image.tmdb.org/t/p/w342/6qzMhtTyNwpaAthrAbojojfHWrs.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/hQAFYlWxwZntIo5LLJAMOxjN21y.jpg",
+      "description": "Set against the backdrop of the American Civil War, the story follows sisters Jo, Meg, Beth and Amy March on their journey from childhood to adulthood. With the help of their mother, Marmee, and while their father is away at war, the girls navigate what it means to be a young woman: from sibling rivalry and first love, to loss and marriage.",
+      "releaseInfo": "2017",
       "genres": [
-        "Crime",
-        "Mystery",
         "Drama"
       ]
     },
@@ -869,17 +868,30 @@
       ]
     },
     {
-      "id": "tt3877200",
+      "id": "tt2575968",
       "type": "series",
-      "name": "The Missing",
-      "poster": "https://image.tmdb.org/t/p/w342/yZnR6EccMv4Evcady5M8MSzAmuq.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/6LNiGx7KfdTPrIkkl6MjAXaDHmJ.jpg",
-      "description": "A gripping anthological relationship thriller series exploring the emotional fallout of a child's abduction not only on the family but on the wider community, told over two time frames.",
-      "releaseInfo": "2014",
+      "name": "Hinterland",
+      "poster": "https://image.tmdb.org/t/p/w342/5embjatUwLawjCYNKKhwnJwmO3p.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/aPtygCQY7FOBO0Ns3bKhafR9HrI.jpg",
+      "description": "Tom Mathias comes to Aberystwyth having abandoned his life in London. He's a brilliant but troubled man. Despite his faults he is an excellent detective, who knows that the key to solving the crime lies not in where you look for truth, but how you look.",
+      "releaseInfo": "2013",
       "genres": [
         "Crime",
         "Drama",
         "Mystery"
+      ]
+    },
+    {
+      "id": "tt11846996",
+      "type": "series",
+      "name": "Vigil",
+      "poster": "https://image.tmdb.org/t/p/w342/mmNjcRq47U1UVPnOuD2EYxx6Dno.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/bfL7ZRhYJn5rYq9DYZL4Wf5qboL.jpg",
+      "description": "The mysterious disappearance of a Scottish fishing trawler and a death on-board the submarine HMS Vigil bring the police into conflict with the Navy and British security services. DCI Amy Silva and DS Kirsten Longacre lead an investigation on land and at sea into a conspiracy that goes to the very heart of Britain’s national security.",
+      "releaseInfo": "2021",
+      "genres": [
+        "Drama",
+        "Crime"
       ]
     },
     {
@@ -892,20 +904,6 @@
       "releaseInfo": "2018",
       "genres": [
         "Drama"
-      ]
-    },
-    {
-      "id": "tt2575968",
-      "type": "series",
-      "name": "Hinterland",
-      "poster": "https://image.tmdb.org/t/p/w342/5embjatUwLawjCYNKKhwnJwmO3p.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/aPtygCQY7FOBO0Ns3bKhafR9HrI.jpg",
-      "description": "Tom Mathias comes to Aberystwyth having abandoned his life in London. He's a brilliant but troubled man. Despite his faults he is an excellent detective, who knows that the key to solving the crime lies not in where you look for truth, but how you look.",
-      "releaseInfo": "2013",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Mystery"
       ]
     },
     {
@@ -935,19 +933,6 @@
       ]
     },
     {
-      "id": "tt11846996",
-      "type": "series",
-      "name": "Vigil",
-      "poster": "https://image.tmdb.org/t/p/w342/mmNjcRq47U1UVPnOuD2EYxx6Dno.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/bfL7ZRhYJn5rYq9DYZL4Wf5qboL.jpg",
-      "description": "The mysterious disappearance of a Scottish fishing trawler and a death on-board the submarine HMS Vigil bring the police into conflict with the Navy and British security services. DCI Amy Silva and DS Kirsten Longacre lead an investigation on land and at sea into a conspiracy that goes to the very heart of Britain’s national security.",
-      "releaseInfo": "2021",
-      "genres": [
-        "Drama",
-        "Crime"
-      ]
-    },
-    {
       "id": "tt30221531",
       "type": "series",
       "name": "King & Conqueror",
@@ -963,25 +948,13 @@
       ]
     },
     {
-      "id": "tt6853528",
+      "id": "tt3877200",
       "type": "series",
-      "name": "Little Women",
-      "poster": "https://image.tmdb.org/t/p/w342/6qzMhtTyNwpaAthrAbojojfHWrs.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/hQAFYlWxwZntIo5LLJAMOxjN21y.jpg",
-      "description": "Set against the backdrop of the American Civil War, the story follows sisters Jo, Meg, Beth and Amy March on their journey from childhood to adulthood. With the help of their mother, Marmee, and while their father is away at war, the girls navigate what it means to be a young woman: from sibling rivalry and first love, to loss and marriage.",
-      "releaseInfo": "2017",
-      "genres": [
-        "Drama"
-      ]
-    },
-    {
-      "id": "tt4276618",
-      "type": "series",
-      "name": "Strike",
-      "poster": "https://image.tmdb.org/t/p/w342/9IF5DMeUcEaPXclFAfyMGP8CRg5.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/x9yqsGeZjqmlCh5qVfhmFPp2kcH.jpg",
-      "description": "A war veteran turned private detective operates out of a tiny office in London’s Denmark Street. Although wounded both physically and psychologically, his unique insight and background as a military police investigator prove crucial in solving complex crimes that have baffled the police. Based on the bestselling novels written by J.K. Rowling under the pseudonym Robert Galbraith.",
-      "releaseInfo": "2017",
+      "name": "The Missing",
+      "poster": "https://image.tmdb.org/t/p/w342/yZnR6EccMv4Evcady5M8MSzAmuq.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/6LNiGx7KfdTPrIkkl6MjAXaDHmJ.jpg",
+      "description": "A gripping anthological relationship thriller series exploring the emotional fallout of a child's abduction not only on the family but on the wider community, told over two time frames.",
+      "releaseInfo": "2014",
       "genres": [
         "Crime",
         "Drama",
@@ -1097,6 +1070,31 @@
       ]
     },
     {
+      "id": "tt38128417",
+      "type": "series",
+      "name": "A Tale of Two Cities",
+      "poster": "https://image.tmdb.org/t/p/w342/ht3OVVRBTrTeVtUVQiKSekjIFVH.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/1erQOjm3PZP6PNVRIuxdNmesCBu.jpg",
+      "description": "A pair of lookalikes, one a former French aristocrat and the other an alcoholic English lawyer, fall in love with the same woman amidst the turmoil of the French Revolution.",
+      "releaseInfo": "2026",
+      "genres": [
+        "Drama",
+        "Mystery"
+      ]
+    },
+    {
+      "id": "tt11204260",
+      "type": "series",
+      "name": "I May Destroy You",
+      "poster": "https://image.tmdb.org/t/p/w342/9awmdcJsukBEY5Er8t4Vi1Ji7YX.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/sk7QfJtxgonCupN7Hx0jgOfNbE3.jpg",
+      "description": "Set in London, where gratification is only an app away, the story centers on Arabella,  a carefree, self-assured Londoner with a group of great friends, a boyfriend in Italy, and a burgeoning writing career. But when her drink is spiked, she must question and rebuild every element of her life.",
+      "releaseInfo": "2020",
+      "genres": [
+        "Drama"
+      ]
+    },
+    {
       "id": "tt6889090",
       "type": "series",
       "name": "The Miniaturist",
@@ -1107,6 +1105,33 @@
       "genres": [
         "Mystery",
         "Drama"
+      ]
+    },
+    {
+      "id": "tt1618371",
+      "type": "series",
+      "name": "Zen",
+      "poster": "https://image.tmdb.org/t/p/w342/7F6RieTb4Z6MrArT0pZiokYyCw.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/k4rM2guvCZCk29rKRscf64Mg1xW.jpg",
+      "description": "Zen is a British television mini series produced by Left Bank Pictures for the BBC, co-produced with WGBH Boston for its Masterpiece anthology series, Mediaset and ZDF. It stars Rufus Sewell and Caterina Murino and is based on the Aurelio Zen detective novels by Michael Dibdin. The series was filmed on location in Italy, but the dialogue is in English. The series, which comprises three 90-minute films, was broadcast in the United Kingdom on Sunday evenings from 2 January 2011 on BBC One. The three films were based on the books Vendetta, Cabal and Ratking.",
+      "releaseInfo": "2011",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ]
+    },
+    {
+      "id": "tt7598448",
+      "type": "series",
+      "name": "The Little Drummer Girl",
+      "poster": "https://image.tmdb.org/t/p/w342/8Y137iEKnlBtfBWHRi7aAODdD9Z.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/76g6z9OQpa6ULJexBxvbdlRfMc7.jpg",
+      "description": "Brilliant young actress Charlie strikes up an acquaintance with an intriguing stranger while on holiday in Greece, but it rapidly becomes apparent that his intentions are far from romantic.",
+      "releaseInfo": "2018",
+      "genres": [
+        "Drama",
+        "War"
       ]
     },
     {
@@ -1122,16 +1147,17 @@
       ]
     },
     {
-      "id": "tt7598448",
+      "id": "tt0259733",
       "type": "series",
-      "name": "The Little Drummer Girl",
-      "poster": "https://image.tmdb.org/t/p/w342/8Y137iEKnlBtfBWHRi7aAODdD9Z.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/76g6z9OQpa6ULJexBxvbdlRfMc7.jpg",
-      "description": "Brilliant young actress Charlie strikes up an acquaintance with an intriguing stranger while on holiday in Greece, but it rapidly becomes apparent that his intentions are far from romantic.",
-      "releaseInfo": "2018",
+      "name": "Waking the Dead",
+      "poster": "https://image.tmdb.org/t/p/w342/pthoQb9tOrM0gi43ZER4cOKgm8D.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/q5pHoCGndSOcedKDY5nSDIrtBBH.jpg",
+      "description": "A detective team apply new techniques to old crimes as they solve cold cases.",
+      "releaseInfo": "2001",
       "genres": [
-        "Drama",
-        "War"
+        "Crime",
+        "Mystery",
+        "Drama"
       ]
     },
     {
@@ -1152,13 +1178,13 @@
       ]
     },
     {
-      "id": "tt11204260",
+      "id": "tt6938856",
       "type": "series",
-      "name": "I May Destroy You",
-      "poster": "https://image.tmdb.org/t/p/w342/9awmdcJsukBEY5Er8t4Vi1Ji7YX.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/sk7QfJtxgonCupN7Hx0jgOfNbE3.jpg",
-      "description": "Set in London, where gratification is only an app away, the story centers on Arabella,  a carefree, self-assured Londoner with a group of great friends, a boyfriend in Italy, and a burgeoning writing career. But when her drink is spiked, she must question and rebuild every element of her life.",
-      "releaseInfo": "2020",
+      "name": "A Very English Scandal",
+      "poster": "https://image.tmdb.org/t/p/w342/xQU99bLRjTegRSGScLDVqpcx5QV.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/hEgzWYtXzbPVpNDWfAE9m273j6D.jpg",
+      "description": "It's the late 1960s, homosexuality has only just been legalised and Jeremy Thorpe, the leader of the Liberal party, has a secret he's desperate to hide.",
+      "releaseInfo": "2018",
       "genres": [
         "Drama"
       ]
@@ -1205,19 +1231,6 @@
       ]
     },
     {
-      "id": "tt2241676",
-      "type": "series",
-      "name": "Restless",
-      "poster": "https://image.tmdb.org/t/p/w342/5Yz5hY0WLC47yrh3JNbm779UELa.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/b7bzwi8bYVJycv9qEmghvgEkWXC.jpg",
-      "description": "A young woman finds out that her mother worked as a spy for the British Secret Service during World War II and has been on the run ever since.",
-      "releaseInfo": "2012",
-      "genres": [
-        "Drama",
-        "War"
-      ]
-    },
-    {
       "id": "tt2216156",
       "type": "series",
       "name": "Last Tango in Halifax",
@@ -1228,20 +1241,6 @@
       "genres": [
         "Drama",
         "Comedy"
-      ]
-    },
-    {
-      "id": "tt1618371",
-      "type": "series",
-      "name": "Zen",
-      "poster": "https://image.tmdb.org/t/p/w342/7F6RieTb4Z6MrArT0pZiokYyCw.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/k4rM2guvCZCk29rKRscf64Mg1xW.jpg",
-      "description": "Zen is a British television mini series produced by Left Bank Pictures for the BBC, co-produced with WGBH Boston for its Masterpiece anthology series, Mediaset and ZDF. It stars Rufus Sewell and Caterina Murino and is based on the Aurelio Zen detective novels by Michael Dibdin. The series was filmed on location in Italy, but the dialogue is in English. The series, which comprises three 90-minute films, was broadcast in the United Kingdom on Sunday evenings from 2 January 2011 on BBC One. The three films were based on the books Vendetta, Cabal and Ratking.",
-      "releaseInfo": "2011",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Mystery"
       ]
     },
     {
@@ -1257,6 +1256,19 @@
       ]
     },
     {
+      "id": "tt2241676",
+      "type": "series",
+      "name": "Restless",
+      "poster": "https://image.tmdb.org/t/p/w342/5Yz5hY0WLC47yrh3JNbm779UELa.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/b7bzwi8bYVJycv9qEmghvgEkWXC.jpg",
+      "description": "A young woman finds out that her mother worked as a spy for the British Secret Service during World War II and has been on the run ever since.",
+      "releaseInfo": "2012",
+      "genres": [
+        "Drama",
+        "War"
+      ]
+    },
+    {
       "id": "tt0085037",
       "type": "series",
       "name": "Jane Eyre",
@@ -1269,23 +1281,6 @@
       ]
     },
     {
-      "id": "tt2303367",
-      "type": "series",
-      "name": "Dirk Gently",
-      "poster": "https://image.tmdb.org/t/p/w342/nbliUzKVtuLpRIDapKOycoySqpX.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/qphUmcQ2GPBN7jQCantjj87hA1v.jpg",
-      "description": "Detective Dirk Gently operates based on the fundamental interconnectedness of all things.",
-      "releaseInfo": "2012",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Comedy",
-        "Sci-Fi",
-        "Fantasy",
-        "Drama"
-      ]
-    },
-    {
       "id": "tt2649522",
       "type": "series",
       "name": "The Escape Artist",
@@ -1293,18 +1288,6 @@
       "background": "https://image.tmdb.org/t/p/w780/kPG1qBhvS3sY0v6zXDAfypTJEKf.jpg",
       "description": "A chilling and bloody legal thriller that explores the line between law and justice. Will Burton, a talented junior barrister of peerless intellect and winning charm, specialises in spiriting people out of tight legal corners. He is in high demand as he has never lost a case. But when his talents acquit the notorious prime suspect in an horrific murder trial, that brilliance comes back to bite him with unexpected and chilling results, not to mention a shocking twist.",
       "releaseInfo": "2013",
-      "genres": [
-        "Drama"
-      ]
-    },
-    {
-      "id": "tt6938856",
-      "type": "series",
-      "name": "A Very English Scandal",
-      "poster": "https://image.tmdb.org/t/p/w342/xQU99bLRjTegRSGScLDVqpcx5QV.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/hEgzWYtXzbPVpNDWfAE9m273j6D.jpg",
-      "description": "It's the late 1960s, homosexuality has only just been legalised and Jeremy Thorpe, the leader of the Liberal party, has a secret he's desperate to hide.",
-      "releaseInfo": "2018",
       "genres": [
         "Drama"
       ]
@@ -1322,6 +1305,23 @@
         "Sci-Fi",
         "Fantasy",
         "Mystery"
+      ]
+    },
+    {
+      "id": "tt2303367",
+      "type": "series",
+      "name": "Dirk Gently",
+      "poster": "https://image.tmdb.org/t/p/w342/nbliUzKVtuLpRIDapKOycoySqpX.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/qphUmcQ2GPBN7jQCantjj87hA1v.jpg",
+      "description": "Detective Dirk Gently operates based on the fundamental interconnectedness of all things.",
+      "releaseInfo": "2012",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Sci-Fi",
+        "Fantasy",
+        "Drama"
       ]
     },
     {
